@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>7800kit: Atari 7800 ProSystem static recompilation toolkit | Silicon Relics</title>
+<meta name="description" content="Atari 7800 static recompilation: a 6502-to-C++ recompiler and MARIA runtime that run all 135 good dumps. Reverse engineering and static recompilation for the…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/7800kit/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="7800kit: Atari 7800 ProSystem static recompilation toolkit">
+<meta property="og:description" content="Atari 7800 static recompilation: a 6502-to-C++ recompiler and MARIA runtime that run all 135 good dumps. Reverse engineering and static recompilation for the…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/7800kit/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/7800kit/#work","name":"7800kit","description":"Reverse engineering and static recompilation for the Atari 7800: cartridge and six mappers, a 6502 disassembler, a tracer, a 6502-to-C++ recompiler grown from watarakit's, and a runtime with MARIA, the RIOT, TIA and POKEY sound. All 135 good dumps of the set run frame for frame identical to the interpreter, with MARIA's mid-screen interrupts kept exact.","url":"https://vs-sr-dev.github.io/silicon-relics/p/7800kit/","codeRepository":"https://github.com/vs-sr-dev/7800kit","programmingLanguage":"C++","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-10-11","dateModified":"2026-10-11","about":{"@type":"Thing","name":"Atari 7800 ProSystem"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"7800kit","item":"https://vs-sr-dev.github.io/silicon-relics/p/7800kit/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-a7800">Atari 7800</a></li>
+  <li aria-current="page">7800kit</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Toolkit</span>
+  <h1>7800kit</h1>
+  <p class="sub">Atari 7800 ProSystem → PC · 1986 · Atari</p>
+</header>
+<div class="entry-body">
+<p class="lede">Atari 7800 static recompilation: a 6502-to-C++ recompiler and MARIA runtime that run all 135 good dumps</p>
+<p>Reverse engineering and static recompilation for the Atari 7800: cartridge and six mappers, a 6502 disassembler, a tracer, a 6502-to-C++ recompiler grown from watarakit&#39;s, and a runtime with MARIA, the RIOT, TIA and POKEY sound. All 135 good dumps of the set run frame for frame identical to the interpreter, with MARIA&#39;s mid-screen interrupts kept exact.</p>
+<h2>Highlights</h2>
+<ul><li>All 135 good dumps recompiled and run identical to the interpreter over 6,000 frames each</li><li>127 of 135 never touch the interpreter</li><li>No ports table: a library-wide kit; six mappers, TIA and POKEY sound</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>98%</b><span>Growing · 100 % = every cartridge of the set runs identically</span></div><div class="bar-t"><i style="width:98%"></i></div><p>README: all 135 good dumps of the set run frame-identical in lockstep (135/135). Not covered: the BIOS, light-gun input (those games run but cannot be aimed), POKEY timers and serial, High Score Cartridge, XM; sound a first pass.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/7800kit" target="_blank" rel="noopener">Open vs-sr-dev/7800kit on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/7800kit" target="_blank" rel="noopener">github.com/vs-sr-dev/7800kit</a></dd></div><div><dt>Created</dt><dd>2026-10-11</dd></div><div><dt>Last push</dt><dd>2026-10-11</dd></div><div><dt>Main language</dt><dd>C++</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<h2>Connected entries</h2>
+<ul class="rel"><li><a href="../watarakit/">watarakit</a> <small>Toolkit · Watara Supervision · named in this entry</small></li></ul>
+<p class="back"><a href="../../#room-a7800">← The Atari 7800 room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

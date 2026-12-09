@@ -6,7 +6,9 @@
   "isFork": false,
   "name": "3do-adndslayer-doc",
   "pushedAt": "2026-09-04T23:07:35Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-05T04:46:04Z",
@@ -15,7 +17,9 @@
   "isFork": false,
   "name": "3do-aloneinthedark-doc",
   "pushedAt": "2026-09-05T04:46:14Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-03T07:46:59Z",
@@ -24,7 +28,9 @@
   "isFork": false,
   "name": "3do-crashnburn-doc",
   "pushedAt": "2026-09-03T07:47:53Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-06T15:04:50Z",
@@ -33,7 +39,9 @@
   "isFork": false,
   "name": "3do-doctorhauzer-doc",
   "pushedAt": "2026-09-06T15:15:13Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-06T18:24:53Z",
@@ -42,7 +50,9 @@
   "isFork": false,
   "name": "3do-fifainternationalsoccer-doc",
   "pushedAt": "2026-09-06T18:24:59Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T20:44:03Z",
@@ -51,7 +61,9 @@
   "isFork": false,
   "name": "3do-gamelist-doc",
   "pushedAt": "2026-10-12T13:55:07Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-06-03T14:21:45Z",
@@ -60,7 +72,9 @@
   "isFork": false,
   "name": "3do-omf2097",
   "pushedAt": "2026-10-02T15:45:12Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T20:44:00Z",
@@ -69,7 +83,9 @@
   "isFork": false,
   "name": "3do-platformnotes-doc",
   "pushedAt": "2026-09-06T18:24:46Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-09-03T09:24:22Z",
@@ -78,7 +94,9 @@
   "isFork": false,
   "name": "3do-superstreetfighter2turbo-doc",
   "pushedAt": "2026-09-03T09:24:28Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-03T11:19:31Z",
@@ -87,7 +105,9 @@
   "isFork": false,
   "name": "3do-wolfenstein3d-doc",
   "pushedAt": "2026-09-03T11:20:21Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-08T17:52:42Z",
@@ -96,7 +116,12 @@
   "isFork": false,
   "name": "3dokit",
   "pushedAt": "2026-10-23T06:53:29Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-11T09:58:50Z",
@@ -105,7 +130,23 @@
   "isFork": false,
   "name": "7800kit",
   "pushedAt": "2026-10-11T09:59:01Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
+  "createdAt": "2026-11-20T08:54:12Z",
+  "description": "Emulator for the Coleco ADAM (1983), low level: every AdamNet 6801 runs its own ROM and the protocol emerges on an emulated wire. Tape, disk, printer, SmartBASIC and CP/M run; also a ColecoVision with the Super Game Module and MegaCart, and a TMS9918 VRAM-slot profiler. Bring your own dumps.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "adampc",
+  "pushedAt": "2026-11-20T09:04:28Z",
+  "stargazerCount": 1,
+  "language": "C",
+  "license": null
  },
  {
   "createdAt": "2026-09-04T14:19:23Z",
@@ -114,7 +155,9 @@
   "isFork": false,
   "name": "android-dissidiaduellum-doc",
   "pushedAt": "2026-09-04T14:30:02Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T08:37:19Z",
@@ -123,7 +166,9 @@
   "isFork": false,
   "name": "android-talesofcrestoria-doc",
   "pushedAt": "2026-08-29T23:06:19Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T23:02:57Z",
@@ -132,7 +177,12 @@
   "isFork": false,
   "name": "android-talesofluminaria-doc",
   "pushedAt": "2026-09-02T20:27:18Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-31T00:49:17Z",
@@ -141,7 +191,9 @@
   "isFork": false,
   "name": "apple2-gamelist-doc",
   "pushedAt": "2026-10-31T00:49:23Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-10-31T00:48:02Z",
@@ -150,7 +202,9 @@
   "isFork": false,
   "name": "apple2-theoregontrail-doc",
   "pushedAt": "2026-10-31T00:48:10Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-30T23:22:59Z",
@@ -159,7 +213,9 @@
   "isFork": false,
   "name": "apple2-wizardryiv-doc",
   "pushedAt": "2026-10-31T00:49:40Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-11-06T21:19:21Z",
@@ -168,7 +224,12 @@
   "isFork": false,
   "name": "bpc-emu",
   "pushedAt": "2026-11-06T21:21:38Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-11-01T22:07:59Z",
@@ -177,7 +238,12 @@
   "isFork": false,
   "name": "casiolator",
   "pushedAt": "2026-11-01T23:42:11Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-29T07:07:49Z",
@@ -186,7 +252,9 @@
   "isFork": false,
   "name": "cd32-alfredchicken-doc",
   "pushedAt": "2026-08-29T07:19:40Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T12:08:48Z",
@@ -194,8 +262,10 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-banshee-doc",
-  "pushedAt": "2026-08-28T12:08:52Z",
-  "stargazerCount": 0
+  "pushedAt": "2026-11-15T19:07:14Z",
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T16:41:54Z",
@@ -204,7 +274,9 @@
   "isFork": false,
   "name": "cd32-dragonstone-doc",
   "pushedAt": "2026-08-27T16:47:43Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T13:11:16Z",
@@ -213,7 +285,9 @@
   "isFork": false,
   "name": "cd32-fireandice-doc",
   "pushedAt": "2026-08-28T13:12:52Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T07:57:05Z",
@@ -222,7 +296,9 @@
   "isFork": false,
   "name": "cd32-gamelist-doc",
   "pushedAt": "2026-09-17T19:47:13Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T07:48:00Z",
@@ -231,7 +307,9 @@
   "isFork": false,
   "name": "cd32-gloom-doc",
   "pushedAt": "2026-08-28T08:15:45Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T10:57:13Z",
@@ -240,7 +318,9 @@
   "isFork": false,
   "name": "cd32-guardian-doc",
   "pushedAt": "2026-08-28T10:57:17Z",
-  "stargazerCount": 0
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T16:30:47Z",
@@ -249,7 +329,9 @@
   "isFork": false,
   "name": "cd32-gunship2000-doc",
   "pushedAt": "2026-08-28T16:41:35Z",
-  "stargazerCount": 0
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T09:40:25Z",
@@ -258,7 +340,9 @@
   "isFork": false,
   "name": "cd32-heroquest2-doc",
   "pushedAt": "2026-08-28T09:40:29Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T09:12:04Z",
@@ -267,7 +351,9 @@
   "isFork": false,
   "name": "cd32-jamespond2-doc",
   "pushedAt": "2026-08-29T09:22:18Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T21:44:50Z",
@@ -276,7 +362,9 @@
   "isFork": false,
   "name": "cd32-legends-doc",
   "pushedAt": "2026-08-27T21:44:55Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T23:11:10Z",
@@ -285,7 +373,9 @@
   "isFork": false,
   "name": "cd32-liberation-doc",
   "pushedAt": "2026-08-27T23:22:43Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T17:58:30Z",
@@ -294,7 +384,9 @@
   "isFork": false,
   "name": "cd32-marvinsmarvellousadventure-doc",
   "pushedAt": "2026-08-27T18:05:41Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T06:11:00Z",
@@ -303,7 +395,9 @@
   "isFork": false,
   "name": "cd32-microcosm-doc",
   "pushedAt": "2026-08-28T06:26:49Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T23:18:26Z",
@@ -312,7 +406,9 @@
   "isFork": false,
   "name": "cd32-myth-doc",
   "pushedAt": "2026-08-28T23:18:31Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T16:46:58Z",
@@ -321,7 +417,9 @@
   "isFork": false,
   "name": "cd32-platformnotes-doc",
   "pushedAt": "2026-09-17T19:47:17Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-17T19:46:29Z",
@@ -330,7 +428,9 @@
   "isFork": false,
   "name": "cd32-powerdrive-doc",
   "pushedAt": "2026-09-17T19:46:45Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T19:01:20Z",
@@ -339,7 +439,9 @@
   "isFork": false,
   "name": "cd32-prey-doc",
   "pushedAt": "2026-08-27T19:32:34Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T17:39:28Z",
@@ -348,7 +450,9 @@
   "isFork": false,
   "name": "cd32-superfrog-doc",
   "pushedAt": "2026-08-28T17:39:34Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T20:34:48Z",
@@ -357,7 +461,9 @@
   "isFork": false,
   "name": "cd32-thesperislegacy-doc",
   "pushedAt": "2026-08-27T20:48:28Z",
-  "stargazerCount": 0
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-28T14:28:01Z",
@@ -366,7 +472,9 @@
   "isFork": false,
   "name": "cd32-universe-doc",
   "pushedAt": "2026-08-28T14:42:51Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T12:18:09Z",
@@ -375,7 +483,9 @@
   "isFork": false,
   "name": "cdi-avisittosesamestreetletters-doc",
   "pushedAt": "2026-08-31T12:18:14Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T15:29:22Z",
@@ -384,7 +494,9 @@
   "isFork": false,
   "name": "cdi-burncycle-doc",
   "pushedAt": "2026-08-31T15:29:27Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T07:57:12Z",
@@ -393,7 +505,9 @@
   "isFork": false,
   "name": "cdi-gamelist-doc",
   "pushedAt": "2026-08-31T15:29:41Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-08-31T10:33:41Z",
@@ -402,7 +516,9 @@
   "isFork": false,
   "name": "cdi-laserlords-doc",
   "pushedAt": "2026-08-31T10:37:23Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T13:22:46Z",
@@ -411,7 +527,9 @@
   "isFork": false,
   "name": "cdi-linkthefacesofevil-doc",
   "pushedAt": "2026-08-31T10:33:58Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T14:29:19Z",
@@ -420,7 +538,9 @@
   "isFork": false,
   "name": "cdi-merlinsapprentice-doc",
   "pushedAt": "2026-08-31T10:34:02Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T13:20:07Z",
@@ -429,7 +549,9 @@
   "isFork": false,
   "name": "cdi-origami-doc",
   "pushedAt": "2026-08-31T10:34:00Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T13:39:29Z",
@@ -438,7 +560,9 @@
   "isFork": false,
   "name": "cdi-platformnotes-doc",
   "pushedAt": "2026-08-31T15:29:39Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-08-27T15:27:42Z",
@@ -447,7 +571,9 @@
   "isFork": false,
   "name": "cdi-theapprentice-doc",
   "pushedAt": "2026-08-31T10:34:04Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T12:07:05Z",
@@ -456,7 +582,9 @@
   "isFork": false,
   "name": "cdi-ultracdisoccer-doc",
   "pushedAt": "2026-08-31T10:34:06Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-11-08T20:37:33Z",
@@ -465,7 +593,12 @@
   "isFork": false,
   "name": "cdinet",
   "pushedAt": "2026-11-08T20:37:44Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-11-04T17:27:29Z",
@@ -474,7 +607,12 @@
   "isFork": false,
   "name": "cdipc",
   "pushedAt": "2026-11-08T20:38:00Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-05-10T19:14:33Z",
@@ -483,7 +621,12 @@
   "isFork": false,
   "name": "chiproll",
   "pushedAt": "2026-07-25T10:06:28Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "JavaScript",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-23T12:21:29Z",
@@ -492,7 +635,9 @@
   "isFork": false,
   "name": "coleco-ff",
   "pushedAt": "2026-10-02T06:53:19Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": null
  },
  {
   "createdAt": "2026-09-03T20:57:01Z",
@@ -501,7 +646,9 @@
   "isFork": false,
   "name": "dc-dinocrisis-doc",
   "pushedAt": "2026-09-03T20:58:38Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T20:44:09Z",
@@ -510,7 +657,9 @@
   "isFork": false,
   "name": "dc-gamelist-doc",
   "pushedAt": "2026-09-07T20:31:00Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-05-06T19:20:36Z",
@@ -519,7 +668,12 @@
   "isFork": true,
   "name": "dc-lba2",
   "pushedAt": "2026-10-02T15:44:49Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "C++",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
  },
  {
   "createdAt": "2026-09-02T20:44:06Z",
@@ -528,7 +682,9 @@
   "isFork": false,
   "name": "dc-platformnotes-doc",
   "pushedAt": "2026-09-03T20:57:40Z",
-  "stargazerCount": 0
+  "stargazerCount": 1,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-09-03T19:07:42Z",
@@ -537,7 +693,9 @@
   "isFork": false,
   "name": "dc-sonicadventure-doc",
   "pushedAt": "2026-09-03T19:07:47Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-11-06T19:41:52Z",
@@ -546,7 +704,12 @@
   "isFork": false,
   "name": "didjemu",
   "pushedAt": "2026-11-06T19:42:04Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-07T06:09:45Z",
@@ -555,7 +718,9 @@
   "isFork": false,
   "name": "dos-platformnotes-doc",
   "pushedAt": "2026-09-11T20:11:54Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-11T21:15:59Z",
@@ -564,7 +729,12 @@
   "isFork": false,
   "name": "ds-lba",
   "pushedAt": "2026-10-02T15:44:53Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "C",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
  },
  {
   "createdAt": "2026-10-02T19:23:55Z",
@@ -572,8 +742,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "ecliptic",
-  "pushedAt": "2026-10-02T20:15:32Z",
-  "stargazerCount": 2
+  "pushedAt": "2026-11-25T18:54:49Z",
+  "stargazerCount": 5,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-08T01:00:57Z",
@@ -582,7 +757,12 @@
   "isFork": false,
   "name": "fcf-bufo",
   "pushedAt": "2026-08-17T05:47:38Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Assembly",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-08T12:31:21Z",
@@ -591,7 +771,12 @@
   "isFork": false,
   "name": "fcf-quest",
   "pushedAt": "2026-08-11T18:54:03Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Assembly",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-18T07:21:00Z",
@@ -600,7 +785,12 @@
   "isFork": false,
   "name": "flick",
   "pushedAt": "2026-11-11T09:38:49Z",
-  "stargazerCount": 0
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-21T17:36:30Z",
@@ -609,7 +799,12 @@
   "isFork": false,
   "name": "fmtownskit",
   "pushedAt": "2026-10-23T06:53:33Z",
-  "stargazerCount": 1
+  "stargazerCount": 2,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-03T17:36:06Z",
@@ -618,7 +813,26 @@
   "isFork": false,
   "name": "gamewave-doom",
   "pushedAt": "2026-10-03T18:44:01Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Lua",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
+ },
+ {
+  "createdAt": "2026-11-12T20:24:18Z",
+  "description": "Nintendo Game Boy / Game Boy Color reverse engineering and static recompilation: an SM83-to-C++ recompiler and an LCD/sound/cartridge runtime under it; the whole library runs native, frame-identical to the interpreter.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "gbkit",
+  "pushedAt": "2026-11-18T16:44:50Z",
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-27T22:41:26Z",
@@ -627,7 +841,12 @@
   "isFork": false,
   "name": "gc-talesofsymphonia-doc",
   "pushedAt": "2026-09-02T20:27:20Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-20T12:35:31Z",
@@ -636,7 +855,12 @@
   "isFork": false,
   "name": "hs-lba",
   "pushedAt": "2026-11-12T15:28:41Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
  },
  {
   "createdAt": "2026-06-23T22:24:48Z",
@@ -644,8 +868,24 @@
   "isArchived": true,
   "isFork": false,
   "name": "hyperscan-homebrew",
-  "pushedAt": "2026-11-12T15:25:49Z",
-  "stargazerCount": 2
+  "pushedAt": "2026-11-12T15:43:40Z",
+  "stargazerCount": 2,
+  "language": null,
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
+  "createdAt": "2026-11-28T18:01:03Z",
+  "description": "Indiana Jones and the Fate of Atlantis on the Atari Jaguar: a SCUMM v5 interpreter transcribed from ScummVM, iMUSE AdLib music on the DSP. BYOA: bring your own game.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "jag-indianajonesfoa",
+  "pushedAt": "2026-11-28T18:01:09Z",
+  "stargazerCount": 0,
+  "language": "C",
+  "license": null
  },
  {
   "createdAt": "2026-09-23T10:32:01Z",
@@ -653,8 +893,38 @@
   "isArchived": false,
   "isFork": false,
   "name": "jag-lba",
-  "pushedAt": "2026-10-02T15:45:00Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-11-26T09:18:07Z",
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
+ },
+ {
+  "createdAt": "2026-11-25T19:59:14Z",
+  "description": "The Secret of Monkey Island on the Atari Jaguar: a SCUMM v4 interpreter transcribed from ScummVM, played through on real hardware (bring your own game data)",
+  "isArchived": false,
+  "isFork": false,
+  "name": "jag-monkeyisland",
+  "pushedAt": "2026-12-01T08:14:17Z",
+  "stargazerCount": 0,
+  "language": "C",
+  "license": null
+ },
+ {
+  "createdAt": "2026-11-24T09:34:38Z",
+  "description": "SkyRoads (1993) ported to the Atari Jaguar: road on the GPU, the original AdLib music synthesised on the DSP, intro and menus from the original program, saves in the cartridge EEPROM. Bring your own assets.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "jag-skyroads",
+  "pushedAt": "2026-11-24T09:35:42Z",
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T07:15:25Z",
@@ -663,7 +933,12 @@
   "isFork": false,
   "name": "keitai-talesoftactics-doc",
   "pushedAt": "2026-08-28T07:16:16Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-20T12:34:02Z",
@@ -672,7 +947,23 @@
   "isFork": true,
   "name": "mame",
   "pushedAt": "2026-09-20T12:36:03Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": null
+ },
+ {
+  "createdAt": "2026-11-16T10:31:17Z",
+  "description": "Sega Mega Drive / Genesis reverse engineering and static recompilation: a 68000-to-C++ recompiler and a VDP/Z80/YM2612/cartridge runtime under it; the whole library recompiled, identical to the interpreter in lockstep.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "mdkit",
+  "pushedAt": "2026-11-19T02:04:21Z",
+  "stargazerCount": 1,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-11-04T15:42:07Z",
@@ -681,7 +972,12 @@
   "isFork": false,
   "name": "mobigoemu",
   "pushedAt": "2026-11-04T15:43:24Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-19T10:26:36Z",
@@ -690,7 +986,12 @@
   "isFork": false,
   "name": "n64-lba2",
   "pushedAt": "2026-10-02T15:44:45Z",
-  "stargazerCount": 7
+  "stargazerCount": 7,
+  "language": "C++",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
  },
  {
   "createdAt": "2026-08-29T07:26:19Z",
@@ -699,7 +1000,12 @@
   "isFork": false,
   "name": "nds-talesofhearts-doc",
   "pushedAt": "2026-09-02T20:27:21Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T14:19:15Z",
@@ -708,7 +1014,12 @@
   "isFork": false,
   "name": "nds-talesofinnocence-doc",
   "pushedAt": "2026-09-02T20:27:24Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T12:40:06Z",
@@ -717,7 +1028,12 @@
   "isFork": false,
   "name": "nds-talesofthetempest-doc",
   "pushedAt": "2026-09-02T20:27:27Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-09T21:28:09Z",
@@ -725,8 +1041,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "ndskit",
-  "pushedAt": "2026-10-30T19:59:12Z",
-  "stargazerCount": 2
+  "pushedAt": "2026-12-06T14:33:05Z",
+  "stargazerCount": 5,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-11-04T18:52:29Z",
@@ -735,7 +1056,9 @@
   "isFork": false,
   "name": "ngpc-dreamcast-link-cable",
   "pushedAt": "2026-11-05T03:46:24Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-06-23T22:25:01Z",
@@ -744,7 +1067,12 @@
   "isFork": false,
   "name": "ngpc-homebrew-notes",
   "pushedAt": "2026-11-12T15:28:46Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": null,
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-11-06T22:22:39Z",
@@ -753,7 +1081,12 @@
   "isFork": false,
   "name": "pasogo-emu",
   "pushedAt": "2026-11-06T22:23:19Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-30T10:59:37Z",
@@ -762,7 +1095,9 @@
   "isFork": false,
   "name": "pc-1000miglia-doc",
   "pushedAt": "2026-09-02T22:52:26Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-23T11:19:19Z",
@@ -771,7 +1106,12 @@
   "isFork": false,
   "name": "pc-3ddotgameheroes",
   "pushedAt": "2026-10-23T19:24:51Z",
-  "stargazerCount": 0
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-21T17:37:03Z",
@@ -780,7 +1120,12 @@
   "isFork": false,
   "name": "pc-4ddriving",
   "pushedAt": "2026-10-23T06:53:21Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-30T09:32:57Z",
@@ -789,7 +1134,9 @@
   "isFork": false,
   "name": "pc-883d-doc",
   "pushedAt": "2026-08-30T09:36:30Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-22T22:41:48Z",
@@ -798,7 +1145,12 @@
   "isFork": false,
   "name": "pc-abelsmt",
   "pushedAt": "2026-10-23T06:53:24Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-08T19:55:22Z",
@@ -807,7 +1159,9 @@
   "isFork": false,
   "name": "pc-academagia-doc",
   "pushedAt": "2026-09-08T19:55:38Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-30T21:58:25Z",
@@ -816,7 +1170,9 @@
   "isFork": false,
   "name": "pc-ageofwonders2-doc",
   "pushedAt": "2026-08-30T21:58:29Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-06T14:34:02Z",
@@ -825,7 +1181,12 @@
   "isFork": false,
   "name": "pc-albertodyssey",
   "pushedAt": "2026-10-12T07:22:18Z",
-  "stargazerCount": 1
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-01T12:14:43Z",
@@ -834,7 +1195,9 @@
   "isFork": false,
   "name": "pc-allodsonline-doc",
   "pushedAt": "2026-09-01T12:14:48Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-26T05:43:30Z",
@@ -843,7 +1206,12 @@
   "isFork": false,
   "name": "pc-arcrisefantasia",
   "pushedAt": "2026-11-12T08:56:59Z",
-  "stargazerCount": 4
+  "stargazerCount": 4,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-29T11:24:23Z",
@@ -852,7 +1220,9 @@
   "isFork": false,
   "name": "pc-baronbaldric-doc",
   "pushedAt": "2026-08-29T12:44:20Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T07:21:02Z",
@@ -861,7 +1231,9 @@
   "isFork": false,
   "name": "pc-battlebugs-doc",
   "pushedAt": "2026-08-27T08:10:50Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-11T09:00:07Z",
@@ -870,7 +1242,9 @@
   "isFork": false,
   "name": "pc-bianconatale-doc",
   "pushedAt": "2026-09-11T09:00:21Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T22:53:22Z",
@@ -879,7 +1253,9 @@
   "isFork": false,
   "name": "pc-bloodandlace-doc",
   "pushedAt": "2026-08-30T00:35:38Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T10:02:31Z",
@@ -888,7 +1264,9 @@
   "isFork": false,
   "name": "pc-brokensword3-doc",
   "pushedAt": "2026-09-02T14:29:48Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T15:53:31Z",
@@ -897,7 +1275,9 @@
   "isFork": false,
   "name": "pc-brokensword4-doc",
   "pushedAt": "2026-09-02T15:53:37Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T18:47:39Z",
@@ -906,7 +1286,9 @@
   "isFork": false,
   "name": "pc-brokensword5-doc",
   "pushedAt": "2026-09-02T18:47:43Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-12T10:56:50Z",
@@ -915,7 +1297,9 @@
   "isFork": false,
   "name": "pc-bumpy-doc",
   "pushedAt": "2026-09-12T10:57:07Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-30T23:52:57Z",
@@ -924,7 +1308,9 @@
   "isFork": false,
   "name": "pc-canediterracotta-doc",
   "pushedAt": "2026-08-30T23:53:03Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-03T22:24:10Z",
@@ -933,7 +1319,9 @@
   "isFork": false,
   "name": "pc-capcombeatemupbundle-doc",
   "pushedAt": "2026-09-03T22:29:23Z",
-  "stargazerCount": 0
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-21T08:02:14Z",
@@ -942,7 +1330,12 @@
   "isFork": false,
   "name": "pc-castlevaniajudgment",
   "pushedAt": "2026-11-12T08:57:10Z",
-  "stargazerCount": 6
+  "stargazerCount": 6,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-17T13:24:03Z",
@@ -951,7 +1344,9 @@
   "isFork": false,
   "name": "pc-celltosingularity-doc",
   "pushedAt": "2026-09-17T13:26:55Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-01T13:39:31Z",
@@ -960,7 +1355,9 @@
   "isFork": false,
   "name": "pc-clic0297-doc",
   "pushedAt": "2026-09-01T14:43:31Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T07:31:51Z",
@@ -969,7 +1366,9 @@
   "isFork": false,
   "name": "pc-clic11-doc",
   "pushedAt": "2026-08-31T07:31:55Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-26T05:15:10Z",
@@ -978,7 +1377,12 @@
   "isFork": false,
   "name": "pc-conduit2",
   "pushedAt": "2026-11-12T08:56:56Z",
-  "stargazerCount": 5
+  "stargazerCount": 5,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-27T09:06:12Z",
@@ -987,7 +1391,9 @@
   "isFork": false,
   "name": "pc-corridor7-doc",
   "pushedAt": "2026-08-27T09:23:21Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-08T17:52:50Z",
@@ -996,7 +1402,12 @@
   "isFork": false,
   "name": "pc-crashnburn",
   "pushedAt": "2026-10-20T23:20:44Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-03T16:37:31Z",
@@ -1005,7 +1416,9 @@
   "isFork": false,
   "name": "pc-cruiseforacorpse-doc",
   "pushedAt": "2026-09-03T16:47:47Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T06:47:41Z",
@@ -1014,7 +1427,9 @@
   "isFork": false,
   "name": "pc-deadlypremonitiondc-doc",
   "pushedAt": "2026-11-11T22:07:46Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-26T17:35:42Z",
@@ -1023,7 +1438,12 @@
   "isFork": false,
   "name": "pc-deepfear",
   "pushedAt": "2026-10-12T07:22:15Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-20T23:08:25Z",
@@ -1032,7 +1452,12 @@
   "isFork": false,
   "name": "pc-demolitionman",
   "pushedAt": "2026-10-23T06:53:15Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-11T18:38:09Z",
@@ -1041,7 +1466,9 @@
   "isFork": false,
   "name": "pc-demonsforge-doc",
   "pushedAt": "2026-09-11T18:38:27Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-08T22:41:14Z",
@@ -1050,7 +1477,12 @@
   "isFork": false,
   "name": "pc-doctorhauzer",
   "pushedAt": "2026-10-23T06:53:09Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-12T07:22:32Z",
@@ -1059,7 +1491,12 @@
   "isFork": false,
   "name": "pc-dodonpachi",
   "pushedAt": "2026-10-12T07:22:38Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-06T17:53:04Z",
@@ -1068,7 +1505,12 @@
   "isFork": false,
   "name": "pc-dragonballlegend",
   "pushedAt": "2026-10-12T07:22:21Z",
-  "stargazerCount": 4
+  "stargazerCount": 5,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-26T04:50:33Z",
@@ -1077,7 +1519,12 @@
   "isFork": false,
   "name": "pc-dragonquestswords",
   "pushedAt": "2026-11-12T08:56:53Z",
-  "stargazerCount": 7
+  "stargazerCount": 8,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-26T11:51:54Z",
@@ -1086,7 +1533,12 @@
   "isFork": false,
   "name": "pc-dungeonhack-doc",
   "pushedAt": "2026-08-26T12:33:08Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-19T14:13:58Z",
@@ -1095,7 +1547,12 @@
   "isFork": false,
   "name": "pc-dynastywarriors2",
   "pushedAt": "2026-10-23T06:53:17Z",
-  "stargazerCount": 3
+  "stargazerCount": 3,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-09T17:12:12Z",
@@ -1104,7 +1561,12 @@
   "isFork": false,
   "name": "pc-escapefrommonstermanor",
   "pushedAt": "2026-10-23T06:53:11Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": null,
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-23T13:25:31Z",
@@ -1113,7 +1575,12 @@
   "isFork": false,
   "name": "pc-extermination",
   "pushedAt": "2026-10-23T06:53:38Z",
-  "stargazerCount": 1
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-26T15:11:42Z",
@@ -1122,7 +1589,12 @@
   "isFork": false,
   "name": "pc-ff5-doc",
   "pushedAt": "2026-08-26T16:33:38Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-21T13:43:51Z",
@@ -1131,7 +1603,12 @@
   "isFork": false,
   "name": "pc-ffcceotwii",
   "pushedAt": "2026-11-12T08:57:12Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-26T08:06:48Z",
@@ -1140,7 +1617,9 @@
   "isFork": false,
   "name": "pc-fftype0-doc",
   "pushedAt": "2026-08-26T09:02:08Z",
-  "stargazerCount": 1
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T21:13:02Z",
@@ -1149,7 +1628,9 @@
   "isFork": false,
   "name": "pc-finalfantasy11-doc",
   "pushedAt": "2026-09-03T13:10:31Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-30T19:59:16Z",
@@ -1157,8 +1638,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-finalfantasy12revenantwings",
-  "pushedAt": "2026-10-30T19:59:47Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-12-06T14:33:23Z",
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-07T11:22:42Z",
@@ -1167,7 +1653,9 @@
   "isFork": false,
   "name": "pc-finalfantasy7-doc",
   "pushedAt": "2026-09-07T11:22:46Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T23:29:13Z",
@@ -1176,7 +1664,9 @@
   "isFork": false,
   "name": "pc-finalfantasy8-doc",
   "pushedAt": "2026-08-31T23:33:33Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-01T13:32:23Z",
@@ -1185,7 +1675,12 @@
   "isFork": false,
   "name": "pc-finalfantasycrystalbearers",
   "pushedAt": "2026-11-12T08:57:08Z",
-  "stargazerCount": 1
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-01T18:03:19Z",
@@ -1194,7 +1689,9 @@
   "isFork": false,
   "name": "pc-flightoftheamazonqueen-doc",
   "pushedAt": "2026-09-01T18:03:30Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T07:57:27Z",
@@ -1203,7 +1700,9 @@
   "isFork": false,
   "name": "pc-gamelist-doc",
   "pushedAt": "2026-10-30T23:24:21Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-30T00:33:23Z",
@@ -1212,7 +1711,9 @@
   "isFork": false,
   "name": "pc-grandefratello-doc",
   "pushedAt": "2026-08-30T13:27:40Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-26T17:54:18Z",
@@ -1221,7 +1722,9 @@
   "isFork": false,
   "name": "pc-grandiahd-doc",
   "pushedAt": "2026-08-26T17:54:37Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-30T13:24:36Z",
@@ -1230,7 +1733,9 @@
   "isFork": false,
   "name": "pc-harrypotter1-doc",
   "pushedAt": "2026-08-30T19:18:48Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-30T19:18:56Z",
@@ -1239,7 +1744,9 @@
   "isFork": false,
   "name": "pc-harrypotter4-doc",
   "pushedAt": "2026-08-30T19:18:59Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-30T19:19:09Z",
@@ -1248,7 +1755,9 @@
   "isFork": false,
   "name": "pc-harrypotter5-doc",
   "pushedAt": "2026-08-30T19:19:14Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-08T07:32:17Z",
@@ -1257,7 +1766,9 @@
   "isFork": false,
   "name": "pc-heretickingdoms-doc",
   "pushedAt": "2026-09-08T07:32:31Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T10:19:55Z",
@@ -1266,7 +1777,9 @@
   "isFork": false,
   "name": "pc-heroquest-doc",
   "pushedAt": "2026-08-29T10:19:58Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-10T14:25:39Z",
@@ -1275,7 +1788,9 @@
   "isFork": false,
   "name": "pc-hexxagon-doc",
   "pushedAt": "2026-09-10T14:31:59Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-25T16:24:15Z",
@@ -1284,7 +1799,9 @@
   "isFork": false,
   "name": "pc-highlander",
   "pushedAt": "2026-11-11T23:30:00Z",
-  "stargazerCount": 6
+  "stargazerCount": 6,
+  "language": "C",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T09:01:30Z",
@@ -1293,7 +1810,9 @@
   "isFork": false,
   "name": "pc-hugoshouseofhorrors-doc",
   "pushedAt": "2026-09-07T09:01:36Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T10:24:19Z",
@@ -1302,7 +1821,9 @@
   "isFork": false,
   "name": "pc-hurl-doc",
   "pushedAt": "2026-08-27T11:07:25Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-09T08:13:41Z",
@@ -1311,7 +1832,9 @@
   "isFork": false,
   "name": "pc-iamsetsuna-doc",
   "pushedAt": "2026-09-09T08:19:36Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-10T10:18:41Z",
@@ -1320,7 +1843,9 @@
   "isFork": false,
   "name": "pc-ilgrandegiocoditangentopoli-doc",
   "pushedAt": "2026-09-10T10:57:09Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-01T16:28:45Z",
@@ -1329,7 +1854,9 @@
   "isFork": false,
   "name": "pc-ilmiocomputer0206-doc",
   "pushedAt": "2026-09-01T16:28:52Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-23T11:05:17Z",
@@ -1338,7 +1865,12 @@
   "isFork": false,
   "name": "pc-immercenary",
   "pushedAt": "2026-10-23T06:53:06Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-24T15:01:53Z",
@@ -1347,7 +1879,9 @@
   "isFork": false,
   "name": "pc-infiniteundiscovery",
   "pushedAt": "2026-09-23T07:57:56Z",
-  "stargazerCount": 8
+  "stargazerCount": 8,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T14:39:26Z",
@@ -1356,7 +1890,9 @@
   "isFork": false,
   "name": "pc-inquisitor-doc",
   "pushedAt": "2026-09-07T14:45:04Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-08T17:29:11Z",
@@ -1365,7 +1901,9 @@
   "isFork": false,
   "name": "pc-karmaflow-doc",
   "pushedAt": "2026-09-08T17:29:32Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T05:33:27Z",
@@ -1374,7 +1912,9 @@
   "isFork": false,
   "name": "pc-kingsofthebeach-doc",
   "pushedAt": "2026-09-07T05:33:32Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T21:27:43Z",
@@ -1383,7 +1923,9 @@
   "isFork": false,
   "name": "pc-landsoflore-doc",
   "pushedAt": "2026-08-31T21:31:35Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-01T08:37:50Z",
@@ -1392,7 +1934,9 @@
   "isFork": false,
   "name": "pc-leathergoddessesofphobos-doc",
   "pushedAt": "2026-09-01T08:37:55Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-04T17:53:07Z",
@@ -1401,7 +1945,9 @@
   "isFork": false,
   "name": "pc-linksthechallengeofgolf-doc",
   "pushedAt": "2026-09-06T18:57:14Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-17T06:25:45Z",
@@ -1410,7 +1956,9 @@
   "isFork": false,
   "name": "pc-losthorizon-doc",
   "pushedAt": "2026-09-17T06:25:57Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-30T07:54:26Z",
@@ -1419,7 +1967,9 @@
   "isFork": false,
   "name": "pc-lucignolo-doc",
   "pushedAt": "2026-08-30T07:58:52Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-10T22:15:04Z",
@@ -1427,8 +1977,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-lufiacots",
-  "pushedAt": "2026-10-30T19:59:56Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-12-06T14:33:26Z",
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-07-23T22:37:04Z",
@@ -1437,7 +1992,12 @@
   "isFork": false,
   "name": "pc-mediacatalog",
   "pushedAt": "2026-08-13T08:10:02Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "C#",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-31T17:00:29Z",
@@ -1446,7 +2006,9 @@
   "isFork": false,
   "name": "pc-megaman-doc",
   "pushedAt": "2026-08-31T18:43:26Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T18:39:05Z",
@@ -1455,7 +2017,9 @@
   "isFork": false,
   "name": "pc-megaman3-doc",
   "pushedAt": "2026-08-31T18:44:34Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-26T07:57:18Z",
@@ -1464,7 +2028,12 @@
   "isFork": false,
   "name": "pc-megamanxcm",
   "pushedAt": "2026-11-12T08:57:02Z",
-  "stargazerCount": 7
+  "stargazerCount": 10,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-26T21:07:38Z",
@@ -1473,7 +2042,9 @@
   "isFork": false,
   "name": "pc-meridian59-doc",
   "pushedAt": "2026-08-26T21:07:55Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-23T14:19:38Z",
@@ -1482,7 +2053,12 @@
   "isFork": false,
   "name": "pc-mikie",
   "pushedAt": "2026-10-02T07:15:00Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-26T09:51:13Z",
@@ -1491,7 +2067,9 @@
   "isFork": false,
   "name": "pc-mm-doc",
   "pushedAt": "2026-08-26T13:28:10Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-30T22:26:54Z",
@@ -1500,7 +2078,12 @@
   "isFork": false,
   "name": "pc-monsterhunter3",
   "pushedAt": "2026-11-12T08:57:05Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-12T20:06:47Z",
@@ -1509,7 +2092,9 @@
   "isFork": false,
   "name": "pc-monstrum-doc",
   "pushedAt": "2026-09-12T20:08:57Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-09T21:28:14Z",
@@ -1517,8 +2102,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-moon",
-  "pushedAt": "2026-10-30T19:59:52Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-12-06T14:33:29Z",
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-08T13:24:33Z",
@@ -1527,7 +2117,9 @@
   "isFork": false,
   "name": "pc-motoracer-doc",
   "pushedAt": "2026-09-08T17:14:12Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-29T12:41:33Z",
@@ -1536,7 +2128,9 @@
   "isFork": false,
   "name": "pc-mystictowers-doc",
   "pushedAt": "2026-08-29T12:41:39Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T10:22:43Z",
@@ -1545,7 +2139,9 @@
   "isFork": false,
   "name": "pc-nitemare3d-doc",
   "pushedAt": "2026-08-27T10:51:03Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-09T21:28:18Z",
@@ -1553,8 +2149,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-nostalgia",
-  "pushedAt": "2026-10-30T19:59:54Z",
-  "stargazerCount": 0
+  "pushedAt": "2026-12-06T14:33:32Z",
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-11T15:36:03Z",
@@ -1563,7 +2164,9 @@
   "isFork": false,
   "name": "pc-outrun-doc",
   "pushedAt": "2026-09-11T15:36:14Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-01T07:23:40Z",
@@ -1572,7 +2175,9 @@
   "isFork": false,
   "name": "pc-plunderedhearts-doc",
   "pushedAt": "2026-09-01T07:23:45Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-11T22:03:23Z",
@@ -1581,7 +2186,9 @@
   "isFork": false,
   "name": "pc-polanie-doc",
   "pushedAt": "2026-09-11T22:03:29Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-04T20:40:10Z",
@@ -1590,7 +2197,9 @@
   "isFork": false,
   "name": "pc-popcorn-doc",
   "pushedAt": "2026-09-04T20:45:17Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T06:11:15Z",
@@ -1599,7 +2208,9 @@
   "isFork": false,
   "name": "pc-princeofqin-doc",
   "pushedAt": "2026-08-27T06:11:19Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-22T12:34:38Z",
@@ -1608,7 +2219,12 @@
   "isFork": false,
   "name": "pc-ragnarokodysseyace",
   "pushedAt": "2026-10-23T19:24:40Z",
-  "stargazerCount": 7
+  "stargazerCount": 9,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-01T20:08:07Z",
@@ -1617,7 +2233,9 @@
   "isFork": false,
   "name": "pc-residentevil-doc",
   "pushedAt": "2026-09-01T20:08:12Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-01T22:22:45Z",
@@ -1626,7 +2244,9 @@
   "isFork": false,
   "name": "pc-residentevil2-doc",
   "pushedAt": "2026-09-01T22:26:53Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-10T12:39:15Z",
@@ -1635,7 +2255,9 @@
   "isFork": false,
   "name": "pc-rovescino-doc",
   "pushedAt": "2026-09-10T12:41:55Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-09T12:11:52Z",
@@ -1644,7 +2266,9 @@
   "isFork": false,
   "name": "pc-rpgmaker2000-doc",
   "pushedAt": "2026-09-09T12:19:46Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-09T14:14:50Z",
@@ -1653,7 +2277,9 @@
   "isFork": false,
   "name": "pc-rpgmaker2003-doc",
   "pushedAt": "2026-09-09T14:31:42Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-23T18:32:47Z",
@@ -1662,7 +2288,12 @@
   "isFork": false,
   "name": "pc-rpgmaker3",
   "pushedAt": "2026-10-02T15:45:24Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-09T10:04:28Z",
@@ -1671,7 +2302,9 @@
   "isFork": false,
   "name": "pc-rpgmaker95-doc",
   "pushedAt": "2026-09-09T14:24:07Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-10T08:44:09Z",
@@ -1680,7 +2313,9 @@
   "isFork": false,
   "name": "pc-rpgmakermv-doc",
   "pushedAt": "2026-09-10T08:48:30Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-09T23:06:47Z",
@@ -1689,7 +2324,9 @@
   "isFork": false,
   "name": "pc-rpgmakervxace-doc",
   "pushedAt": "2026-09-09T23:08:47Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-09T16:40:43Z",
@@ -1698,7 +2335,9 @@
   "isFork": false,
   "name": "pc-rpgmakerxp-doc",
   "pushedAt": "2026-09-09T16:42:23Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-01T10:04:30Z",
@@ -1707,7 +2346,9 @@
   "isFork": false,
   "name": "pc-samandmaxhittheroad-doc",
   "pushedAt": "2026-09-01T10:04:34Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-04T10:31:23Z",
@@ -1716,7 +2357,9 @@
   "isFork": false,
   "name": "pc-samandmaxseasonone-doc",
   "pushedAt": "2026-09-04T10:31:29Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T11:57:22Z",
@@ -1725,7 +2368,9 @@
   "isFork": false,
   "name": "pc-sargon5-doc",
   "pushedAt": "2026-08-27T11:57:27Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-26T18:45:41Z",
@@ -1734,7 +2379,12 @@
   "isFork": false,
   "name": "pc-secretofmana-doc",
   "pushedAt": "2026-08-26T18:46:00Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-02T22:51:52Z",
@@ -1743,7 +2393,9 @@
   "isFork": false,
   "name": "pc-simulman5-doc",
   "pushedAt": "2026-09-02T22:51:57Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-04T19:23:45Z",
@@ -1752,7 +2404,9 @@
   "isFork": false,
   "name": "pc-skunnybacktotheforest-doc",
   "pushedAt": "2026-09-04T19:25:03Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T18:40:39Z",
@@ -1761,7 +2415,9 @@
   "isFork": false,
   "name": "pc-streetsofkamurocho-doc",
   "pushedAt": "2026-09-07T18:40:52Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-26T09:41:05Z",
@@ -1770,7 +2426,12 @@
   "isFork": false,
   "name": "pc-talesofberseria-doc",
   "pushedAt": "2026-09-02T20:28:11Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-11T20:09:24Z",
@@ -1779,7 +2440,9 @@
   "isFork": false,
   "name": "pc-teenagent-doc",
   "pushedAt": "2026-09-11T20:16:20Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T20:01:36Z",
@@ -1788,7 +2451,9 @@
   "isFork": false,
   "name": "pc-teslaeffect-doc",
   "pushedAt": "2026-08-31T20:01:42Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-01T10:05:09Z",
@@ -1797,7 +2462,12 @@
   "isFork": false,
   "name": "pc-thelaststory",
   "pushedAt": "2026-11-12T09:03:14Z",
-  "stargazerCount": 17
+  "stargazerCount": 28,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-02T08:27:30Z",
@@ -1806,7 +2476,9 @@
   "isFork": false,
   "name": "pc-thelegendofheroes6-doc",
   "pushedAt": "2026-09-02T08:31:26Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T22:21:42Z",
@@ -1815,7 +2487,9 @@
   "isFork": false,
   "name": "pc-themepark-doc",
   "pushedAt": "2026-09-07T22:23:28Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T20:29:54Z",
@@ -1824,7 +2498,9 @@
   "isFork": false,
   "name": "pc-themurderofsonicthehedgehog-doc",
   "pushedAt": "2026-09-07T20:31:42Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-20T21:07:16Z",
@@ -1833,7 +2509,12 @@
   "isFork": false,
   "name": "pc-theneedforspeed",
   "pushedAt": "2026-10-23T06:53:13Z",
-  "stargazerCount": 3
+  "stargazerCount": 3,
+  "language": null,
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-21T17:36:58Z",
@@ -1842,7 +2523,12 @@
   "isFork": false,
   "name": "pc-thequeenofduellist",
   "pushedAt": "2026-10-23T06:53:19Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-17T11:49:10Z",
@@ -1851,7 +2537,9 @@
   "isFork": false,
   "name": "pc-thewardrobe-doc",
   "pushedAt": "2026-09-17T12:17:23Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-31T08:45:30Z",
@@ -1860,7 +2548,9 @@
   "isFork": false,
   "name": "pc-tubularworlds-doc",
   "pushedAt": "2026-08-31T08:45:34Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T16:36:00Z",
@@ -1869,7 +2559,9 @@
   "isFork": false,
   "name": "pc-twinsensquest-doc",
   "pushedAt": "2026-09-07T16:36:11Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-03T13:09:39Z",
@@ -1878,7 +2570,9 @@
   "isFork": false,
   "name": "pc-underground-doc",
   "pushedAt": "2026-09-03T15:14:41Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-23T20:29:54Z",
@@ -1887,7 +2581,12 @@
   "isFork": false,
   "name": "pc-victorious",
   "pushedAt": "2026-11-12T10:25:50Z",
-  "stargazerCount": 2
+  "stargazerCount": 2,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-26T11:12:45Z",
@@ -1896,7 +2595,12 @@
   "isFork": false,
   "name": "pc-virtualhydlide",
   "pushedAt": "2026-10-12T07:22:13Z",
-  "stargazerCount": 5
+  "stargazerCount": 5,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-26T19:35:08Z",
@@ -1905,7 +2609,9 @@
   "isFork": false,
   "name": "pc-wackywheels-doc",
   "pushedAt": "2026-08-26T20:34:33Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-07T07:47:29Z",
@@ -1914,7 +2620,9 @@
   "isFork": false,
   "name": "pc-wizardry-doc",
   "pushedAt": "2026-10-30T23:24:23Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-10-02T19:20:18Z",
@@ -1923,7 +2631,12 @@
   "isFork": false,
   "name": "pc-xjapan",
   "pushedAt": "2026-10-12T07:22:17Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-29T14:38:16Z",
@@ -1932,16 +2645,23 @@
   "isFork": false,
   "name": "pc-zerocomico-doc",
   "pushedAt": "2026-08-29T22:58:52Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-06-23T22:25:35Z",
-  "description": "Networking the Bandai Pippin @WORLD under emulation: upstreamable DingusPPC serial/DBDMA fixes that put the emulated Pippin on the real Internet, plus a homebrew thin-client browser.",
+  "description": "Networking the Bandai Pippin @WORLD under emulation, June 2026: serial-over-DBDMA DingusPPC fixes (since superseded upstream) that put the emulated Pippin on the real Internet, plus a homebrew thin-client browser.",
   "isArchived": false,
   "isFork": false,
   "name": "pippin-homebrew",
-  "pushedAt": "2026-11-12T15:28:43Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-11-12T15:53:51Z",
+  "stargazerCount": 1,
+  "language": null,
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-27T16:18:29Z",
@@ -1950,7 +2670,12 @@
   "isFork": false,
   "name": "ps1-talesofdestiny-doc",
   "pushedAt": "2026-08-27T19:50:41Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-27T19:40:22Z",
@@ -1959,7 +2684,12 @@
   "isFork": false,
   "name": "ps1-talesofeternia-doc",
   "pushedAt": "2026-08-27T19:51:07Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-27T21:17:39Z",
@@ -1968,7 +2698,12 @@
   "isFork": false,
   "name": "ps2-talesofdestiny2-doc",
   "pushedAt": "2026-08-27T21:21:40Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T08:27:05Z",
@@ -1977,7 +2712,12 @@
   "isFork": false,
   "name": "ps2-talesoflegendia-doc",
   "pushedAt": "2026-09-02T20:27:30Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T06:25:44Z",
@@ -1986,7 +2726,12 @@
   "isFork": false,
   "name": "ps2-talesofrebirth-doc",
   "pushedAt": "2026-09-02T20:27:32Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T09:49:59Z",
@@ -1995,7 +2740,12 @@
   "isFork": false,
   "name": "ps2-talesoftheabyss-doc",
   "pushedAt": "2026-09-02T20:27:34Z",
-  "stargazerCount": 2
+  "stargazerCount": 3,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-19T14:13:27Z",
@@ -2004,7 +2754,12 @@
   "isFork": false,
   "name": "ps2kit",
   "pushedAt": "2026-10-20T14:30:28Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-29T14:55:01Z",
@@ -2013,7 +2768,12 @@
   "isFork": false,
   "name": "ps3-talesofxillia-doc",
   "pushedAt": "2026-09-02T20:27:37Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-23T08:24:43Z",
@@ -2022,7 +2782,12 @@
   "isFork": false,
   "name": "ps3kit",
   "pushedAt": "2026-10-23T19:24:28Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-24T17:09:32Z",
@@ -2031,7 +2796,12 @@
   "isFork": false,
   "name": "psx-lba",
   "pushedAt": "2026-10-02T15:45:04Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
  },
  {
   "createdAt": "2026-09-26T11:12:17Z",
@@ -2040,7 +2810,12 @@
   "isFork": false,
   "name": "saturnkit",
   "pushedAt": "2026-10-23T06:53:27Z",
-  "stargazerCount": 3
+  "stargazerCount": 3,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-07-17T15:35:28Z",
@@ -2048,8 +2823,21 @@
   "isArchived": false,
   "isFork": false,
   "name": "silicon-relics",
-  "pushedAt": "2026-11-12T14:51:53Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-12-09T17:27:56Z",
+  "stargazerCount": 1,
+  "language": "JavaScript",
+  "license": null
+ },
+ {
+  "createdAt": "2026-11-23T19:41:29Z",
+  "description": "1:1 reverse-engineered portable port of SkyRoads (1993 DOS) — C11 + SDL2, runs on macOS/Windows/Linux/Web/iOS. No original code or game data; demo-recording-proven physics.",
+  "isArchived": false,
+  "isFork": true,
+  "name": "skyroads-port",
+  "pushedAt": "2026-11-23T19:46:06Z",
+  "stargazerCount": 1,
+  "language": "C",
+  "license": null
  },
  {
   "createdAt": "2026-06-06T19:39:55Z",
@@ -2058,7 +2846,9 @@
   "isFork": false,
   "name": "snes-rudranohihou-re",
   "pushedAt": "2026-06-07T12:25:23Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-08-27T14:47:22Z",
@@ -2067,7 +2857,12 @@
   "isFork": false,
   "name": "snes-talesofphantasia-doc",
   "pushedAt": "2026-08-27T16:32:47Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-27T16:30:37Z",
@@ -2076,7 +2871,12 @@
   "isFork": false,
   "name": "tales-blockcodec-doc",
   "pushedAt": "2026-09-02T20:27:39Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-29T07:57:19Z",
@@ -2085,7 +2885,9 @@
   "isFork": false,
   "name": "tales-gamelist-doc",
   "pushedAt": "2026-08-29T23:38:42Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-10-31T21:18:09Z",
@@ -2094,7 +2896,12 @@
   "isFork": false,
   "name": "tg16kit",
   "pushedAt": "2026-10-31T21:18:15Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-10-02T15:44:49Z",
@@ -2103,7 +2910,12 @@
   "isFork": false,
   "name": "undertow",
   "pushedAt": "2026-10-04T23:15:51Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-06-03T19:30:02Z",
@@ -2111,8 +2923,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "vis-fileviewer",
-  "pushedAt": "2026-06-03T19:30:05Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-11-30T11:01:26Z",
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-02T20:57:58Z",
@@ -2121,7 +2938,9 @@
   "isFork": false,
   "name": "vis-gamelist-doc",
   "pushedAt": "2026-10-12T13:55:10Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-09-04T15:59:39Z",
@@ -2130,7 +2949,9 @@
   "isFork": false,
   "name": "vis-linksthechallengeofgolf-doc",
   "pushedAt": "2026-09-06T18:57:36Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-02T20:57:54Z",
@@ -2138,8 +2959,10 @@
   "isArchived": false,
   "isFork": false,
   "name": "vis-platformnotes-doc",
-  "pushedAt": "2026-09-06T20:40:21Z",
-  "stargazerCount": 0
+  "pushedAt": "2026-11-30T11:01:32Z",
+  "stargazerCount": 0,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-09-04T12:01:11Z",
@@ -2148,7 +2971,9 @@
   "isFork": false,
   "name": "vis-racetheclock-doc",
   "pushedAt": "2026-09-04T12:01:56Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-04T08:08:53Z",
@@ -2157,7 +2982,9 @@
   "isFork": false,
   "name": "vis-sherlockholmes-doc",
   "pushedAt": "2026-09-04T08:08:58Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-04-27T04:35:38Z",
@@ -2165,8 +2992,10 @@
   "isArchived": false,
   "isFork": false,
   "name": "vis-synth",
-  "pushedAt": "2026-04-27T04:35:41Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-11-30T11:01:20Z",
+  "stargazerCount": 1,
+  "language": "C",
+  "license": null
  },
  {
   "createdAt": "2026-09-06T20:42:09Z",
@@ -2175,7 +3004,9 @@
   "isFork": false,
   "name": "vis-thesecretsofhoseafreeman-doc",
   "pushedAt": "2026-09-06T20:43:09Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-04-25T07:15:57Z",
@@ -2183,8 +3014,13 @@
   "isArchived": false,
   "isFork": false,
   "name": "vis-wolf3d",
-  "pushedAt": "2026-10-02T15:45:15Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-11-30T11:01:13Z",
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-06-23T23:01:06Z",
@@ -2192,8 +3028,10 @@
   "isArchived": false,
   "isFork": false,
   "name": "vs-sr-dev",
-  "pushedAt": "2026-11-12T15:28:07Z",
-  "stargazerCount": 1
+  "pushedAt": "2026-11-28T18:17:28Z",
+  "stargazerCount": 1,
+  "language": null,
+  "license": null
  },
  {
   "createdAt": "2026-10-09T21:37:35Z",
@@ -2202,7 +3040,12 @@
   "isFork": false,
   "name": "watarakit",
   "pushedAt": "2026-10-09T21:37:43Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-29T11:30:51Z",
@@ -2211,7 +3054,12 @@
   "isFork": false,
   "name": "wii-talesofgraces-doc",
   "pushedAt": "2026-09-02T20:27:41Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T19:30:40Z",
@@ -2220,7 +3068,12 @@
   "isFork": false,
   "name": "wii-talesofsymphoniadotnw-doc",
   "pushedAt": "2026-09-02T20:27:44Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-20T10:05:36Z",
@@ -2229,7 +3082,9 @@
   "isFork": false,
   "name": "wii-thelaststory-re",
   "pushedAt": "2026-08-23T11:40:37Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "Python",
+  "license": null
  },
  {
   "createdAt": "2026-09-25T07:04:48Z",
@@ -2238,7 +3093,12 @@
   "isFork": false,
   "name": "wiikit",
   "pushedAt": "2026-11-12T08:56:43Z",
-  "stargazerCount": 2
+  "stargazerCount": 5,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-07-24T19:38:05Z",
@@ -2247,7 +3107,12 @@
   "isFork": false,
   "name": "wiiu-crema",
   "pushedAt": "2026-07-26T20:41:25Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-07-13T05:49:37Z",
@@ -2256,7 +3121,12 @@
   "isFork": false,
   "name": "wiiu-lba2",
   "pushedAt": "2026-10-02T15:44:40Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C++",
+  "license": {
+   "key": "gpl-2.0",
+   "name": "GNU General Public License v2.0"
+  }
  },
  {
   "createdAt": "2026-07-23T16:01:13Z",
@@ -2265,7 +3135,12 @@
   "isFork": false,
   "name": "wiiu-planetblupi",
   "pushedAt": "2026-10-02T15:45:08Z",
-  "stargazerCount": 1
+  "stargazerCount": 1,
+  "language": "C++",
+  "license": {
+   "key": "gpl-3.0",
+   "name": "GNU General Public License v3.0"
+  }
  },
  {
   "createdAt": "2026-10-31T23:42:12Z",
@@ -2274,7 +3149,12 @@
   "isFork": false,
   "name": "wskit",
   "pushedAt": "2026-10-31T23:42:26Z",
-  "stargazerCount": 1
+  "stargazerCount": 2,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-28T23:52:14Z",
@@ -2283,6 +3163,11 @@
   "isFork": false,
   "name": "xbox360-talesofvesperia-doc",
   "pushedAt": "2026-09-02T20:27:46Z",
-  "stargazerCount": 0
+  "stargazerCount": 0,
+  "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  }
 ]

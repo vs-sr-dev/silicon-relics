@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>saturnkit: Sega Saturn static recompilation toolkit | Silicon Relics</title>
+<meta name="description" content="Saturn toolkit: an SH-2-to-C++ static recompiler and a runtime for both SH-2s, VDP1/VDP2, SCU, CD and SCSP. A game-agnostic toolkit for Sega Saturn ports to…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/saturnkit/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="saturnkit: Sega Saturn static recompilation toolkit">
+<meta property="og:description" content="Saturn toolkit: an SH-2-to-C++ static recompiler and a runtime for both SH-2s, VDP1/VDP2, SCU, CD and SCSP. A game-agnostic toolkit for Sega Saturn ports to…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/saturnkit/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/saturnkit/#work","name":"saturnkit","description":"A game-agnostic toolkit for Sega Saturn ports to PC: disc reader, SH-2 decoder and interpreter, function discovery for SHC, GCC and SGL code, a static recompiler to C++, and a runtime that replaces both SH-2s, VDP1 and VDP2 in software, the SCU, SMPC, CD block, 68000 and SCSP. Proven on six games; its furthest ports are played into their first area with sound.","url":"https://vs-sr-dev.github.io/silicon-relics/p/saturnkit/","codeRepository":"https://github.com/vs-sr-dev/saturnkit","programmingLanguage":"C++","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-09-26","dateModified":"2026-10-23","about":{"@type":"Thing","name":"Sega Saturn"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"saturnkit","item":"https://vs-sr-dev.github.io/silicon-relics/p/saturnkit/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-saturn">Sega Saturn</a></li>
+  <li aria-current="page">saturnkit</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Toolkit</span>
+  <h1>saturnkit</h1>
+  <p class="sub">Sega Saturn → PC · 1994 · Sega</p>
+</header>
+<div class="entry-body">
+<p class="lede">Saturn toolkit: an SH-2-to-C++ static recompiler and a runtime for both SH-2s, VDP1/VDP2, SCU, CD and SCSP</p>
+<p>A game-agnostic toolkit for Sega Saturn ports to PC: disc reader, SH-2 decoder and interpreter, function discovery for SHC, GCC and SGL code, a static recompiler to C++, and a runtime that replaces both SH-2s, VDP1 and VDP2 in software, the SCU, SMPC, CD block, 68000 and SCSP. Proven on six games; its furthest ports are played into their first area with sound.</p>
+<h2>Highlights</h2>
+<ul><li>6 ports built on it</li><li>Virtual Hydlide: 10,259 functions, 1.5 million instructions recompiled; 51,532 test vectors, 0 diffs</li><li>SH-2 decoder checked on all 65,536 16-bit words against capstone</li></ul>
+<h2>Ports built on saturnkit</h2>
+<ul><li><a href="../../p/pc-virtualhydlide/" data-open="pc-virtualhydlide">Virtual Hydlide</a> — In-game, 55% · born here</li><li><a href="../../p/pc-deepfear/" data-open="pc-deepfear">Deep Fear</a> — In-game, 50%</li><li><a href="../../p/pc-xjapan/" data-open="pc-xjapan">X JAPAN Virtual Shock 001</a> — In-game, 55%</li><li><a href="../../p/pc-albertodyssey/" data-open="pc-albertodyssey">Albert Odyssey: Legend of Eldean</a> — In-game, 50%</li><li><a href="../../p/pc-dragonballlegend/" data-open="pc-dragonballlegend">Dragon Ball Z: La Grande Légende des Boules de Cristal</a> — In-game, 55%</li><li><a href="../../p/pc-dodonpachi/" data-open="pc-dodonpachi">DoDonPachi</a> — In-game, 50%</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>55%</b><span>Growing · 100 % = every subsystem stood in for, proven by a finished port</span></div><div class="bar-t"><i style="width:55%"></i></div><p>In: both SH-2s, VDP1/VDP2 in software (NBG0-3, RBG0, line scroll, raster effects), SCU, SMPC, CD block with seek timing, 68000 and SCSP. Missing per README: VDP1 on the GPU, RBG1, sprite window, vertical cell scroll, mosaic, MIDI, SH-2 on-chip interrupts and caches. Best ports (Virtual Hydlide, DoDonPachi) are played in their first area/stage, no further.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/saturnkit" target="_blank" rel="noopener">Open vs-sr-dev/saturnkit on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/saturnkit" target="_blank" rel="noopener">github.com/vs-sr-dev/saturnkit</a></dd></div><div><dt>Created</dt><dd>2026-09-26</dd></div><div><dt>Last push</dt><dd>2026-10-23</dd></div><div><dt>Main language</dt><dd>C++</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<h2>Connected entries</h2>
+<ul class="rel"><li><a href="../pc-virtualhydlide/">Virtual Hydlide</a> <small>Recompiled port · built on it</small></li><li><a href="../pc-deepfear/">Deep Fear</a> <small>Recompiled port · built on it</small></li><li><a href="../pc-xjapan/">X JAPAN Virtual Shock 001</a> <small>Recompiled port · built on it</small></li><li><a href="../pc-albertodyssey/">Albert Odyssey: Legend of Eldean</a> <small>Recompiled port · built on it</small></li><li><a href="../pc-dragonballlegend/">Dragon Ball Z: La Grande Légende des Boules de Cristal</a> <small>Recompiled port · built on it</small></li><li><a href="../pc-dodonpachi/">DoDonPachi</a> <small>Recompiled port · built on it</small></li></ul>
+<p class="back"><a href="../../#room-saturn">← The Sega Saturn room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

@@ -110,7 +110,7 @@ code { font: 500 .9em var(--f-mono); }
 .tl-grid { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(17px, 1fr); gap: 3px; min-width: 900px; }
 .tl-col {
   display: grid; grid-template-rows: auto 132px 124px; justify-items: center;
-  background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer;
+  background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; text-decoration: none;
 }
 .tl-col em { font: 500 10px var(--f-mono); font-style: normal; color: var(--mut); align-self: end; padding-bottom: 3px; }
 .tl-col .stk { align-self: end; width: 100%; max-width: 22px; display: flex; flex-direction: column-reverse; position: relative; border-bottom: 1px solid var(--ink); }
@@ -136,11 +136,11 @@ code { font: 500 .9em var(--f-mono); }
 /* ---------- lately ---------- */
 .lately { padding-block: 22px 30px; }
 .lately-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
-.lately-row button {
+.lately-row a {
   background: var(--card); border: 0; color: inherit; text-align: left; padding: 11px 13px 12px; cursor: pointer;
-  display: grid; gap: 2px; font: inherit;
+  display: grid; gap: 2px; font: inherit; text-decoration: none;
 }
-.lately-row button:hover { background: var(--hover); }
+.lately-row a:hover { background: var(--hover); }
 .lately-row .d { font: 500 10.5px var(--f-mono); color: var(--mut); }
 .lately-row b { font: 700 14px/1.25 var(--f-text); }
 .lately-row .m { font-size: 12.5px; color: var(--mut); }
@@ -187,7 +187,7 @@ code { font: 500 .9em var(--f-mono); }
 .label {
   position: relative; display: flex; flex-direction: column; gap: 7px;
   background: var(--card); border: 1px solid var(--line); padding: 14px 16px 15px;
-  color: inherit; text-align: left; font: inherit; cursor: pointer; min-width: 0;
+  color: inherit; text-align: left; font: inherit; cursor: pointer; min-width: 0; text-decoration: none;
 }
 .label:hover { border-color: var(--ink); }
 .label .shot { margin: -14px -16px 4px; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); border-bottom: 1px solid var(--line); }
@@ -222,14 +222,18 @@ code { font: 500 .9em var(--f-mono); }
 .shelf { margin-top: 14px; border: 1px solid var(--line); background: var(--card); }
 .shelf h4 { margin: 0; padding: 8px 14px; font: 600 11px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid var(--line); color: var(--mut); }
 .shelf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
-.shelf-grid button {
+.shelf-grid a {
   display: grid; grid-template-columns: minmax(0, 1fr) 40px; gap: 8px; align-items: baseline;
   padding: 7px 14px; border: 0; border-bottom: 1px solid var(--line-2); background: transparent;
-  color: inherit; font: 13.5px/1.35 var(--f-text); text-align: left; cursor: pointer;
+  color: inherit; font: 13.5px/1.35 var(--f-text); text-align: left; cursor: pointer; text-decoration: none;
 }
-.shelf-grid button:hover { background: var(--hover); }
-.shelf-grid button small { color: var(--mut); }
-.shelf-grid button b { font: 600 11.5px var(--f-mono); text-align: right; color: var(--mut); }
+.shelf-grid a:hover { background: var(--hover); }
+.shelf-grid a small { color: var(--mut); }
+.shelf-grid a b { font: 600 11.5px var(--f-mono); text-align: right; color: var(--mut); }
+/* A folded shelf keeps its other rows in the page, hidden while JavaScript can unfold them. */
+.js .shelf-grid a.x { display: none; }
+/* Without JavaScript the shelves stay open and the filters, which need it, are not offered. */
+html:not(.js) .shelf-more, html:not(.js) .bar .chips, html:not(.js) .bar .search { display: none; }
 .shelf-grid .era { grid-column: 1 / -1; padding: 12px 14px 4px; font: 600 10.5px var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--cobalt); border-bottom: 1px solid var(--line-2); }
 .shelf-more { display: block; width: 100%; border: 0; border-top: 1px solid var(--line); background: transparent; padding: 9px 14px; font: 600 12px var(--f-mono); color: var(--cobalt); cursor: pointer; text-align: left; }
 .shelf-more:hover { background: var(--hover); }
@@ -285,8 +289,37 @@ dialog::backdrop { background: rgba(10, 14, 20, .55); }
 .go { background: var(--ink); color: var(--paper); text-decoration: none; font: 600 12.5px var(--f-mono); padding: 9px 14px; }
 .go:hover { background: var(--cobalt); color: #fff; }
 .first { font: 600 12.5px var(--f-text); color: var(--cobalt); }
+.dlg-go { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.perma { font: 600 12.5px var(--f-mono); color: var(--cobalt); }
+
+/* ---------- entry pages (p/<repo>/) ---------- */
+.crumbs { padding-block: 22px 0; font: 500 12px var(--f-mono); color: var(--mut); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; list-style: none; margin: 0; padding: 0; }
+.crumbs li + li::before { content: "/"; margin: 0 8px; color: var(--line); }
+.crumbs a { color: var(--cobalt); text-decoration: none; border-bottom: 1px solid currentColor; }
+.entry { padding-bottom: 10px; }
+.entry-top { border-bottom: 3px solid var(--ink); padding-block: 28px 18px; }
+.entry-top h1 { font: 900 clamp(40px, 8vw, 84px)/.9 var(--f-display); text-transform: uppercase; margin: 8px 0 10px; text-wrap: balance; overflow-wrap: anywhere; }
+.entry-top .sub { margin: 0; color: var(--mut); font-size: 14.5px; }
+.entry-top .kind a { color: inherit; }
+.entry-body { max-width: 760px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: 20px; }
+.entry-body p { margin: 0; color: var(--ink-2); }
+.entry-body .lede { font-size: 18px; line-height: 1.45; color: var(--ink); }
+.entry-body h2 { font: 800 21px var(--f-display); text-transform: uppercase; letter-spacing: .04em; margin: 18px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.entry-body ul { margin: 0; padding-left: 18px; color: var(--ink-2); }
+.entry-body li { margin-bottom: 4px; }
+.entry-body .how { font-size: 13.5px; }
+.entry-body .how a, .entry-body .rel a, .entry-body .links a, .entry-body .back a, .facts a { color: var(--cobalt); }
+.entry-body .rel small { color: var(--mut); font: 500 11px var(--f-mono); }
+.entry-body .src .go { display: inline-block; }
+.facts { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.facts div { background: var(--card); padding: 9px 12px; min-width: 0; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.facts dt { font: 600 10.5px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--mut); }
+.facts dd { margin: 2px 0 0; font-size: 13.5px; overflow-wrap: anywhere; }
+.entry-body .back { margin-top: 18px; font: 500 12.5px var(--f-mono); }
+.lost .entry-top h1 { font-size: clamp(40px, 7vw, 72px); }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
-  .label, .chip, .shelf-grid button { transition: border-color .12s, background-color .12s; }
+  .label, .chip, .shelf-grid a { transition: border-color .12s, background-color .12s; }
 }

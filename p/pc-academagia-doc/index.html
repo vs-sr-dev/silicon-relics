@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Academagia: The Making of Mages (Windows, Steam): reverse-engineering write-up | Silicon Relics</title>
+<meta name="description" content="Measured Steam install of Academagia: a published Firebird database of 449,320 objects. A .NET/WPF application whose whole content is a published dump of a…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/pc-academagia-doc/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="Academagia: The Making of Mages (Windows, Steam): reverse-engineering write-up">
+<meta property="og:description" content="Measured Steam install of Academagia: a published Firebird database of 449,320 objects. A .NET/WPF application whose whole content is a published dump of a…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/pc-academagia-doc/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://vs-sr-dev.github.io/silicon-relics/p/pc-academagia-doc/#work","headline":"Academagia: The Making of Mages","description":"A .NET/WPF application whose whole content is a published dump of a Firebird database, 1,598 files of which 1,238 are second copies. The publisher's own size total is wrong, a first in the collection.","url":"https://vs-sr-dev.github.io/silicon-relics/p/pc-academagia-doc/","sameAs":"https://github.com/vs-sr-dev/pc-academagia-doc","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-09-08","dateModified":"2026-09-08","datePublished":"2026-09-08","about":{"@type":"Thing","name":"PC (Windows, Steam)"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"Academagia: The Making of Mages","item":"https://vs-sr-dev.github.io/silicon-relics/p/pc-academagia-doc/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-pc">PC — DOS &amp; Windows</a></li>
+  <li aria-current="page">Academagia: The Making of Mages</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Write-up</span>
+  <h1>Academagia: The Making of Mages</h1>
+  <p class="sub">PC (Windows, Steam) · Black Chicken Studios</p>
+</header>
+<div class="entry-body">
+<p class="lede">Measured Steam install of Academagia: a published Firebird database of 449,320 objects</p>
+<p>A .NET/WPF application whose whole content is a published dump of a Firebird database, 1,598 files of which 1,238 are second copies. The publisher&#39;s own size total is wrong, a first in the collection.</p>
+<p class="first">first publisher size total found wrong in the collection</p>
+<h2>Highlights</h2>
+<ul><li>449,320 objects in 112 classes</li><li>Coverage: 59.94 % read, 19.35 % partly read, 20.71 % named</li><li>360 distinct files of 1,598</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>70%</b><span>Catalogued · 100 % = every byte and format of the object accounted for</span></div><div class="bar-t"><i style="width:70%"></i></div><p>Coverage at end: 59.9441 % read, the rest only partly read or named; 0 not derived.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/pc-academagia-doc" target="_blank" rel="noopener">Open vs-sr-dev/pc-academagia-doc on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/pc-academagia-doc" target="_blank" rel="noopener">github.com/vs-sr-dev/pc-academagia-doc</a></dd></div><div><dt>Created</dt><dd>2026-09-08</dd></div><div><dt>Last push</dt><dd>2026-09-08</dd></div></dl>
+<h2>Connected entries</h2>
+<ul class="rel"><li><a href="../dos-platformnotes-doc/">MS-DOS-era platform checklist</a> <small>Checklist · the platform checklist</small></li><li><a href="../pc-gamelist-doc/">PC and Portable-C Game Documentation Index</a> <small>Index · the index</small></li></ul>
+<p class="back"><a href="../../#room-pc">← The PC — DOS &amp; Windows room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

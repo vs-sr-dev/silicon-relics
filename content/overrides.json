@@ -1,5 +1,5 @@
 {
- "_rule": "When sources disagree, the most recent note wins. Overrides hold corrections to catalog.json and the media of each entry.",
+ "_rule": "When sources disagree, the most recent note wins. Overrides hold corrections to catalog.json and the media of each entry. Each entry's alts give its screenshots' alternative text, in the order of shots.",
  "pc-moon": {
   "status": "playable",
   "progress": 65,
@@ -61,6 +61,11 @@
    "assets/3do-omf2097/1-pilot-select.png",
    "assets/3do-omf2097/2-versus.png",
    "assets/3do-omf2097/3-combat.png"
+  ],
+  "alts": [
+   "One Must Fall: 2097 running on the 3DO: the pilot select screen",
+   "One Must Fall: 2097 running on the 3DO: the versus screen before a match",
+   "One Must Fall: 2097 running on the 3DO: two robots fighting in an arena"
   ]
  },
  "coleco-ff": {
@@ -68,11 +73,19 @@
    "assets/coleco-ff1/1-charcreation.png",
    "assets/coleco-ff1/2-battle.png",
    "assets/repos/coleco-ff/3-cover.jpg"
+  ],
+  "alts": [
+   "Final Fantasy running on the ColecoVision: creating the party",
+   "Final Fantasy running on the ColecoVision: a battle",
+   "Cover art for the ColecoVision Final Fantasy cartridge"
   ]
  },
  "ds-lba": {
   "shots": [
    "assets/ds-lba1/1-behavior-select.png"
+  ],
+  "alts": [
+   "Little Big Adventure running on the Nintendo DS: the behaviour selection menu"
   ]
  },
  "pippin-homebrew": {
@@ -87,7 +100,11 @@
    "Five hypotheses for missing images falsified with tcpdump; verdict: Netscape 1.1N itself"
   ],
   "progress_basis": "The motivating goal (live web pages on the emulated Pippin) was reached and the image fault diagnosed. The DingusPPC changes were never submitted and upstream DingusPPC has since implemented the serial DMA path itself, so the repository now stands as a dated record of June 2026.",
-  "first": "As of June 2026, the Pippin's networking path had, as far as we could tell, never been brought up in an emulator."
+  "first": "As of June 2026, the Pippin's networking path had, as far as we could tell, never been brought up in an emulator.",
+  "alts": [
+   "An emulated Bandai Pippin pinging 1.1.1.1 over its serial modem link",
+   "Netscape on an emulated Bandai Pippin loading frogfind.com from the live web"
+  ]
  },
  "fcf-quest": {
   "shots": [
@@ -95,34 +112,55 @@
    "assets/repos/fcf-quest/2-battle.png",
    "assets/repos/fcf-quest/3-cover.jpg"
   ],
-  "pixel": true
+  "pixel": true,
+  "alts": [
+   "QUEST running on the Fairchild Channel F: the map",
+   "QUEST running on the Fairchild Channel F: a battle",
+   "Cover art for QUEST, a Fairchild Channel F cartridge"
+  ]
  },
  "fcf-bufo": {
   "shots": [
    "assets/repos/fcf-bufo/1-screenshot.png",
    "assets/repos/fcf-bufo/2-cover.jpg"
   ],
-  "pixel": true
+  "pixel": true,
+  "alts": [
+   "Bufo running on the Fairchild Channel F: the frog crossing a river of floating logs above a road of red cars",
+   "Cover art for Bufo, a Fairchild Channel F cartridge"
+  ]
  },
  "wiiu-crema": {
   "shots": [
    "assets/repos/wiiu-crema/1-crema.jpg"
+  ],
+  "alts": [
+   "The Crema logo: a smiling coffee cup beside the name"
   ]
  },
  "wiiu-planetblupi": {
   "shots": [
    "assets/repos/wiiu-planetblupi/1-blupi.png"
+  ],
+  "alts": [
+   "Planet Blupi title art: three yellow Blupi characters on the green game logo"
   ]
  },
  "vis-wolf3d": {
   "shots": [
    "assets/repos/vis-wolf3d/1-demo.gif"
   ],
-  "pixel": true
+  "pixel": true,
+  "alts": [
+   "Wolfenstein 3D running on the Tandy/Memorex VIS: an animated capture of play"
+  ]
  },
  "cd32-thesperislegacy-doc": {
   "shots": [
    "assets/repos/cd32-thesperislegacy-doc/1-cowtree-map.jpg"
+  ],
+  "alts": [
+   "The Speris Legacy on the Amiga CD32: the Cowtree map, rebuilt from the disc's level data"
   ]
  },
  "flick": {

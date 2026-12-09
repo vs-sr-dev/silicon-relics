@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Tales of Xillia (PS3): reverse-engineering write-up | Silicon Relics</title>
+<meta name="description" content="BLJS-10120 disc: unencrypted image, signed SELF opened, LZMA-based TLZC envelope, no Tales codec. Documents the PS3 disc image, its decrypted EBOOT…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/ps3-talesofxillia-doc/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="Tales of Xillia (PS3): reverse-engineering write-up">
+<meta property="og:description" content="BLJS-10120 disc: unencrypted image, signed SELF opened, LZMA-based TLZC envelope, no Tales codec. Documents the PS3 disc image, its decrypted EBOOT…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/ps3-talesofxillia-doc/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://vs-sr-dev.github.io/silicon-relics/p/ps3-talesofxillia-doc/#work","headline":"Tales of Xillia (PS3)","description":"Documents the PS3 disc image, its decrypted EBOOT, 151,862-member container and the TLZC envelope around chunked LZMA. The block codec is absent on both PPU and eight SPU modules.","url":"https://vs-sr-dev.github.io/silicon-relics/p/ps3-talesofxillia-doc/","sameAs":"https://github.com/vs-sr-dev/ps3-talesofxillia-doc","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-08-29","dateModified":"2026-09-02","datePublished":"2026-08-29","about":{"@type":"Thing","name":"PlayStation 3"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"Tales of Xillia (PS3)","item":"https://vs-sr-dev.github.io/silicon-relics/p/ps3-talesofxillia-doc/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-ps3">PlayStation 3</a></li>
+  <li aria-current="page">Tales of Xillia (PS3)</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Write-up</span>
+  <h1>Tales of Xillia (PS3)</h1>
+  <p class="sub">PlayStation 3 · 2011 · Namco Tales Studio</p>
+</header>
+<div class="entry-body">
+<p class="lede">BLJS-10120 disc: unencrypted image, signed SELF opened, LZMA-based TLZC envelope, no Tales codec</p>
+<p>Documents the PS3 disc image, its decrypted EBOOT, 151,862-member container and the TLZC envelope around chunked LZMA. The block codec is absent on both PPU and eight SPU modules.</p>
+<p class="first">README says it is the first build between Graces (2009) and Berseria (2017), and the first with two instruction sets in one executable.</p>
+<h2>Highlights</h2>
+<ul><li>28,867 of 28,867 TLZC members verify against stated length</li><li>0 blocks in 213,683 payloads and 9,043,008,773 bytes</li><li>Only 1,076,190 B (0.0155 %) covered by no file</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>80%</b><span>Catalogued · 100 % = the whole object accounted for</span></div><div class="bar-t"><i style="width:80%"></i></div><p>The README shows near-total byte accounting and a 100 % index check, but two claims are Open (descent from the codec codebase, constants absent from a build that has the codec).</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/ps3-talesofxillia-doc" target="_blank" rel="noopener">Open vs-sr-dev/ps3-talesofxillia-doc on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/ps3-talesofxillia-doc" target="_blank" rel="noopener">github.com/vs-sr-dev/ps3-talesofxillia-doc</a></dd></div><div><dt>Created</dt><dd>2026-08-29</dd></div><div><dt>Last push</dt><dd>2026-09-02</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<h2>Connected entries</h2>
+<ul class="rel"><li><a href="../tales-blockcodec-doc/">Tales block codec</a> <small>Checklist · Many machines · the platform checklist</small></li><li><a href="../tales-gamelist-doc/">Tales series index</a> <small>Index · Many machines · the index</small></li></ul>
+<p class="back"><a href="../../#room-ps3">← The PlayStation 3 room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

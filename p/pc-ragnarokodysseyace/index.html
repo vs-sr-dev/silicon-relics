@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Ragnarok Odyssey ACE (PlayStation 3) recompiled for PC | Silicon Relics</title>
+<meta name="description" content="A static recompilation of the PS3 executable onto ps3kit, playable into the first quests at 30 fps. A native PC port of Ragnarok Odyssey ACE by static…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/pc-ragnarokodysseyace/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="Ragnarok Odyssey ACE (PlayStation 3) recompiled for PC">
+<meta property="og:description" content="A static recompilation of the PS3 executable onto ps3kit, playable into the first quests at 30 fps. A native PC port of Ragnarok Odyssey ACE by static…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/pc-ragnarokodysseyace/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/pc-ragnarokodysseyace/#work","name":"Ragnarok Odyssey ACE","description":"A native PC port of Ragnarok Odyssey ACE by static recompilation of the game's own executable onto ps3kit, a PS3 runtime that grew in this repository. Built on 32 sessions of reading the disc, with a Python reimplementation kept as an oracle, the recompiled game plays its movies and music, creates a character and takes the first quests in town at 30 frames.","url":"https://vs-sr-dev.github.io/silicon-relics/p/pc-ragnarokodysseyace/","codeRepository":"https://github.com/vs-sr-dev/pc-ragnarokodysseyace","programmingLanguage":"Python","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-08-22","dateModified":"2026-10-23","about":{"@type":"Thing","name":"PlayStation 3"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"Ragnarok Odyssey ACE","item":"https://vs-sr-dev.github.io/silicon-relics/p/pc-ragnarokodysseyace/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-ps3">PlayStation 3</a></li>
+  <li aria-current="page">Ragnarok Odyssey ACE</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Recompiled port · on <a href="../ps3kit/">ps3kit</a></span>
+  <h1>Ragnarok Odyssey ACE</h1>
+  <p class="sub">PlayStation 3 → PC · 2013 · Game Arts / GungHo Online Entertainment</p>
+</header>
+<div class="entry-body">
+<p class="lede">A static recompilation of the PS3 executable onto ps3kit, playable into the first quests at 30 fps</p>
+<p>A native PC port of Ragnarok Odyssey ACE by static recompilation of the game&#39;s own executable onto ps3kit, a PS3 runtime that grew in this repository. Built on 32 sessions of reading the disc, with a Python reimplementation kept as an oracle, the recompiled game plays its movies and music, creates a character and takes the first quests in town at 30 frames.</p>
+<h2>Highlights</h2>
+<ul><li>The recompiler turns the EBOOT into C++ in 12 s: 76,648 functions, 293 of 293 switch tables</li><li>CRI audio runs on the kit&#39;s own SPU recompiler; HCA covers 7,659 of 7,756 waveforms</li><li>The Python engine oracle drives all 431 quests: 284 finish, 3,017 kills</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>65%</b><span>Playable · 100 % = playable start to finish</span></div><div class="bar-t"><i style="width:65%"></i></div><p>Begun as format and tooling work before ps3kit existed, now a static recompilation that plays: menus, character creation, saves, the first quests and their monsters at 30 frames.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/pc-ragnarokodysseyace" target="_blank" rel="noopener">Open vs-sr-dev/pc-ragnarokodysseyace on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/pc-ragnarokodysseyace" target="_blank" rel="noopener">github.com/vs-sr-dev/pc-ragnarokodysseyace</a></dd></div><div><dt>Created</dt><dd>2026-08-22</dd></div><div><dt>Last push</dt><dd>2026-10-23</dd></div><div><dt>Main language</dt><dd>Python</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<h2>Connected entries</h2>
+<ul class="rel"><li><a href="../ps3kit/">ps3kit</a> <small>Toolkit · the toolkit it is built on</small></li></ul>
+<h2>Also in the PlayStation 3 room</h2>
+<ul class="rel"><li><a href="../pc-3ddotgameheroes/">3D Dot Game Heroes</a> <small>Recompiled port</small></li></ul>
+<p class="back"><a href="../../#room-ps3">← The PlayStation 3 room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

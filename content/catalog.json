@@ -288,6 +288,30 @@
   "links": []
  },
  {
+  "repo": "adampc",
+  "title": "adamPC",
+  "category": "emulator",
+  "subject_platform": "Coleco ADAM / ColecoVision",
+  "target_platform": "PC (Windows)",
+  "subject_year": 1983,
+  "maker": "Coleco",
+  "kit": null,
+  "tagline": "Coleco ADAM emulator at the lowest level: every AdamNet 6801 runs its own ROM and the protocol emerges on the wire",
+  "summary": "A from-scratch emulator of the Coleco ADAM (1983), written from public documents and the machine's own firmware. Every microcontroller on AdamNet runs its original ROM, so the network protocol is not reimplemented: it emerges from the 6801s talking over an emulated wire. The data pack's tape is modelled at flux level and the daisy-wheel printer by its mechanics. It also runs as a plain ColecoVision with the Super Game Module and MegaCart, and carries a TMS9918 profiler for people writing software for the machine.",
+  "highlights": [
+   "SmartWriter, SmartBASIC, SmartLOGO, CP/M 2.2 and WordStar run, from tape and disk",
+   "Z80 passes zexdoc and zexall; all eight known disk controller ROMs, 160K to 1.44M",
+   "Runs coleco-ff (Final Fantasy, SGM and 512K MegaCart) on both the ColecoVision and the ADAM"
+  ],
+  "status": "playable",
+  "progress": 70,
+  "measure": "100 % = the known library playable, with sound",
+  "progress_basis": "README: all the ADAM hardware is emulated and its main software runs, checked by 20 end-to-end tests. It calls itself a work in progress and keeps no count of the library; the modem (ADAMlink) is the next step in its log.",
+  "first": null,
+  "media": [],
+  "links": []
+ },
+ {
   "repo": "android-dissidiaduellum-doc",
   "title": "DISSIDIA FF (DISSIDIA Duellum)",
   "category": "doc-title",
@@ -512,16 +536,16 @@
   "maker": "Core Design",
   "kit": null,
   "tagline": "CD32 Banshee: 45 records, 37 RNC streams, and a HAM8 picture nobody runs",
-  "summary": "Twelfth CD32 disc, a vertical shooter. RNC method 1 covers the files and method 2 an executable; the title picture is a 640 x 512 HAM8 image. Compared point by point with Dragonstone as a same-label control.",
+  "summary": "Twelfth CD32 disc, a vertical shooter. RNC method 1 covers the files and method 2 an executable; the title picture is a 640 x 512 HAM8 image. Compared point by point with Dragonstone as a same-label control. Chapters 13 to 20, contributed by Gnacik in November 2026, go past the loader into the game itself: the enemy scripting VM, movement, levels and bosses, scoring, and what was cut.",
   "highlights": [
    "37 of 45 directory records are RNC ProPack streams",
-   "bans.exe: 6 hunks, 1,948 relocations, 71 library calls",
-   "Unusual 232-sector trailing run"
+   "The enemy scripting VM: 45 opcodes and 127 sub-ops, movement checked tick by tick against emulation",
+   "The A1200 floppy release compared instruction by instruction: the CD32 build is the later branch"
   ],
   "status": "documented",
-  "progress": 80,
+  "progress": 92,
   "measure": "100 % = the whole disc accounted for",
-  "progress_basis": "The README's chapter index lists an open-questions chapter (count not read), each item with its measurement; no overall coverage percentage is stated, so the value is conservative.",
+  "progress_basis": "Chapters 0 to 20: disc, filesystem, loader, graphics and audio, then the game's internals, every level and boss, scoring, the runtime and the unused content; most of the open questions are answered. No overall coverage percentage is stated, so the value stays below the fully attributed write-ups.",
   "first": "First same-label control in the series (against Dragonstone).",
   "media": [],
   "links": []
@@ -1679,6 +1703,30 @@
   "links": []
  },
  {
+  "repo": "gbkit",
+  "title": "gbkit",
+  "category": "kit",
+  "subject_platform": "Nintendo Game Boy / Game Boy Color",
+  "target_platform": "PC",
+  "subject_year": 1989,
+  "maker": "Nintendo",
+  "kit": null,
+  "tagline": "Game Boy and Game Boy Color static recompilation: an SM83-to-C++ recompiler that runs all 663 listed cartridges",
+  "summary": "Reverse engineering and static recompilation for the Game Boy and Game Boy Color: cartridges and their mappers, the SM83 as MAME's core runs it, a tracer, an SM83-to-C++ recompiler grown from wskit's and tg16kit's, and a runtime with the LCD, sound, timer, DMA, save memory and the MBC3's clock. All 663 cartridges that MAME's lists know and the set holds run 6,000 frames identical to the interpreter; one machine serves both models. It is also the front end of Pocketshift, a planned Game Boy to Game Gear translator.",
+  "highlights": [
+   "All 663 cartridges (413 Game Boy, 250 Color) identical to the interpreter over 6,000 frames",
+   "551 of 663 never touch the interpreter; code copied to RAM is compiled under a guard on its bytes",
+   "Checked against pret's pokered disassembly: of 28,789 instructions discovered, none starts inside data"
+  ],
+  "status": "living",
+  "progress": 98,
+  "measure": "100 % = every cartridge of the set runs identically",
+  "progress_basis": "README: all 663 cartridges run frame-identical in lockstep (663/663); Kirby Tilt 'n' Tumble (MBC7) and Robopon (HuC3 clock) are identical but not yet playable. Not covered: Super Game Boy, link cable, printer, camera, the DMG's OAM bug, mid-line LCD changes; sound still to be checked by ear.",
+  "first": null,
+  "media": [],
+  "links": []
+ },
+ {
   "repo": "gc-talesofsymphonia-doc",
   "title": "Tales of Symphonia (GameCube / PS2)",
   "category": "doc-title",
@@ -1756,6 +1804,30 @@
   ]
  },
  {
+  "repo": "jag-indianajonesfoa",
+  "title": "Indiana Jones and the Fate of Atlantis",
+  "category": "reimplementation",
+  "subject_platform": "PC (DOS)",
+  "target_platform": "Atari Jaguar",
+  "subject_year": 1992,
+  "maker": "LucasArts",
+  "kit": null,
+  "tagline": "Fate of Atlantis on the Atari Jaguar: SCUMM v5 and iMUSE on jag-monkeyisland's engine, played to the ending on real hardware",
+  "summary": "A port of Indiana Jones and the Fate of Atlantis, the DOS VGA floppy release, to the Atari Jaguar, on the interpreter built for jag-monkeyisland, which now runs SCUMM v5 as well as v4: ScummVM's engine transcribed to C, the picture on the GPU, Blitter and Object Processor, iMUSE's AdLib music synthesised on the DSP. The 9 MB of game exceed the 6 MB cartridge window and live in the GameDrive's banked memory. On the PC the interpreter matches ScummVM on every recorded run; on the Jaguar it matches the PC.",
+  "highlights": [
+   "Played on a real Jaguar from the copy protection's stone disks to the ending, along the Team path",
+   "About 9 MB of game in the GameDrive's banked memory; saves on its SD card",
+   "One engine for two games: a SCUMM v4 and v5 interpreter, 'a mini ScummVM'"
+  ],
+  "status": "playable",
+  "progress": 90,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "README: 'played, finished, and not yet polished' — the Team path to the ending on real hardware, with music and saves. Missing: the original save menu (one slot for now), transitions that show only their last picture, IQ points lost at power-off; the Wits and Fists paths are not yet played through.",
+  "first": null,
+  "media": [],
+  "links": []
+ },
+ {
   "repo": "jag-lba",
   "title": "Little Big Adventure",
   "category": "source-port",
@@ -1769,15 +1841,68 @@
   "highlights": [
    "All 120 scenes' data fit a 6 MB cartridge without bank switching",
    "The first room loads through the original engine: 23 actors and 31 zones, scripts running",
-   "An earlier renderer-only build ran on a real Jaguar at 7.5 fps, 525 lines at 59.95 Hz"
+   "The current engine now runs on a real Jaguar: the cell at about 4.5 fps, measured over a COM8 debug channel"
   ],
   "status": "in-game",
   "progress": 45,
   "measure": "100 % = playable start to finish",
-  "progress_basis": "Boot, menu, new game and walking in the first room work on BigPEmu, but the player cannot leave the cell, actors flicker, there is no sound, and the current code has not run on real hardware.",
+  "progress_basis": "Boot, menu, new game and walking in the first room work, and since November 2026 on a real Jaguar too (hot code moved to DRAM, +15 %). The player still cannot leave the cell, actors flicker and there is no sound.",
   "first": null,
   "media": [],
   "links": []
+ },
+ {
+  "repo": "jag-monkeyisland",
+  "title": "The Secret of Monkey Island",
+  "category": "reimplementation",
+  "subject_platform": "PC (DOS)",
+  "target_platform": "Atari Jaguar",
+  "subject_year": 1990,
+  "maker": "Lucasfilm Games",
+  "kit": null,
+  "tagline": "Monkey Island on the Atari Jaguar: a SCUMM v4 interpreter transcribed from ScummVM, played to the credits on real hardware",
+  "summary": "A port of The Secret of Monkey Island, the DOS VGA floppy release, to the Atari Jaguar: ScummVM's SCUMM engine transcribed to C for the 68000, its picture code moved to the GPU, Blitter and Object Processor, and the original AdLib music synthesised on the DSP as an OPL2. Every part is checked line by line and pixel by pixel against ScummVM itself. The game's own data goes on the cartridge from your copy: nothing of the game is in the repository.",
+  "highlights": [
+   "Played through on a real Jaguar with a GameDrive: the Dial-A-Pirate wheel, all four parts, the end credits",
+   "ScummVM as the oracle: traces and screens compared on the PC, then the Jaguar's CRCs against the PC over COM8",
+   "A 6 MB ROM; saving and loading on the GameDrive's SD card"
+  ],
+  "status": "playable",
+  "progress": 90,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "README: the whole game played through on real hardware with the original music, saving and loading working. One save slot until the original's save screen is in; the open items are kept in docs/todo.md.",
+  "first": null,
+  "media": [],
+  "links": []
+ },
+ {
+  "repo": "jag-skyroads",
+  "title": "SkyRoads",
+  "category": "reimplementation",
+  "subject_platform": "PC (DOS)",
+  "target_platform": "Atari Jaguar",
+  "subject_year": 1993,
+  "maker": "Bluemoon Interactive",
+  "kit": null,
+  "tagline": "SkyRoads on the Atari Jaguar: the road on the GPU, the original AdLib music synthesised on the DSP, saves in the cartridge EEPROM",
+  "summary": "SkyRoads on the Atari Jaguar, built on Ammaar Reshi's skyroads-port reimplementation: its game logic runs on the 68000, the GPU draws the road, the Object Processor shows it and the DSP synthesises the original AdLib music as an OPL2. The intro, menus and road map are transcribed from the original program's own code, and the physics replay the original attract demo tick for tick. Bring your own copy of the freeware release.",
+  "highlights": [
+   "The attract demo replays on the 68000, all 1,775 ticks matching the PC oracle byte for byte",
+   "The MUZAX driver run at build time; the check found skyroads-port's music runs about 4 % slow",
+   "Settings and completed roads kept in the cartridge EEPROM, verified across a power-off"
+  ],
+  "status": "playable",
+  "progress": 80,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "docs/PLAN.md: milestones M0 to M5 done on real hardware — the 30 roads, death and retry, every gauge, music and effects, intro, menus and saves; offline the frame equals the reference on all 31 roads. No playthrough to The End is reported, and M6, a distribution package, is open.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "skyroads-port by Ammaar Reshi",
+    "url": "https://github.com/ammaarreshi/skyroads-port"
+   }
+  ]
  },
  {
   "repo": "keitai-talesoftactics-doc",
@@ -1800,6 +1925,30 @@
   "measure": "100 % = the whole object accounted for",
   "progress_basis": "Program structure and constants are fully read, but the README lists record layouts of five .dat files and the stub records as Open.",
   "first": "README says it is the only build here downloaded over a phone network from a server that no longer answers.",
+  "media": [],
+  "links": []
+ },
+ {
+  "repo": "mdkit",
+  "title": "mdkit",
+  "category": "kit",
+  "subject_platform": "Sega Mega Drive / Genesis",
+  "target_platform": "PC",
+  "subject_year": 1988,
+  "maker": "Sega",
+  "kit": null,
+  "tagline": "Mega Drive static recompilation: a 68000-to-C++ recompiler and a VDP/Z80/YM2612 runtime that run all 1,349 cartridges",
+  "summary": "Reverse engineering and static recompilation for the Sega Mega Drive / Genesis: cartridges recognised against MAME's list, a 68000 decoder and core held to MAME's microcoded one, a tracer, a 68000-to-C++ recompiler and a runtime with the VDP a line at a time, the Z80, the YM2612 and PSG, SRAM, EEPROMs and mappers. All 1,349 cartridges of the library recompile and run identical to the interpreter. It is also meant as the front end of a Mega Drive to Atari Jaguar translator: the same 68000, and little else in common.",
+  "highlights": [
+   "All 1,349 core cartridges recompiled and identical to the interpreter in lockstep over 6,000 frames",
+   "99.1 % of the instructions run are native (median per cartridge 99.99 %)",
+   "The interpreter held to MAME: with no input, 1,260 of 1,349 pictures identical at frame 300"
+  ],
+  "status": "living",
+  "progress": 98,
+  "measure": "100 % = every cartridge of the set runs identically",
+  "progress_basis": "README: all 1,349 cartridges of the set run identical in lockstep (1,349/1,349); what stays interpreted is code in RAM and code the runs never reached. Not covered: the SVP (Virtua Racing), the Sonic & Knuckles lock-on, interlace mode 2, the VDP's FIFO, light guns, mouse and multitap, the YM2612's CSM mode.",
+  "first": null,
   "media": [],
   "links": []
  },
@@ -5720,12 +5869,12 @@
   "subject_year": null,
   "maker": null,
   "kit": null,
-  "tagline": "Platform checklist for the Tandy VIS using three marks: measured on discs, proven by authoring, or unverified.",
-  "summary": "The canonical VIS checklist, shared by every VIS write-up. It separates findings measured on retail pressings from findings proven by writing code for the console, and keeps contradictions visible instead of resolving them.",
+  "tagline": "Platform checklist for the Tandy VIS with four marks: measured on discs, proven by authoring, measured on visPC, or unverified.",
+  "summary": "The canonical VIS checklist, shared by every VIS write-up. It separates findings measured on retail pressings from findings proven by writing code for the console, and keeps contradictions visible instead of resolving them: a retracted claim stays in the text, struck through.",
   "highlights": [
-   "Three marks: [N of 5], [authoring], [unverified]",
-   "CONTROL.TAT: 84 bytes byte-identical across three unrelated discs",
-   "3 of 5 discs in hand are documented"
+   "Four marks: [N of 5], [authoring], [visPC], [unverified]",
+   "Retracted in November 2026: the PIT runs at 1.193 MHz, not 596 kHz; the error came from a music scheduler",
+   "CONTROL.TAT: 84 bytes byte-identical across the documented discs"
   ],
   "status": "living",
   "progress": 60,
@@ -5850,7 +5999,7 @@
   "status": "playable",
   "progress": 65,
   "measure": "100 % = playable start to finish",
-  "progress_basis": "Milestones through A.26 are done: raycaster, doors, enemy AI, combat, pickups, HUD, music, effects and voices, judged 'playable' by the tester; only E1L1 is named and level progression and real hardware are not mentioned.",
+  "progress_basis": "Milestones through A.27 are done: raycaster, doors, enemy AI, combat, pickups, HUD, music, effects and voices, judged 'playable' by the tester, with music and effects at the original tempo since the PIT was found to run at 1.193 MHz after all. Only E1L1 is named; level progression and real hardware are not mentioned.",
   "first": null,
   "media": [
    "wolfvis_demo.gif"

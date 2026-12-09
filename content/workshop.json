@@ -63,6 +63,10 @@
    "shots": [
     "assets/7800-ff1/1-overworld.png",
     "assets/7800-ff1/2-garland.png"
+   ],
+   "al": [
+    "Final Fantasy running on the Atari 7800: the overworld",
+    "Final Fantasy running on the Atari 7800: the fight with Garland"
    ]
   },
   {
@@ -74,6 +78,9 @@
    "g": "The 1993 DOS game rebuilt for Amstrad's console, its 100 levels taken from the original files.",
    "shots": [
     "assets/gx4000-jetpack/1-level-render.png"
+   ],
+   "al": [
+    "Jetpack on the Amstrad GX4000: a level rendered from the original game's files"
    ]
   },
   {
@@ -95,6 +102,11 @@
     "assets/vis-ff1/2-title.png",
     "assets/vis-ff1/4-overworld.png",
     "assets/vis-ff1/3-party-select.png"
+   ],
+   "al": [
+    "Final Fantasy on the Tandy VIS: the title screen",
+    "Final Fantasy on the Tandy VIS: the overworld",
+    "Final Fantasy on the Tandy VIS: choosing the party"
    ]
   },
   {
@@ -292,6 +304,10 @@
    "shots": [
     "assets/gba-lba/2-twinsen.png",
     "assets/gba-lba/1-bricks.png"
+   ],
+   "al": [
+    "Little Big Adventure proof of concept on the Game Boy Advance: Twinsen",
+    "Little Big Adventure proof of concept on the Game Boy Advance: a scene's isometric bricks"
    ]
   },
   {

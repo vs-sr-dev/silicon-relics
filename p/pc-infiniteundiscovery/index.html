@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Infinite Undiscovery: Xbox 360 reverse engineering | Silicon Relics</title>
+<meta name="description" content="Format specifications and dependency-free tools for tri-Ace&#39;s ASKA engine, read from the Xbox 360 disc. Reverse-engineering notes and analysis tools for…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/pc-infiniteundiscovery/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="Infinite Undiscovery: Xbox 360 reverse engineering">
+<meta property="og:description" content="Format specifications and dependency-free tools for tri-Ace&#39;s ASKA engine, read from the Xbox 360 disc. Reverse-engineering notes and analysis tools for…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/pc-infiniteundiscovery/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/pc-infiniteundiscovery/#work","name":"Infinite Undiscovery","description":"Reverse-engineering notes and analysis tools for Infinite Undiscovery, the first game on tri-Ace's ASKA engine. Containers, compression, textures, meshes, animation, collision, navigation meshes, audio and all compiled shaders are decoded and checked against the data. A cross-title study measures ASKA and the SLZ wrapper across twelve tri-Ace titles from 1998 to 2016.","url":"https://vs-sr-dev.github.io/silicon-relics/p/pc-infiniteundiscovery/","codeRepository":"https://github.com/vs-sr-dev/pc-infiniteundiscovery","programmingLanguage":"Python","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-08-24","dateModified":"2026-09-23","about":{"@type":"Thing","name":"Xbox 360"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"Infinite Undiscovery","item":"https://vs-sr-dev.github.io/silicon-relics/p/pc-infiniteundiscovery/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-x360">Xbox 360</a></li>
+  <li aria-current="page">Infinite Undiscovery</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Reverse engineering</span>
+  <h1>Infinite Undiscovery</h1>
+  <p class="sub">Xbox 360 · 2008 · tri-Ace / Square Enix</p>
+</header>
+<div class="entry-body">
+<p class="lede">Format specifications and dependency-free tools for tri-Ace&#39;s ASKA engine, read from the Xbox 360 disc</p>
+<p>Reverse-engineering notes and analysis tools for Infinite Undiscovery, the first game on tri-Ace&#39;s ASKA engine. Containers, compression, textures, meshes, animation, collision, navigation meshes, audio and all compiled shaders are decoded and checked against the data. A cross-title study measures ASKA and the SLZ wrapper across twelve tri-Ace titles from 1998 to 2016.</p>
+<h2>Highlights</h2>
+<ul><li>All 20,517 distinct shader programs decode and disassemble against their constant tables</li><li>62,167 of 62,167 SLZ blocks from five tri-Ace discs, 1998 to 2006, decode</li><li>22,243 sounds pass every check and all 79 music tracks decode</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>75%</b><span>Under study · 100 % = its stated goals reached</span></div><div class="bar-t"><i style="width:75%"></i></div><p>The README calls disc layout, containers, executable, compression, textures, scenes and audio solved; what remains is meaning, with 246 of 253 scene-script opcodes still unidentified and a TODO list open.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/pc-infiniteundiscovery" target="_blank" rel="noopener">Open vs-sr-dev/pc-infiniteundiscovery on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/pc-infiniteundiscovery" target="_blank" rel="noopener">github.com/vs-sr-dev/pc-infiniteundiscovery</a></dd></div><div><dt>Created</dt><dd>2026-08-24</dd></div><div><dt>Last push</dt><dd>2026-09-23</dd></div><div><dt>Main language</dt><dd>Python</dd></div></dl>
+<p class="back"><a href="../../#room-x360">← The Xbox 360 room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

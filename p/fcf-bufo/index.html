@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>BUFO: Fairchild Channel F homebrew | Silicon Relics</title>
+<meta name="description" content="A road-and-river crossing game for the Fairchild Channel F in F8 assembly: 2 KiB cartridge, 64 bytes of RAM. An original road-and-river crossing game for the…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/fcf-bufo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="BUFO: Fairchild Channel F homebrew">
+<meta property="og:description" content="A road-and-river crossing game for the Fairchild Channel F in F8 assembly: 2 KiB cartridge, 64 bytes of RAM. An original road-and-river crossing game for the…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/fcf-bufo/">
+<meta property="og:image" content="https://vs-sr-dev.github.io/silicon-relics/assets/repos/fcf-bufo/1-screenshot.png">
+<meta property="og:image:alt" content="Bufo running on the Fairchild Channel F: the frog crossing a river of floating logs above a road of red cars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/fcf-bufo/#work","name":"BUFO","description":"An original road-and-river crossing game for the Fairchild Channel F: three lanes of traffic, four of river logs, five bays to fill. With 64 bytes of RAM each lane is a single offset variable and every car and log is computed from one formula, which also answers collisions, since Channel F video RAM cannot be read back.","url":"https://vs-sr-dev.github.io/silicon-relics/p/fcf-bufo/","codeRepository":"https://github.com/vs-sr-dev/fcf-bufo","programmingLanguage":"Assembly","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-08-08","dateModified":"2026-08-17","about":{"@type":"Thing","name":"Fairchild Channel F"},"image":["https://vs-sr-dev.github.io/silicon-relics/assets/repos/fcf-bufo/1-screenshot.png","https://vs-sr-dev.github.io/silicon-relics/assets/repos/fcf-bufo/2-cover.jpg"],"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"BUFO","item":"https://vs-sr-dev.github.io/silicon-relics/p/fcf-bufo/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-channelf">Fairchild Channel F</a></li>
+  <li aria-current="page">BUFO</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Homebrew</span>
+  <h1>BUFO</h1>
+  <p class="sub">Fairchild Channel F · 1976 · Fairchild</p>
+</header>
+<div class="entry-body">
+<p class="lede">A road-and-river crossing game for the Fairchild Channel F in F8 assembly: 2 KiB cartridge, 64 bytes of RAM</p>
+<p>An original road-and-river crossing game for the Fairchild Channel F: three lanes of traffic, four of river logs, five bays to fill. With 64 bytes of RAM each lane is a single offset variable and every car and log is computed from one formula, which also answers collisions, since Channel F video RAM cannot be read back.</p>
+<h2>Highlights</h2>
+<ul><li>Released as a plain 2 KiB cartridge image; the game uses 1896 of its 2048 bytes</li><li>Differential scrolling: 24 pixel writes per lane step instead of 384, against ~800 per frame</li><li>Runs in MAME, RetroArch&#39;s FreeChaF core, or burned to a 2 KiB multicart or EPROM</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>95%</b><span>Restored · 100 % = finished, released</span></div><div class="bar-t"><i style="width:95%"></i></div><p>Finished and released (latest release, bufo.bin). Held below 100 because the music is off by default, as any tone crashes MAME 0.287, and the README reports no real-hardware run.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Screenshots</h2>
+<div class="gallery"><a href="../../assets/repos/fcf-bufo/1-screenshot.png" target="_blank" rel="noopener" class="px"><img src="../../assets/repos/fcf-bufo/1-screenshot.png" alt="Bufo running on the Fairchild Channel F: the frog crossing a river of floating logs above a road of red cars" loading="lazy"></a><a href="../../assets/repos/fcf-bufo/2-cover.jpg" target="_blank" rel="noopener" class="px"><img src="../../assets/repos/fcf-bufo/2-cover.jpg" alt="Cover art for Bufo, a Fairchild Channel F cartridge" loading="lazy"></a></div>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/fcf-bufo" target="_blank" rel="noopener">Open vs-sr-dev/fcf-bufo on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/fcf-bufo" target="_blank" rel="noopener">github.com/vs-sr-dev/fcf-bufo</a></dd></div><div><dt>Created</dt><dd>2026-08-08</dd></div><div><dt>Last push</dt><dd>2026-08-17</dd></div><div><dt>Main language</dt><dd>Assembly</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<ul class="links"><li><a href="https://github.com/vs-sr-dev/fcf-bufo/releases/latest" target="_blank" rel="noopener">release ↗</a></li></ul>
+<h2>Also in the Fairchild Channel F room</h2>
+<ul class="rel"><li><a href="../fcf-quest/">QUEST</a> <small>Homebrew</small></li></ul>
+<p class="back"><a href="../../#room-channelf">← The Fairchild Channel F room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

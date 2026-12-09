@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>SkyRoads (DOS) on Atari Jaguar | Silicon Relics</title>
+<meta name="description" content="SkyRoads on the Atari Jaguar: the road on the GPU, the original AdLib music synthesised on the DSP, saves in the cartridge EEPROM.">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/jag-skyroads/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="SkyRoads (DOS) on Atari Jaguar">
+<meta property="og:description" content="SkyRoads on the Atari Jaguar: the road on the GPU, the original AdLib music synthesised on the DSP, saves in the cartridge EEPROM.">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/jag-skyroads/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/jag-skyroads/#work","name":"SkyRoads","description":"SkyRoads on the Atari Jaguar, built on Ammaar Reshi's skyroads-port reimplementation: its game logic runs on the 68000, the GPU draws the road, the Object Processor shows it and the DSP synthesises the original AdLib music as an OPL2. The intro, menus and road map are transcribed from the original program's own code, and the physics replay the original attract demo tick for tick. Bring your own copy of the freeware release.","url":"https://vs-sr-dev.github.io/silicon-relics/p/jag-skyroads/","codeRepository":"https://github.com/vs-sr-dev/jag-skyroads","programmingLanguage":"C","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-11-24","dateModified":"2026-11-24","about":{"@type":"Thing","name":"PC (DOS)"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"SkyRoads","item":"https://vs-sr-dev.github.io/silicon-relics/p/jag-skyroads/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-jaguar">Atari Jaguar / CD</a></li>
+  <li aria-current="page">SkyRoads</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Reimplementation</span>
+  <h1>SkyRoads</h1>
+  <p class="sub">PC (DOS) → Atari Jaguar · 1993 · Bluemoon Interactive</p>
+</header>
+<div class="entry-body">
+<p class="lede">SkyRoads on the Atari Jaguar: the road on the GPU, the original AdLib music synthesised on the DSP, saves in the cartridge EEPROM</p>
+<p>SkyRoads on the Atari Jaguar, built on Ammaar Reshi&#39;s skyroads-port reimplementation: its game logic runs on the 68000, the GPU draws the road, the Object Processor shows it and the DSP synthesises the original AdLib music as an OPL2. The intro, menus and road map are transcribed from the original program&#39;s own code, and the physics replay the original attract demo tick for tick. Bring your own copy of the freeware release.</p>
+<h2>Highlights</h2>
+<ul><li>The attract demo replays on the 68000, all 1,775 ticks matching the PC oracle byte for byte</li><li>The MUZAX driver run at build time; the check found skyroads-port&#39;s music runs about 4 % slow</li><li>Settings and completed roads kept in the cartridge EEPROM, verified across a power-off</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>80%</b><span>Playable · 100 % = playable start to finish</span></div><div class="bar-t"><i style="width:80%"></i></div><p>docs/PLAN.md: milestones M0 to M5 done on real hardware — the 30 roads, death and retry, every gauge, music and effects, intro, menus and saves; offline the frame equals the reference on all 31 roads. No playthrough to The End is reported, and M6, a distribution package, is open.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/jag-skyroads" target="_blank" rel="noopener">Open vs-sr-dev/jag-skyroads on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/jag-skyroads" target="_blank" rel="noopener">github.com/vs-sr-dev/jag-skyroads</a></dd></div><div><dt>Created</dt><dd>2026-11-24</dd></div><div><dt>Last push</dt><dd>2026-11-24</dd></div><div><dt>Main language</dt><dd>C</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<ul class="links"><li><a href="https://github.com/ammaarreshi/skyroads-port" target="_blank" rel="noopener">skyroads-port by Ammaar Reshi ↗</a></li></ul>
+<h2>Also in the Atari Jaguar / CD room</h2>
+<ul class="rel"><li><a href="../pc-highlander/">Highlander: The Last of the MacLeods</a> <small>Reimplementation</small></li><li><a href="../jag-indianajonesfoa/">Indiana Jones and the Fate of Atlantis</a> <small>Reimplementation</small></li><li><a href="../jag-lba/">Little Big Adventure</a> <small>Source port</small></li><li><a href="../jag-monkeyisland/">The Secret of Monkey Island</a> <small>Reimplementation</small></li></ul>
+<p class="back"><a href="../../#room-jaguar">← The Atari Jaguar / CD room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

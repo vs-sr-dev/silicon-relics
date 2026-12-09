@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ChipRoll: NES / Atari 2600 / Atari POKEY tool | Silicon Relics</title>
+<meta name="description" content="Browser piano roll for chip music: NES APU, Atari TIA and POKEY, with MIDI import and tracker export. A browser-based piano roll for chip music, for musicians…">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/chiproll/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="ChipRoll: NES / Atari 2600 / Atari POKEY tool">
+<meta property="og:description" content="Browser piano roll for chip music: NES APU, Atari TIA and POKEY, with MIDI import and tracker export. A browser-based piano roll for chip music, for musicians…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/chiproll/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/chiproll/#work","name":"ChipRoll","description":"A browser-based piano roll for chip music, for musicians who think in DAWs rather than registers. A frequency engine computes chip-accurate register values and marks each note's intonation in cents. Patterns chain into songs; MIDI files import with grid detection; exports go to FamiTracker text, ca65 assembly for NES, TIA and POKEY, and JSON.","url":"https://vs-sr-dev.github.io/silicon-relics/p/chiproll/","codeRepository":"https://github.com/vs-sr-dev/chiproll","programmingLanguage":"JavaScript","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-05-10","dateModified":"2026-07-25","about":{"@type":"Thing","name":"NES / Atari 2600 / Atari POKEY"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"ChipRoll","item":"https://vs-sr-dev.github.io/silicon-relics/p/chiproll/"}]},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-multi">Many machines</a></li>
+  <li aria-current="page">ChipRoll</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Tool</span>
+  <h1>ChipRoll</h1>
+  <p class="sub">NES / Atari 2600 / Atari POKEY → Web browser</p>
+</header>
+<div class="entry-body">
+<p class="lede">Browser piano roll for chip music: NES APU, Atari TIA and POKEY, with MIDI import and tracker export</p>
+<p>A browser-based piano roll for chip music, for musicians who think in DAWs rather than registers. A frequency engine computes chip-accurate register values and marks each note&#39;s intonation in cents. Patterns chain into songs; MIDI files import with grid detection; exports go to FamiTracker text, ca65 assembly for NES, TIA and POKEY, and JSON.</p>
+<h2>Highlights</h2>
+<ul><li>Three chips: NES APU (4 channels), Atari TIA (2) and Atari POKEY (4)</li><li>MIDI import: polyphony reduction, grid detection, quantization, auto multi-pattern, BPM stretch</li><li>Exports FamiTracker 0.4.2 text, ca65 for NES, TIA and POKEY, and versioned JSON</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>75%</b><span>In progress · 100 % = its stated scope delivered</span></div><div class="bar-t"><i style="width:75%"></i></div><p>Composition, song mode, Web MIDI input, MIDI import and five export formats work. Roadmap still lists a ca65 note header, POKEY v2 (16-bit channels, clocks), MusicXML import, triplet import, undo/redo and MIDI export.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/chiproll" target="_blank" rel="noopener">Open vs-sr-dev/chiproll on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/chiproll" target="_blank" rel="noopener">github.com/vs-sr-dev/chiproll</a></dd></div><div><dt>Created</dt><dd>2026-05-10</dd></div><div><dt>Last push</dt><dd>2026-07-25</dd></div><div><dt>Main language</dt><dd>JavaScript</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<p class="back"><a href="../../#room-multi">← The Many machines room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-09</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>
