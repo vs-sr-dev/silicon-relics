@@ -260,6 +260,11 @@ const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">`;
 const PERSON = { "@type": "Person", "@id": HOME + "#keeper", name: KEEPER.name, url: KEEPER.url, sameAs: [KEEPER.url, SITE.kofi] };
+/* Every page's graph carries the nodes it points at by @id (the site, its keeper), so that a
+   validator reading one page alone sees them typed, not as bare references. */
+const WEBSITE = { "@type": "WebSite", "@id": HOME + "#website", url: HOME, name: SITE.title, inLanguage: "en",
+  description: "A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.",
+  author: { "@id": PERSON["@id"] }, publisher: { "@id": PERSON["@id"] } };
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 const footer = base => `<footer class="foot">
   <p>${esc(KEEPER.name)} · <a href="${KEEPER.url}" target="_blank" rel="noopener">@${SITE.owner}</a> · <a href="${base}">the whole catalogue</a> · last swept ${SITE.updated}</p>
@@ -326,7 +331,7 @@ ${img ? `<meta property="og:image" content="${esc(img)}">
 ${ICON}
 ${FONTS}
 <link rel="stylesheet" href="${B}style.css">
-${ld({ "@context": "https://schema.org", "@graph": [work, crumbs, PERSON] })}
+${ld({ "@context": "https://schema.org", "@graph": [work, crumbs, WEBSITE, PERSON] })}
 </head>
 <body>
 <a class="skip" href="#entry">Skip to the entry</a>
@@ -373,13 +378,7 @@ ${footer(B)}
 function fillIndex(html) {
   const st = { f: "all", q: "", open: {} };
   const rooms = V.rooms(st);
-  const site = {
-    "@context": "https://schema.org", "@graph": [
-      { "@type": "WebSite", "@id": HOME + "#website", url: HOME, name: SITE.title, inLanguage: "en",
-        description: "A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.",
-        author: { "@id": PERSON["@id"] }, publisher: { "@id": PERSON["@id"] } },
-      PERSON],
-  };
+  const site = { "@context": "https://schema.org", "@graph": [WEBSITE, PERSON] };
   const regions = {
     ld: ld(site), intro: V.intro(), figures: V.figures(), tl: V.timeline(), "tl-cap": V.tlCap, lately: V.lately(),
     chips: V.chips(st), count: rooms.count, rooms: rooms.html,
