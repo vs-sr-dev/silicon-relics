@@ -256,9 +256,9 @@ function roomSiblings(r) {
 }
 
 const ICON = readFileSync(at("index.html"), "utf8").match(/<link rel="icon"[^>]*>/)[0];
-const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">`;
+/* The fonts are served from assets/fonts/ by @font-face rules in style.css, with
+   font-display: swap. No preload: measured on slow 4G, preloading them competed with the
+   HTML and CSS and pushed the first paint later (2026-12-09: 708 ms without, 1160 ms with). */
 const PERSON = { "@type": "Person", "@id": HOME + "#keeper", name: KEEPER.name, url: KEEPER.url, sameAs: [KEEPER.url, SITE.kofi] };
 /* Every page's graph carries the nodes it points at by @id (the site, its keeper), so that a
    validator reading one page alone sees them typed, not as bare references. */
@@ -329,7 +329,6 @@ ${img ? `<meta property="og:image" content="${esc(img)}">
 <meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
 <meta name="color-scheme" content="light dark">
 ${ICON}
-${FONTS}
 <link rel="stylesheet" href="${B}style.css">
 ${ld({ "@context": "https://schema.org", "@graph": [work, crumbs, WEBSITE, PERSON] })}
 </head>
@@ -414,7 +413,6 @@ function notFound() {
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
 ${ICON}
-${FONTS}
 <link rel="stylesheet" href="style.css">
 </head>
 <body>

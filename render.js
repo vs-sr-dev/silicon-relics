@@ -195,7 +195,7 @@
           } else rows = docs.map((d, j) => docRow(d, !open && j >= 6)).join(""); // folded rows stay in the page, hidden
           const more = docs.length > 6 && !filtering
             ? `<button type="button" class="shelf-more" data-shelf="${m}" aria-expanded="${!!open}">${open ? "Show fewer" : "Show all " + docs.length + " write-ups" + (docs.length > 12 ? ", by decade" : "")}</button>` : "";
-          html += `<div class="shelf"><h4>Documentation shelf · ${docs.length}</h4><div class="shelf-grid">${rows}</div>${more}</div>`;
+          html += `<div class="shelf"><h3>Documentation shelf · ${docs.length}</h3><div class="shelf-grid">${rows}</div>${more}</div>`;
         }
         html += `</section>`;
       });
