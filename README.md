@@ -24,7 +24,7 @@ The site is fully static: vanilla HTML, CSS and JS, no framework and no dependen
 | `content/workshop.json` | Work not yet on GitHub, kept spoiler-free: one neutral line each and no page of its own (`al` holds the screenshots' alternative text) |
 | `tools/build-data.mjs` | Builds everything generated above from `content/`; holds the machine table, the repository → machine map and the repositories left out (`EXCLUDE`: the site's own, and forks that hold no work of ours) |
 | `assets/` | Optimised screenshots |
-| `assets/fonts/` | The three typefaces, served from the site (Latin and Latin Extended subsets, woff2), with their SIL Open Font Licence texts. The `@font-face` rules are at the top of `style.css`; no font is preloaded, as measured it delayed the first paint |
+| `assets/fonts/` | The three typefaces, served from the site (Latin and Latin Extended subsets, woff2), with their SIL Open Font Licence texts. The `@font-face` rules are at the top of `style.css`: the text and mono faces use `font-display: optional` (no late reflow, no layout shift), the display face `swap`. No font is preloaded: as measured, it delayed the first paint |
 
 ## Updating
 
