@@ -1549,7 +1549,7 @@
   "maker": "Tapwave",
   "kit": null,
   "tagline": "Tapwave Zodiac emulator: native ARM games on Unicorn, the 612-entry TwGlue OS table reimplemented",
-  "summary": "An emulator for the Tapwave Zodiac, the Palm OS 5 handheld game console. It runs the ARM code of Tapwave Native Applications on Unicorn and reimplements the 612-entry TwGlue OS table on the host; each game's 68k launch code runs on a small 68k Palm OS layer, PACE-lite. Text uses the device's own ROM fonts.",
+  "summary": "An emulator for the Tapwave Zodiac, the Palm OS 5 handheld game console. It runs the ARM code of Tapwave Native Applications on Unicorn and reimplements the 612-entry TwGlue OS table on the host; each game's 68k launch code runs on a small 68k Palm OS layer, PACE-lite. Text uses the device's own ROM fonts. Since December 2026, classic Palm OS 68k applications can also run behind an experimental switch, from a contribution by KillBill158.",
   "highlights": [
    "17 titles playable by hand and 2 more working, of 33 entries in the status table (docs/03-status.md)",
    "Playable include Doom II, Tomb Raider, Tony Hawk's Pro Skater 4, Spy Hunter and Another World",
@@ -1558,7 +1558,7 @@
   "status": "playable",
   "progress": 55,
   "measure": "100 % = the known library playable, with sound",
-  "progress_basis": "docs/03-status.md (end of session 2): 17 of 33 entries playable and 2 working, most others reach their menu; next steps list the 68k Form Manager, Bluetooth/TwMp stubs, queued input, MIDI fidelity and frame pacing.",
+  "progress_basis": "docs/03-status.md (end of session 2, not updated since): 17 of 33 entries playable and 2 working, most others reach their menu. Since then: every TwGlue slot mapped to its ROM target, the screen modelled at double density, and classic 68k applications started experimentally; next steps list the 68k Form Manager, Bluetooth/TwMp stubs, queued input, MIDI fidelity and frame pacing.",
   "first": "To our knowledge it is the first emulator for this device.",
   "media": [],
   "links": []
@@ -1817,7 +1817,7 @@
   "highlights": [
    "Played on a real Jaguar from the copy protection's stone disks to the ending, along the Team path",
    "About 9 MB of game in the GameDrive's banked memory; saves on its SD card",
-   "One engine for two games: a SCUMM v4 and v5 interpreter, 'a mini ScummVM'"
+   "One engine for three games: a SCUMM v4, v5 and v6 interpreter, 'a mini ScummVM', also behind jag-monkeyisland and jag-samnmax"
   ],
   "status": "playable",
   "progress": 90,
@@ -1871,6 +1871,30 @@
   "progress": 90,
   "measure": "100 % = playable start to finish",
   "progress_basis": "README: the whole game played through on real hardware with the original music, saving and loading working. One save slot until the original's save screen is in; the open items are kept in docs/todo.md.",
+  "first": null,
+  "media": [],
+  "links": []
+ },
+ {
+  "repo": "jag-samnmax",
+  "title": "Sam & Max Hit the Road",
+  "category": "reimplementation",
+  "subject_platform": "PC (DOS)",
+  "target_platform": "Atari Jaguar",
+  "subject_year": 1993,
+  "maker": "LucasArts",
+  "kit": null,
+  "tagline": "Sam & Max on the Atari Jaguar as a GameDrive CD title: SCUMM v6, iMUSE and streamed voices, played to the end credits on real hardware",
+  "summary": "A port of Sam & Max Hit the Road, the CD \"talkie\" release, to the Atari Jaguar as a disc image the RetroHQ GameDrive launches from its SD card. The game runs in the Jaguar's 2 MB of DRAM, reading everything from the disc as it is needed: a SCUMM v6 interpreter on the 68000 with a resource cache, rooms and costumes drawn by the GPU, iMUSE's AdLib music synthesised on the DSP, voices and effects streamed from the disc and mixed there. It is the third game on the interpreter of jag-monkeyisland and jag-indianajonesfoa, transcribed from ScummVM and checked against it.",
+  "highlights": [
+   "Played on a real Jaguar from the office to the end credits: every room, the minigames, voices with subtitles, music and effects",
+   "The whole game from a ~115 MB disc image in 2 MB of DRAM; voices resampled from 22 kHz and mixed on the DSP",
+   "One interpreter for SCUMM v4, v5 and v6, identical to ScummVM on every recorded run on the PC, and to the PC on the Jaguar"
+  ],
+  "status": "playable",
+  "progress": 90,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "README: 'played, finished, and not yet polished' — the whole game on real hardware in December 2026, with saves on the SD card. Missing: the original save menu (one slot), languages other than the Italian CD release checked; a few scenes run slower than the original, and one stalled CD read was seen in a whole play-through.",
   "first": null,
   "media": [],
   "links": []

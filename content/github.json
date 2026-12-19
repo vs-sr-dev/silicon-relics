@@ -742,7 +742,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "ecliptic",
-  "pushedAt": "2026-11-25T18:54:49Z",
+  "pushedAt": "2026-12-12T23:08:29Z",
   "stargazerCount": 5,
   "language": "C++",
   "license": {
@@ -893,8 +893,8 @@
   "isArchived": false,
   "isFork": false,
   "name": "jag-lba",
-  "pushedAt": "2026-11-26T09:18:07Z",
-  "stargazerCount": 1,
+  "pushedAt": "2026-12-10T16:21:40Z",
+  "stargazerCount": 2,
   "language": "C",
   "license": {
    "key": "gpl-2.0",
@@ -908,6 +908,17 @@
   "isFork": false,
   "name": "jag-monkeyisland",
   "pushedAt": "2026-12-01T08:14:17Z",
+  "stargazerCount": 0,
+  "language": "C",
+  "license": null
+ },
+ {
+  "createdAt": "2026-12-19T21:36:45Z",
+  "description": "Sam & Max Hit the Road on the Atari Jaguar as a GameDrive CD title: a SCUMM v6 interpreter transcribed from ScummVM, iMUSE AdLib music and streamed voices on the DSP. BYOA: bring your own game.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "jag-samnmax",
+  "pushedAt": "2026-12-19T21:36:54Z",
   "stargazerCount": 0,
   "language": "C",
   "license": null
@@ -1438,7 +1449,7 @@
   "isFork": false,
   "name": "pc-deepfear",
   "pushedAt": "2026-10-12T07:22:15Z",
-  "stargazerCount": 2,
+  "stargazerCount": 3,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -1452,7 +1463,7 @@
   "isFork": false,
   "name": "pc-demolitionman",
   "pushedAt": "2026-10-23T06:53:15Z",
-  "stargazerCount": 2,
+  "stargazerCount": 3,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -1603,7 +1614,7 @@
   "isFork": false,
   "name": "pc-ffcceotwii",
   "pushedAt": "2026-11-12T08:57:12Z",
-  "stargazerCount": 1,
+  "stargazerCount": 2,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -1675,7 +1686,7 @@
   "isFork": false,
   "name": "pc-finalfantasycrystalbearers",
   "pushedAt": "2026-11-12T08:57:08Z",
-  "stargazerCount": 2,
+  "stargazerCount": 3,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -1879,7 +1890,7 @@
   "isFork": false,
   "name": "pc-infiniteundiscovery",
   "pushedAt": "2026-09-23T07:57:56Z",
-  "stargazerCount": 8,
+  "stargazerCount": 7,
   "language": "Python",
   "license": null
  },
@@ -2028,7 +2039,7 @@
   "isFork": false,
   "name": "pc-megamanxcm",
   "pushedAt": "2026-11-12T08:57:02Z",
-  "stargazerCount": 10,
+  "stargazerCount": 11,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -2462,7 +2473,7 @@
   "isFork": false,
   "name": "pc-thelaststory",
   "pushedAt": "2026-11-12T09:03:14Z",
-  "stargazerCount": 28,
+  "stargazerCount": 30,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -2823,9 +2834,9 @@
   "isArchived": false,
   "isFork": false,
   "name": "silicon-relics",
-  "pushedAt": "2026-12-09T17:27:56Z",
+  "pushedAt": "2026-12-09T19:27:21Z",
   "stargazerCount": 1,
-  "language": "JavaScript",
+  "language": "HTML",
   "license": null
  },
  {
@@ -2846,7 +2857,7 @@
   "isFork": false,
   "name": "snes-rudranohihou-re",
   "pushedAt": "2026-06-07T12:25:23Z",
-  "stargazerCount": 1,
+  "stargazerCount": 2,
   "language": "Python",
   "license": null
  },

@@ -111,7 +111,7 @@ const MACHINE = {
   "ngpc-dreamcast-link-cable": "ngpc", chiproll: "multi", "pc-mediacatalog": "pc",
   "hyperscan-homebrew": "hyperscan", "ngpc-homebrew-notes": "ngpc", "pippin-homebrew": "pippin",
   "fcf-quest": "channelf", "fcf-bufo": "channelf", "psx-lba": "ps1", "ds-lba": "nds", "jag-lba": "jaguar",
-  "jag-monkeyisland": "jaguar", "jag-indianajonesfoa": "jaguar", "jag-skyroads": "jaguar",
+  "jag-monkeyisland": "jaguar", "jag-indianajonesfoa": "jaguar", "jag-skyroads": "jaguar", "jag-samnmax": "jaguar",
   "hs-lba": "hyperscan", "coleco-ff": "coleco", "gamewave-doom": "gamewave", "3do-omf2097": "a3do",
   "pc-highlander": "jaguar", "pc-rpgmaker3": "ps2", "pc-ragnarokodysseyace": "ps3", "pc-3ddotgameheroes": "ps3",
   "pc-infiniteundiscovery": "x360", "pc-mikie": "arcade", "pc-megamanxcm": "gc",
