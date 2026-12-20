@@ -16,7 +16,7 @@
                                pre-rendered with render.js (the rest of the
                                file is hand-written and left alone)
         p/<repo>/index.html    one entry page per public repository
-        sitemap.xml, 404.html
+        sitemap.xml, sitemap.txt, 404.html
    ============================================================ */
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from "node:fs";
@@ -393,14 +393,19 @@ function fillIndex(html) {
 
 /* ---------- sitemap, 404 ---------- */
 
+const sitemapEntries = () => [[HOME, SITE.updated]]
+  .concat(repos.slice().sort((a, b) => a.r.localeCompare(b.r)).map(r => [pageUrl(r.r), r.pu]));
 function sitemap() {
-  const u = (loc, mod) => `  <url><loc>${loc}</loc><lastmod>${mod}</lastmod></url>`;
+  const u = ([loc, mod]) => `  <url><loc>${loc}</loc><lastmod>${mod}</lastmod></url>`;
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${[u(HOME, SITE.updated)].concat(repos.slice().sort((a, b) => a.r.localeCompare(b.r)).map(r => u(pageUrl(r.r), r.pu))).join("\n")}
+${sitemapEntries().map(u).join("\n")}
 </urlset>
 `;
 }
+/* The same URLs as a plain-text sitemap (one per line, UTF-8, no dates), which Search
+   Console also accepts: submitted beside sitemap.xml, it is a second way in. */
+const sitemapText = () => sitemapEntries().map(([loc]) => loc).join("\n") + "\n";
 function notFound() {
   return `<!DOCTYPE html>
 <html lang="en">
@@ -464,6 +469,7 @@ if (!CHECK) {
     writeFileSync(at(`p/${r.r}/index.html`), entryPage(r, titles));
   }
   writeFileSync(at("sitemap.xml"), sitemap());
+  writeFileSync(at("sitemap.txt"), sitemapText());
   writeFileSync(at("404.html"), notFound());
-  console.log(`data.js (${Math.round(js.length / 1024)} KB), index.html, ${repos.length} entry pages, sitemap.xml (${repos.length + 1} URLs), 404.html written`);
+  console.log(`data.js (${Math.round(js.length / 1024)} KB), index.html, ${repos.length} entry pages, sitemap.xml and sitemap.txt (${repos.length + 1} URLs), 404.html written`);
 }

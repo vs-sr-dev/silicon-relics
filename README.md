@@ -17,6 +17,7 @@ The site is fully static: vanilla HTML, CSS and JS, no framework and no dependen
 | `data.js` | **Generated.** `window.SR`, the catalogue as data |
 | `p/<repo>/index.html` | **Generated.** One entry page per public repository, at `…/silicon-relics/p/<repo>/`: the full card, its canonical URL, JSON-LD, the link to GitHub, the machine's room and the connected entries |
 | `sitemap.xml` | **Generated.** The catalogue and every entry page, `lastmod` from the repository's last push |
+| `sitemap.txt` | **Generated.** The same URLs as a plain-text sitemap, one per line: submitted in Search Console beside the XML one |
 | `404.html` | **Generated.** Served by GitHub Pages for any missing path; points back to the catalogue |
 | `content/github.json` | `gh repo list` metadata, public repositories only, with main language and licence |
 | `content/catalog.json` | One curated entry per repository: title, tagline, summary, highlights, status, bar, and the evidence for the bar |
@@ -41,7 +42,7 @@ node tools/build-data.mjs --check
 #    ALT  a screenshot list and its alternative texts differ in length
 #    DESC two entry pages would share a meta description
 
-# 3. build: data.js, the regions of index.html, p/<repo>/, sitemap.xml, 404.html
+# 3. build: data.js, the regions of index.html, p/<repo>/, sitemap.xml and sitemap.txt, 404.html
 node tools/build-data.mjs
 
 # 4. preview over HTTP (an entry page is a folder: p/<repo>/ needs a server to find its index.html)
@@ -58,7 +59,7 @@ Every bar measures how close the object is to the finish line its own repository
 
 ## Search engines and crawlers
 
-The catalogue is readable without running any script: `index.html` carries every room, label and link, and each label is a link to its entry page, so crawlers that do not execute JavaScript see the whole catalogue. Each entry page has its own `<title>` and description built from the data, a canonical URL with a trailing slash, Open Graph tags and schema.org JSON-LD (`SoftwareSourceCode`, or `TechArticle` for write-ups, with a `BreadcrumbList`). `sitemap.xml` is submitted in Search Console. There is no `robots.txt`: it would have to live at the root of `vs-sr-dev.github.io`, outside this repository.
+The catalogue is readable without running any script: `index.html` carries every room, label and link, and each label is a link to its entry page, so crawlers that do not execute JavaScript see the whole catalogue. Each entry page has its own `<title>` and description built from the data, a canonical URL with a trailing slash, Open Graph tags and schema.org JSON-LD (`SoftwareSourceCode`, or `TechArticle` for write-ups, with a `BreadcrumbList`). `sitemap.xml` and `sitemap.txt` are submitted in Search Console. There is no `robots.txt`: it would have to live at the root of `vs-sr-dev.github.io`, outside this repository.
 
 ## Hosting
 
