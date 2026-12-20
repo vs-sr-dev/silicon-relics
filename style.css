@@ -106,6 +106,9 @@ code { font: 500 .9em var(--f-mono); }
 }
 .mast h1 span { color: var(--cobalt); }
 .mast-side p { margin: 0 0 12px; color: var(--ink-2); max-width: 46ch; }
+/* The author's name, visible where the JSON-LD names him: under the masthead and every entry's title. */
+.byline { font: 500 12.5px var(--f-mono); letter-spacing: .04em; color: var(--mut); }
+.byline a { color: var(--cobalt); text-decoration: none; border-bottom: 1px solid currentColor; }
 .mast-links { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 500 12.5px var(--f-mono); }
 .mast-links a { color: var(--cobalt); text-decoration: none; border-bottom: 1px solid currentColor; }
 @media (max-width: 760px) { .mast { grid-template-columns: 1fr; padding-top: 32px; } }
@@ -325,6 +328,9 @@ dialog::backdrop { background: rgba(10, 14, 20, .55); }
 .entry-top { border-bottom: 3px solid var(--ink); padding-block: 28px 18px; }
 .entry-top h1 { font: 900 clamp(40px, 8vw, 84px)/.9 var(--f-display); text-transform: uppercase; margin: 8px 0 10px; text-wrap: balance; overflow-wrap: anywhere; }
 .entry-top .sub { margin: 0; color: var(--mut); font-size: 14.5px; }
+.entry-top .byline { margin: 6px 0 0; }
+.profile .portrait { margin: 0; justify-self: start; }
+.profile .portrait img { width: 160px; height: 160px; display: block; border: 1px solid var(--line); background: var(--card); }
 .entry-top .kind a { color: inherit; }
 .entry-body { max-width: 760px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: 20px; }
 .entry-body p { margin: 0; color: var(--ink-2); }

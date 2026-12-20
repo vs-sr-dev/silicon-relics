@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>The Wardrobe (Windows, Steam): reverse-engineering write-up | Silicon Relics</title>
 <meta name="description" content="Measured Steam install of The Wardrobe: Unity 6000.3, 482 FMOD banks, 1,207 XML script files. A 2,020-file, 3.49 GB copy of an Italian point-and-click.">
+<meta name="author" content="Samuele Voltan">
 <link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Silicon Relics">
@@ -15,7 +16,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/#work","headline":"The Wardrobe","description":"A 2,020-file, 3.49 GB copy of an Italian point-and-click. The full script is clear XML keyed by the Italian line; sprite and Texture2D layouts of Unity format 22 were read from a hex dump and closed on every object.","url":"https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/","sameAs":"https://github.com/vs-sr-dev/pc-thewardrobe-doc","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-09-17","dateModified":"2026-09-17","datePublished":"2026-09-17","about":{"@type":"Thing","name":"PC (Windows, Steam)"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"The Wardrobe","item":"https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/#work","headline":"The Wardrobe","description":"A 2,020-file, 3.49 GB copy of an Italian point-and-click. The full script is clear XML keyed by the Italian line; sprite and Texture2D layouts of Unity format 22 were read from a hex dump and closed on every object.","url":"https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/","sameAs":"https://github.com/vs-sr-dev/pc-thewardrobe-doc","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-09-17","dateModified":"2026-09-17","datePublished":"2026-09-17","about":{"@type":"Thing","name":"PC (Windows, Steam)"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"The Wardrobe","item":"https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://vs-sr-dev.github.io/silicon-relics/about/","description":"Translator and copywriter, musician and composer (Light Theory), and AI-powered retro developer.","knowsLanguage":["it","en","fr","ja","bg"],"sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan","https://open.spotify.com/artist/6FvEwWalRaEaSXdTrlv9sk"]}]}</script>
 </head>
 <body>
 <a class="skip" href="#entry">Skip to the entry</a>
@@ -30,6 +31,7 @@
   <span class="kind">Write-up</span>
   <h1>The Wardrobe</h1>
   <p class="sub">PC (Windows, Steam) · CINIC Games</p>
+  <p class="byline">by <a href="../../about/" rel="author">Samuele Voltan</a></p>
 </header>
 <div class="entry-body">
 <p class="lede">Measured Steam install of The Wardrobe: Unity 6000.3, 482 FMOD banks, 1,207 XML script files</p>
@@ -48,7 +50,7 @@
 </div>
 </main>
 <footer class="foot">
-  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-19</p>
+  <p><a href="../../about/" rel="author">Samuele Voltan</a> · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-20</p>
   <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
 </footer>
 </div>

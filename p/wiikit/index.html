@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>wiikit: Nintendo Wii / GameCube static recompilation toolkit | Silicon Relics</title>
 <meta name="description" content="Wii and GameCube toolkit: disc tools, a Gekko-to-C++ static recompiler and a runtime replacing the hardware. A game-agnostic toolkit for Wii (and GameCube)…">
+<meta name="author" content="Samuele Voltan">
 <link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/wiikit/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Silicon Relics">
@@ -15,7 +16,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/wiikit/#work","name":"wiikit","description":"A game-agnostic toolkit for Wii (and GameCube) ports to PC: disc, RVZ, DOL/ELF and RSO tools, a Gekko decoder, a static recompiler to C++ and a C++20/SDL3/OpenGL runtime standing in for the CPU, GX, DSP/AX, IOS, NAND and controllers. Every change is checked on every port; its first port, Victorious, has been played through to the credits.","url":"https://vs-sr-dev.github.io/silicon-relics/p/wiikit/","codeRepository":"https://github.com/vs-sr-dev/wiikit","programmingLanguage":"C++","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-09-25","dateModified":"2026-11-12","about":{"@type":"Thing","name":"Nintendo Wii / GameCube"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"wiikit","item":"https://vs-sr-dev.github.io/silicon-relics/p/wiikit/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://github.com/vs-sr-dev","sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/wiikit/#work","name":"wiikit","description":"A game-agnostic toolkit for Wii (and GameCube) ports to PC: disc, RVZ, DOL/ELF and RSO tools, a Gekko decoder, a static recompiler to C++ and a C++20/SDL3/OpenGL runtime standing in for the CPU, GX, DSP/AX, IOS, NAND and controllers. Every change is checked on every port; its first port, Victorious, has been played through to the credits.","url":"https://vs-sr-dev.github.io/silicon-relics/p/wiikit/","codeRepository":"https://github.com/vs-sr-dev/wiikit","programmingLanguage":"C++","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-09-25","dateModified":"2026-11-12","about":{"@type":"Thing","name":"Nintendo Wii / GameCube"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"wiikit","item":"https://vs-sr-dev.github.io/silicon-relics/p/wiikit/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://vs-sr-dev.github.io/silicon-relics/about/","description":"Translator and copywriter, musician and composer (Light Theory), and AI-powered retro developer.","knowsLanguage":["it","en","fr","ja","bg"],"sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan","https://open.spotify.com/artist/6FvEwWalRaEaSXdTrlv9sk"]}]}</script>
 </head>
 <body>
 <a class="skip" href="#entry">Skip to the entry</a>
@@ -30,6 +31,7 @@
   <span class="kind">Toolkit</span>
   <h1>wiikit</h1>
   <p class="sub">Nintendo Wii / GameCube → PC · 2006 · Nintendo</p>
+  <p class="byline">by <a href="../../about/" rel="author">Samuele Voltan</a></p>
 </header>
 <div class="entry-body">
 <p class="lede">Wii and GameCube toolkit: disc tools, a Gekko-to-C++ static recompiler and a runtime replacing the hardware</p>
@@ -52,7 +54,7 @@
 </div>
 </main>
 <footer class="foot">
-  <p>Samuele Voltan · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-19</p>
+  <p><a href="../../about/" rel="author">Samuele Voltan</a> · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-20</p>
   <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
 </footer>
 </div>

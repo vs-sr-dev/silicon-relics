@@ -16,12 +16,14 @@ The site is fully static: vanilla HTML, CSS and JS, no framework and no dependen
 | `style.css` | The museum-catalogue theme, light and dark, for the catalogue and the entry pages |
 | `data.js` | **Generated.** `window.SR`, the catalogue as data |
 | `p/<repo>/index.html` | **Generated.** One entry page per public repository, at `…/silicon-relics/p/<repo>/`: the full card, its canonical URL, JSON-LD, the link to GitHub, the machine's room and the connected entries |
+| `about/index.html` | **Generated** from `content/about.html`: the keeper's page, with `ProfilePage` JSON-LD. The bylines and the footer link to it |
 | `sitemap.xml` | **Generated.** The catalogue and every entry page, `lastmod` from the repository's last push |
 | `sitemap.txt` | **Generated.** The same URLs as a plain-text sitemap, one per line: submitted in Search Console beside the XML one |
 | `404.html` | **Generated.** Served by GitHub Pages for any missing path; points back to the catalogue |
 | `content/github.json` | `gh repo list` metadata, public repositories only, with main language and licence |
 | `content/catalog.json` | One curated entry per repository: title, tagline, summary, highlights, status, bar, and the evidence for the bar |
 | `content/overrides.json` | Hand corrections applied on top of the catalogue, plus each entry's screenshots (`shots`), their alternative text (`alts`, in the same order) and icon |
+| `content/about.html` | The text of the About page (body only); its `updated:` line is the page's `lastmod` in the sitemap, so change it with the text |
 | `content/workshop.json` | Work not yet on GitHub, kept spoiler-free: one neutral line each and no page of its own (`al` holds the screenshots' alternative text) |
 | `tools/build-data.mjs` | Builds everything generated above from `content/`; holds the machine table, the repository → machine map and the repositories left out (`EXCLUDE`: the site's own, and forks that hold no work of ours) |
 | `assets/` | Optimised screenshots |

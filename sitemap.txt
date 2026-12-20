@@ -1,4 +1,5 @@
 https://vs-sr-dev.github.io/silicon-relics/
+https://vs-sr-dev.github.io/silicon-relics/about/
 https://vs-sr-dev.github.io/silicon-relics/p/3do-adndslayer-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/3do-aloneinthedark-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/3do-crashnburn-doc/

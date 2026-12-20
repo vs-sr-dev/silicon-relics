@@ -259,7 +259,12 @@ const ICON = readFileSync(at("index.html"), "utf8").match(/<link rel="icon"[^>]*
 /* The fonts are served from assets/fonts/ by @font-face rules in style.css, with
    font-display: swap. No preload: measured on slow 4G, preloading them competed with the
    HTML and CSS and pushed the first paint later (2026-12-09: 708 ms without, 1160 ms with). */
-const PERSON = { "@type": "Person", "@id": HOME + "#keeper", name: KEEPER.name, url: KEEPER.url, sameAs: [KEEPER.url, SITE.kofi] };
+/* The keeper. His page is about/ (content/about.html); sameAs lists the profiles that page links to. */
+const ABOUT = HOME + "about/";
+const PERSON = { "@type": "Person", "@id": HOME + "#keeper", name: KEEPER.name, url: ABOUT,
+  description: "Translator and copywriter, musician and composer (Light Theory), and AI-powered retro developer.",
+  knowsLanguage: ["it", "en", "fr", "ja", "bg"],
+  sameAs: [KEEPER.url, SITE.kofi, "https://open.spotify.com/artist/6FvEwWalRaEaSXdTrlv9sk"] };
 /* Every page's graph carries the nodes it points at by @id (the site, its keeper), so that a
    validator reading one page alone sees them typed, not as bare references. */
 const WEBSITE = { "@type": "WebSite", "@id": HOME + "#website", url: HOME, name: SITE.title, inLanguage: "en",
@@ -267,7 +272,7 @@ const WEBSITE = { "@type": "WebSite", "@id": HOME + "#website", url: HOME, name:
   author: { "@id": PERSON["@id"] }, publisher: { "@id": PERSON["@id"] } };
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 const footer = base => `<footer class="foot">
-  <p>${esc(KEEPER.name)} · <a href="${KEEPER.url}" target="_blank" rel="noopener">@${SITE.owner}</a> · <a href="${base}">the whole catalogue</a> · last swept ${SITE.updated}</p>
+  <p><a href="${base}about/" rel="author">${esc(KEEPER.name)}</a> · <a href="${KEEPER.url}" target="_blank" rel="noopener">@${SITE.owner}</a> · <a href="${base}">the whole catalogue</a> · last swept ${SITE.updated}</p>
   <p class="kofi">${V.kofi()}</p>
 </footer>`;
 
@@ -318,6 +323,7 @@ function entryPage(r, titles) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>${esc(title)} | ${SITE.title}</title>
 <meta name="description" content="${esc(desc)}">
+<meta name="author" content="${esc(KEEPER.name)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="${SITE.title}">
@@ -345,6 +351,7 @@ ${ld({ "@context": "https://schema.org", "@graph": [work, crumbs, WEBSITE, PERSO
   <span class="kind">${esc(KIND[r.c])}${kitLink}</span>
   <h1>${esc(r.t)}</h1>
   <p class="sub">${sub}</p>
+  <p class="byline">by <a href="${B}about/" rel="author">${esc(KEEPER.name)}</a></p>
 </header>
 <div class="entry-body">
 <p class="lede">${esc(r.g)}</p>
@@ -393,7 +400,7 @@ function fillIndex(html) {
 
 /* ---------- sitemap, 404 ---------- */
 
-const sitemapEntries = () => [[HOME, SITE.updated]]
+const sitemapEntries = () => [[HOME, SITE.updated], [ABOUT, about.updated]]
   .concat(repos.slice().sort((a, b) => a.r.localeCompare(b.r)).map(r => [pageUrl(r.r), r.pu]));
 function sitemap() {
   const u = ([loc, mod]) => `  <url><loc>${loc}</loc><lastmod>${mod}</lastmod></url>`;
@@ -406,6 +413,73 @@ ${sitemapEntries().map(u).join("\n")}
 /* The same URLs as a plain-text sitemap (one per line, UTF-8, no dates), which Search
    Console also accepts: submitted beside sitemap.xml, it is a second way in. */
 const sitemapText = () => sitemapEntries().map(([loc]) => loc).join("\n") + "\n";
+/* ---------- about/ ---------- */
+
+const about = (() => {
+  const src = readFileSync(at("content/about.html"), "utf8");
+  const updated = (src.match(/updated: (\d{4}-\d{2}-\d{2})/) || [])[1];
+  if (!updated) throw new Error("content/about.html: no 'updated: YYYY-MM-DD' line");
+  return { body: src.replace(/<!--[\s\S]*?-->\s*/, ""), updated };
+})();
+
+function aboutPage() {
+  const B = "../";
+  const title = "About Samuele Voltan: translator, musician, AI-powered retro developer";
+  const desc = "Samuele Voltan keeps Silicon Relics: a translator and copywriter since 2012, a musician and composer as Light Theory, and an AI-powered retro developer.";
+  const graph = [
+    { "@type": "ProfilePage", "@id": ABOUT + "#page", url: ABOUT, name: title, dateModified: about.updated,
+      mainEntity: { "@id": PERSON["@id"] }, isPartOf: { "@id": HOME + "#website" } },
+    { ...PERSON, image: HOME + "assets/about/samuele-voltan.png" }, WEBSITE,
+    { "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: SITE.title, item: HOME },
+      { "@type": "ListItem", position: 2, name: "About", item: ABOUT }] },
+  ];
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>${esc(title)} | ${SITE.title}</title>
+<meta name="description" content="${esc(desc)}">
+<meta name="author" content="${esc(KEEPER.name)}">
+<link rel="canonical" href="${ABOUT}">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="${SITE.title}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${ABOUT}">
+<meta property="og:image" content="${HOME}assets/about/samuele-voltan.png">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+${ICON}
+<link rel="stylesheet" href="${B}style.css">
+${ld({ "@context": "https://schema.org", "@graph": graph })}
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the page</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="${B}">${SITE.title}</a></li>
+  <li aria-current="page">About</li>
+</ol></nav>
+<main id="entry" class="entry profile">
+<header class="entry-top">
+  <span class="kind">About the keeper</span>
+  <h1>${esc(KEEPER.name)}</h1>
+  <p class="sub">Translator and copywriter · Musician and composer · AI-powered retro developer</p>
+</header>
+<div class="entry-body">
+${about.body.trim()}
+<p class="back"><a href="${B}">← The whole catalogue</a></p>
+</div>
+</main>
+${footer(B)}
+</div>
+</body>
+</html>
+`;
+}
+
 function notFound() {
   return `<!DOCTYPE html>
 <html lang="en">
@@ -471,5 +545,7 @@ if (!CHECK) {
   writeFileSync(at("sitemap.xml"), sitemap());
   writeFileSync(at("sitemap.txt"), sitemapText());
   writeFileSync(at("404.html"), notFound());
-  console.log(`data.js (${Math.round(js.length / 1024)} KB), index.html, ${repos.length} entry pages, sitemap.xml and sitemap.txt (${repos.length + 1} URLs), 404.html written`);
+  mkdirSync(at("about/"), { recursive: true });
+  writeFileSync(at("about/index.html"), aboutPage());
+  console.log(`data.js (${Math.round(js.length / 1024)} KB), index.html, ${repos.length} entry pages, sitemap.xml and sitemap.txt (${repos.length + 2} URLs), about/, 404.html written`);
 }
