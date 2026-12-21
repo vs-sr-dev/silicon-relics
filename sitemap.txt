@@ -67,6 +67,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/ds-lba/
 https://vs-sr-dev.github.io/silicon-relics/p/ecliptic/
 https://vs-sr-dev.github.io/silicon-relics/p/fcf-bufo/
 https://vs-sr-dev.github.io/silicon-relics/p/fcf-quest/
+https://vs-sr-dev.github.io/silicon-relics/p/fcf-wander/
 https://vs-sr-dev.github.io/silicon-relics/p/flick/
 https://vs-sr-dev.github.io/silicon-relics/p/fmtownskit/
 https://vs-sr-dev.github.io/silicon-relics/p/gamewave-doom/

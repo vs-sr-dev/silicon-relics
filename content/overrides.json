@@ -184,5 +184,22 @@
   "first": null,
   "measure": "superseded by flick and hs-lba",
   "progress_basis": "Archived in November 2026. Its README says it should not be cited as a reference and points to flick, hs-lba and the scoresdk tools."
+ },
+ "fcf-wander": {
+  "shots": [
+   "assets/repos/fcf-wander/1-field.png",
+   "assets/repos/fcf-wander/2-ice.png",
+   "assets/repos/fcf-wander/3-beacon.png",
+   "assets/repos/fcf-wander/4-map.png",
+   "assets/repos/fcf-wander/5-cover.jpg"
+  ],
+  "pixel": true,
+  "alts": [
+   "WANDER on the Fairchild Channel F: exploring, the player's cross chased by red foes",
+   "WANDER on the Fairchild Channel F: an ice screen, where everyone slides",
+   "WANDER on the Fairchild Channel F: the beacon, a ring cycling its colours",
+   "WANDER on the Fairchild Channel F: the map of every screen entered",
+   "Cover art for WANDER, a Fairchild Channel F cartridge"
+  ]
  }
 }

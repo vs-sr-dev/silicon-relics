@@ -1549,19 +1549,24 @@
   "maker": "Tapwave",
   "kit": null,
   "tagline": "Tapwave Zodiac emulator: native ARM games on Unicorn, the 612-entry TwGlue OS table reimplemented",
-  "summary": "An emulator for the Tapwave Zodiac, the Palm OS 5 handheld game console. It runs the ARM code of Tapwave Native Applications on Unicorn and reimplements the 612-entry TwGlue OS table on the host; each game's 68k launch code runs on a small 68k Palm OS layer, PACE-lite. Text uses the device's own ROM fonts. Since December 2026, classic Palm OS 68k applications can also run behind an experimental switch, from a contribution by KillBill158.",
+  "summary": "An emulator for the Tapwave Zodiac, the Palm OS 5 handheld game console. It runs the ARM code of Tapwave Native Applications on Unicorn and reimplements the 612-entry TwGlue OS table on the host; each game's 68k launch code runs on a small 68k Palm OS layer, PACE-lite. Text uses the device's own ROM fonts. Classic Palm OS 68k applications can also run behind an experimental switch, from an outside contribution. Since December 2026 it ships as a Windows release: double-click, pick a game from the menu, play with a gamepad, and rebind every key and button.",
   "highlights": [
    "17 titles playable by hand and 2 more working, of 33 entries in the status table (docs/03-status.md)",
    "Playable include Doom II, Tomb Raider, Tony Hawk's Pro Skater 4, Spy Hunter and Another World",
-   "612-entry TwGlue function table reimplemented: data, memory, VFS, TwGfx, TwInput, TwSnd, TwMidi"
+   "Four Windows releases in two days (0.1.0 to 0.3.0): game picker, gamepads, remappable controls, game data found beside the game, a lean package aimed at old hosts"
   ],
   "status": "playable",
   "progress": 55,
   "measure": "100 % = the known library playable, with sound",
-  "progress_basis": "docs/03-status.md (end of session 2, not updated since): 17 of 33 entries playable and 2 working, most others reach their menu. Since then: every TwGlue slot mapped to its ROM target, the screen modelled at double density, and classic 68k applications started experimentally; next steps list the 68k Form Manager, Bluetooth/TwMp stubs, queued input, MIDI fidelity and frame pacing.",
+  "progress_basis": "docs/03-status.md (end of session 2, not updated since): 17 of 33 entries playable and 2 working, most others reach their menu. Since then: every TwGlue slot mapped to its ROM target, the screen modelled at double density, classic 68k applications started experimentally, and Windows releases up to 0.3.0 with a menu, gamepads and remappable controls; these change how the library is played, not how much of it plays. Next steps list the 68k Form Manager, Bluetooth/TwMp stubs, MIDI fidelity and frame pacing.",
   "first": "To our knowledge it is the first emulator for this device.",
   "media": [],
-  "links": []
+  "links": [
+   {
+    "label": "release",
+    "url": "https://github.com/vs-sr-dev/ecliptic/releases/latest"
+   }
+  ]
  },
  {
   "repo": "fcf-bufo",
@@ -1611,17 +1616,57 @@
    "Green player, blue foes, red boss: the only palette assignment that reads on every background",
    "Jingles verified reaching the sound port but never heard: any tone crashes MAME 0.287"
   ],
-  "status": "playable",
-  "progress": 80,
+  "status": "complete",
+  "progress": 95,
   "measure": "100 % = finished, released",
-  "progress_basis": "The full loop plays: map, battles, boss gate, re-rolled harder maps and game over. Sound is off by default and unheard, there is no release link and no real-hardware run is mentioned.",
+  "progress_basis": "Finished and released (v1.0.0, quest.bin, with a sound build for real hardware beside it). Held below 100 because the sound is off in the main build, as any tone crashes MAME 0.287, and no real-hardware run is reported.",
   "first": null,
   "media": [
    "cover.png",
    "docs/media/map.png",
    "docs/media/battle.png"
   ],
-  "links": []
+  "links": [
+   {
+    "label": "release",
+    "url": "https://github.com/vs-sr-dev/fcf-quest/releases/latest"
+   }
+  ]
+ },
+ {
+  "repo": "fcf-wander",
+  "title": "WANDER",
+  "category": "homebrew",
+  "subject_platform": "Fairchild Channel F",
+  "target_platform": "Fairchild Channel F",
+  "subject_year": 1976,
+  "maker": "Fairchild",
+  "kit": null,
+  "tagline": "An exploration game for the Fairchild Channel F in F8 assembly: a procedural world stored nowhere, 4 KiB cartridge, 64 bytes of RAM",
+  "summary": "An exploration game for the 1976 Fairchild Channel F, written from scratch in F8 assembly. Somewhere in a world of 8×8 screens that wraps at every edge is a beacon, and the only compass is a white square that blinks faster as you get closer. Red foes are faster than you on land but cannot swim. The world is new every game and stored nowhere: 64 bytes cannot hold one screen, so every tile is recomputed from the seed and its coordinates. Ice that slides, rock land, and each world cleared makes the next one harder. The third game on this machine, after BUFO and QUEST.",
+  "highlights": [
+   "Ten thousand tiles per world from a 256-byte table: three octaves of value noise in 8-bit arithmetic, wrapping with no seams",
+   "Rocks never touch, not even diagonally, so every tile of every world is reachable by construction",
+   "A bit-exact Python model of the generator matches MAME snapshots with zero differing pixels"
+  ],
+  "status": "complete",
+  "progress": 90,
+  "measure": "100 % = finished, released",
+  "progress_basis": "Finished and released (v1.0, wander.bin). Held below 100: the game is silent, since any tone crashes MAME 0.287 and nothing written for the sound port could be heard or checked, and the README reports no real-hardware run.",
+  "first": null,
+  "media": [
+   "cover.png",
+   "docs/media/field.png",
+   "docs/media/ice.png",
+   "docs/media/beacon.png",
+   "docs/media/map.png"
+  ],
+  "links": [
+   {
+    "label": "release",
+    "url": "https://github.com/vs-sr-dev/fcf-wander/releases/latest"
+   }
+  ]
  },
  {
   "repo": "flick",

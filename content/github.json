@@ -742,7 +742,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "ecliptic",
-  "pushedAt": "2026-12-12T23:08:29Z",
+  "pushedAt": "2026-12-21T18:38:06Z",
   "stargazerCount": 5,
   "language": "C++",
   "license": {
@@ -772,6 +772,20 @@
   "name": "fcf-quest",
   "pushedAt": "2026-08-11T18:54:03Z",
   "stargazerCount": 1,
+  "language": "Assembly",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
+  "createdAt": "2026-12-21T20:54:07Z",
+  "description": "An exploration game for the Fairchild Channel F (1976): a procedural world stored nowhere, a beacon found by a blinking hot/cold indicator. 4 KiB cartridge, 64 bytes of RAM, F8 assembly, written from scratch.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "fcf-wander",
+  "pushedAt": "2026-12-21T20:54:29Z",
+  "stargazerCount": 0,
   "language": "Assembly",
   "license": {
    "key": "mit",
@@ -2834,7 +2848,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "silicon-relics",
-  "pushedAt": "2026-12-09T19:27:21Z",
+  "pushedAt": "2026-12-21T07:36:48Z",
   "stargazerCount": 1,
   "language": "HTML",
   "license": null

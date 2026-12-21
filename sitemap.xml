@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vs-sr-dev.github.io/silicon-relics/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vs-sr-dev.github.io/silicon-relics/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/about/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/3do-adndslayer-doc/</loc><lastmod>2026-09-04</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/3do-aloneinthedark-doc/</loc><lastmod>2026-09-05</lastmod></url>
@@ -66,9 +66,10 @@
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/didjemu/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/dos-platformnotes-doc/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/ds-lba/</loc><lastmod>2026-10-02</lastmod></url>
-  <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/ecliptic/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/ecliptic/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/fcf-bufo/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/fcf-quest/</loc><lastmod>2026-08-11</lastmod></url>
+  <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/fcf-wander/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/flick/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/fmtownskit/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://vs-sr-dev.github.io/silicon-relics/p/gamewave-doom/</loc><lastmod>2026-10-03</lastmod></url>
