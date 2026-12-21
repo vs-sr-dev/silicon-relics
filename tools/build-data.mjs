@@ -427,7 +427,9 @@ function aboutPage() {
   const title = "About Samuele Voltan: translator, musician, AI-powered retro developer";
   const desc = "Samuele Voltan keeps Silicon Relics: a translator and copywriter since 2012, a musician and composer as Light Theory, and an AI-powered retro developer.";
   const graph = [
-    { "@type": "ProfilePage", "@id": ABOUT + "#page", url: ABOUT, name: title, dateModified: about.updated,
+    { "@type": "ProfilePage", "@id": ABOUT + "#page", url: ABOUT, name: title,
+      // ProfilePage wants a full DateTime (Search Console flags a bare date as invalid)
+      dateModified: about.updated + "T00:00:00Z",
       mainEntity: { "@id": PERSON["@id"] }, isPartOf: { "@id": HOME + "#website" } },
     { ...PERSON, image: HOME + "assets/about/samuele-voltan.png" }, WEBSITE,
     { "@type": "BreadcrumbList", itemListElement: [
