@@ -61,6 +61,7 @@ const PLATFORMS = {
   gb: ["Game Boy / Game Boy Color", "Nintendo", 1989],
   lynx: ["Atari Lynx", "Atari / Epyx", 1989],
   gx4000: ["Amstrad GX4000", "Amstrad", 1990],
+  gmaster: ["Hartung Game Master", "Hartung", 1990],
   gamegear: ["Sega Game Gear", "Sega", 1990],
   snes: ["Super Nintendo", "Nintendo", 1990],
   cdi: ["Philips CD-i", "Philips", 1991],
@@ -105,9 +106,9 @@ const PLATFORMS = {
 const MACHINE = {
   wiikit: "wii", saturnkit: "saturn", ndskit: "nds", "3dokit": "a3do", ps2kit: "ps2", ps3kit: "ps3",
   fmtownskit: "fmtowns", watarakit: "watara", "7800kit": "a7800", tg16kit: "pce", wskit: "ws",
-  gbkit: "gb", mdkit: "md",
+  gbkit: "gb", mdkit: "md", cd32kit: "cd32",
   casiolator: "loopy", undertow: "gamewave", ecliptic: "zodiac", flick: "hyperscan", mobigoemu: "mobigo",
-  didjemu: "didj", "bpc-emu": "bpc", "pasogo-emu": "pasogo", cdipc: "cdi", cdinet: "cdi", adampc: "coleco",
+  didjemu: "didj", "bpc-emu": "bpc", "pasogo-emu": "pasogo", hgmemu: "gmaster", cdipc: "cdi", cdinet: "cdi", adampc: "coleco",
   "ngpc-dreamcast-link-cable": "ngpc", chiproll: "multi", "pc-mediacatalog": "pc",
   "hyperscan-homebrew": "hyperscan", "ngpc-homebrew-notes": "ngpc", "pippin-homebrew": "pippin",
   "fcf-quest": "channelf", "fcf-bufo": "channelf", "fcf-wander": "channelf", "psx-lba": "ps1", "ds-lba": "nds", "jag-lba": "jaguar",
@@ -122,11 +123,18 @@ const PREFIX = { "3do": "a3do", cd32: "cd32", cdi: "cdi", dc: "dc", vis: "vis", 
   android: "android", keitai: "keitai", gc: "gc", nds: "nds", ps1: "ps1", ps2: "ps2", ps3: "ps3",
   snes: "snes", wii: "wii", wiiu: "wiiu", n64: "n64", xbox360: "x360", dos: "pc", tales: "multi" };
 const KIT_MACHINE = { wiikit: "wii", saturnkit: "saturn", ndskit: "nds", "3dokit": "a3do",
-  ps2kit: "ps2", ps3kit: "ps3", fmtownskit: "fmtowns" };
+  ps2kit: "ps2", ps3kit: "ps3", fmtownskit: "fmtowns", cd32kit: "cd32" };
 
-const SECTION = { kit: "recomp", "recomp-port": "recomp", "source-port": "ports", reimplementation: "ports",
+const SECTION = { kit: "recomp", "recomp-port": "recomp", "interpreted-port": "recomp", "source-port": "ports", reimplementation: "ports",
   homebrew: "homebrew", emulator: "tools", tool: "tools", research: "research", "re-notes": "research" };
 
+/* A console game rebuilt for PC (reimplementation, target PC) sits with the other console games
+   on PC, as in the profile README; one rebuilt for another console is a port. */
+function sectionOf(e) {
+  if (e.category.startsWith("doc")) return "docs";
+  if (e.category === "reimplementation" && e.target_platform === "PC") return "recomp";
+  return SECTION[e.category];
+}
 function machineOf(e) {
   if (e.machine) return e.machine;
   if (MACHINE[e.repo]) return MACHINE[e.repo];
@@ -169,7 +177,7 @@ const repos = entries.filter(e => meta.has(e.repo)).map(e => {
   const shots = e.shots || [];
   if (e.alts && e.alts.length !== shots.length) problems.push(`ALT   ${e.repo}: ${e.alts.length} alts for ${shots.length} shots`);
   return {
-    r: e.repo, t: e.title, c: e.category, sec: e.category.startsWith("doc") ? "docs" : SECTION[e.category],
+    r: e.repo, t: e.title, c: e.category, sec: sectionOf(e),
     p, fam: familyOf(e), y: e.subject_year, mk: e.maker, k: e.kit,
     sp: e.subject_platform || null, tp: e.target_platform || null,
     g: e.tagline, su: e.summary, h: e.highlights || [], s: e.status, v: Math.max(0, Math.min(100, e.progress | 0)),
@@ -211,8 +219,9 @@ function clip(s, n) {
 function pageTitle(r) {
   const sp = short(r.sp), tp = short(r.tp);
   const T = {
-    kit: () => `${r.t}: ${r.sp} static recompilation toolkit`,
+    kit: () => `${r.t}: ${r.sp} ${V.portsOf(r.r).some(p => p.c === "interpreted-port") ? "toolkit for PC ports" : "static recompilation toolkit"}`,
     "recomp-port": () => `${r.t} (${sp}) recompiled for ${tp}`,
+    "interpreted-port": () => `${r.t} (${sp}) on ${tp}, from its original code`,
     "source-port": () => `${r.t} (${sp}) on ${tp}`,
     reimplementation: () => `${r.t} (${sp}) on ${tp}`,
     homebrew: () => `${r.t}: ${tp || sp} homebrew`,

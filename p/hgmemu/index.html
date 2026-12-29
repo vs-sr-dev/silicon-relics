@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>hgmemu: Hartung Game Master emulator | Silicon Relics</title>
+<meta name="description" content="Hartung Game Master emulator: all 18 known cartridges start and play, with sound. An emulator for the Hartung Game Master, the German handheld that took on…">
+<meta name="author" content="Samuele Voltan">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/hgmemu/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="hgmemu: Hartung Game Master emulator">
+<meta property="og:description" content="Hartung Game Master emulator: all 18 known cartridges start and play, with sound. An emulator for the Hartung Game Master, the German handheld that took on…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/hgmemu/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/hgmemu/#work","name":"hgmemu","description":"An emulator for the Hartung Game Master, the German handheld that took on the Game Boy in 1990: drop a cartridge on the window and play. The NEC µPD78C11 and the two Epson SED1520 LCD controllers are written from scratch from the chips' data sheets and the console's own code, and how the machine works is written down in the repository.","url":"https://vs-sr-dev.github.io/silicon-relics/p/hgmemu/","codeRepository":"https://github.com/vs-sr-dev/hgmemu","programmingLanguage":"C","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-12-29","dateModified":"2026-12-29","about":{"@type":"Thing","name":"Hartung Game Master"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"hgmemu","item":"https://vs-sr-dev.github.io/silicon-relics/p/hgmemu/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://vs-sr-dev.github.io/silicon-relics/about/","description":"Translator and copywriter, musician and composer (Light Theory), and AI-powered retro developer.","knowsLanguage":["it","en","fr","ja","bg"],"sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan","https://open.spotify.com/artist/6FvEwWalRaEaSXdTrlv9sk"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-gmaster">Hartung Game Master</a></li>
+  <li aria-current="page">hgmemu</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Emulator</span>
+  <h1>hgmemu</h1>
+  <p class="sub">Hartung Game Master → PC (Windows) · 1990 · Hartung</p>
+  <p class="byline">by <a href="../../about/" rel="author">Samuele Voltan</a></p>
+</header>
+<div class="entry-body">
+<p class="lede">Hartung Game Master emulator: all 18 known cartridges start and play, with sound</p>
+<p>An emulator for the Hartung Game Master, the German handheld that took on the Game Boy in 1990: drop a cartridge on the window and play. The NEC µPD78C11 and the two Epson SED1520 LCD controllers are written from scratch from the chips&#39; data sheets and the console&#39;s own code, and how the machine works is written down in the repository.</p>
+<h2>Highlights</h2>
+<ul><li>All 18 known cartridges start and play, with sound</li><li>A 61 × 64 dot screen on two controllers, one voice, and 2 KB of RAM that shares its addresses with the screen</li><li>The 12 MHz clock confirmed twice from the games: a round 50 ms tick, and music that lands on A = 440 Hz</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>90%</b><span>Playable · 100 % = the known library playable, with sound</span></div><div class="bar-t"><i style="width:90%"></i></div><p>All 18 known cartridges start and play with sound, each tried again in December 2026, and a Windows release is out. None has been played through to its end; the slow LCD&#39;s look is not modelled and there is no Linux build yet.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/hgmemu" target="_blank" rel="noopener">Open vs-sr-dev/hgmemu on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/hgmemu" target="_blank" rel="noopener">github.com/vs-sr-dev/hgmemu</a></dd></div><div><dt>Created</dt><dd>2026-12-29</dd></div><div><dt>Last push</dt><dd>2026-12-29</dd></div><div><dt>Main language</dt><dd>C</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<ul class="links"><li><a href="https://github.com/vs-sr-dev/hgmemu/releases/latest" target="_blank" rel="noopener">release ↗</a></li></ul>
+<p class="back"><a href="../../#room-gmaster">← The Hartung Game Master room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p><a href="../../about/" rel="author">Samuele Voltan</a> · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-29</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>

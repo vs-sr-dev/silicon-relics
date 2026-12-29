@@ -1,6 +1,6 @@
 # Silicon Relics
 
-A catalogue of every public repository on [vs-sr-dev](https://github.com/vs-sr-dev): static recompilations, ports, emulators, homebrew, platform research and format documentation. There is one room per machine, ordered by the year it came out, plus the pieces still in the workshop that are not published yet.
+A catalogue of every public repository on [vs-sr-dev](https://github.com/vs-sr-dev): console games on PC (recompiled, interpreted or rebuilt), ports to other consoles, emulators, homebrew, platform research and format documentation. There is one room per machine, ordered by the year it came out, plus the pieces still in the workshop that are not published yet.
 
 Live at **https://vs-sr-dev.github.io/silicon-relics/**
 

@@ -548,7 +548,12 @@
   "progress_basis": "Chapters 0 to 20: disc, filesystem, loader, graphics and audio, then the game's internals, every level and boss, scoring, the runtime and the unused content; most of the open questions are answered. No overall coverage percentage is stated, so the value stays below the fully attributed write-ups.",
   "first": "First same-label control in the series (against Dragonstone).",
   "media": [],
-  "links": []
+  "links": [
+   {
+    "label": "the game, running on PC",
+    "url": "https://github.com/vs-sr-dev/pc-banshee"
+   }
+  ]
  },
  {
   "repo": "cd32-dragonstone-doc",
@@ -560,11 +565,11 @@
   "maker": "Core Design",
   "kit": null,
   "tagline": "CD32 Dragonstone: a floppy game still asking for disk swaps",
-  "summary": "European three-language release: two tracks, 91 files, 84 RNC-crunched, and one level that is missing. The first-stage loader makes no OS call; it drives Akiko directly and walks ISO 9660 by hand.",
+  "summary": "European three-language release: two tracks, 91 files, 84 RNC-crunched, and one level that is missing. The first-stage loader makes no OS call; it drives Akiko directly and walks ISO 9660 by hand. Running the game on PC from its own code settled how passwords are made and that the areas have no music.",
   "highlights": [
-   "84 of 91 files RNC-crunched",
-   "Disc used at about 3 %",
-   "Loader Lx_ReloD holds 84 filenames and a 12 x 7 index table"
+   "84 of 91 files RNC-crunched, on a disc used at about 3 %",
+   "Passwords read and written by a tool; two hidden ones start the game as Ranma and as Deunan",
+   "Its CD driver is Universe's, byte for byte: 4,934 bytes"
   ],
   "status": "documented",
   "progress": 75,
@@ -572,7 +577,12 @@
   "progress_basis": "The README's chapter index lists an open-questions chapter (count not read), each item with its measurement; no overall coverage percentage is stated, so the value is conservative. Graphics geometry is only partly pinned down.",
   "first": null,
   "media": [],
-  "links": []
+  "links": [
+   {
+    "label": "the game, running on PC",
+    "url": "https://github.com/vs-sr-dev/pc-dragonstone"
+   }
+  ]
  },
  {
   "repo": "cd32-fireandice-doc",
@@ -780,7 +790,8 @@
   "highlights": [
    "Data track 82,502 sectors, 91 % digitised speech",
    "Nine libraries, 181 library calls",
-   "Akiko measured to zero"
+   "Akiko measured to zero",
+   "Corrected in December 2026: it does set 24-bit colour, 64 colours through LoadRGB32, and keeps its saves in the console's memory"
   ],
   "status": "documented",
   "progress": 75,
@@ -788,7 +799,12 @@
   "progress_basis": "The README's chapter index lists an open-questions chapter (thirteen open), each item with its measurement; no overall coverage percentage is stated, so the value is conservative.",
   "first": null,
   "media": [],
-  "links": []
+  "links": [
+   {
+    "label": "the game, running on PC",
+    "url": "https://github.com/vs-sr-dev/pc-liberation"
+   }
+  ]
  },
  {
   "repo": "cd32-marvinsmarvellousadventure-doc",
@@ -876,12 +892,13 @@
   "highlights": [
    "Baselines table has twenty columns, one per pressing",
    "Covers seven compression schemes seen on the format",
-   "Section 2: the .TM block is not determined by the console"
+   "Section 2: the .TM block is not determined by the console",
+   "The four discs that drive Akiko themselves carry one CD driver, found by running two of the games from their own code"
   ],
   "status": "living",
   "progress": 70,
   "measure": "100 % = every checklist claim measured",
-  "progress_basis": "No verified/unverified tally was found in the README; every section is revised by evidence from 20 pressings, so a conservative value is used.",
+  "progress_basis": "No verified/unverified tally was found in the README; findings are withdrawn when they fall (in December 2026 those resting on a system-call table written from memory), and every section is revised by evidence from 20 pressings, so a conservative value is used.",
   "first": null,
   "media": [],
   "links": []
@@ -893,14 +910,15 @@
   "subject_platform": "Amiga CD32",
   "target_platform": null,
   "subject_year": 1994,
-  "maker": "Denton Designs / US Gold",
+  "maker": "Rage Software / US Gold",
   "kit": null,
   "tagline": "Power Drive on CD32: 161 files, 38,133 sectors, 68.39 % of them zero",
   "summary": "A 1992 rally game pressed on CD32. 135 RNC ProPack files unpack cleanly, six cars are stored as 583 headerless 5-bitplane frames, and the boot chain and Akiko use are traced. It is the fourth disc stamped by Myth's mastering chain on 21 December 1992.",
   "highlights": [
    "135 of 135 RNC files close; 583 car frames of 240 x 150 x 5 planes",
    "Coverage: opaque files 159 down to 0 after seven probes",
-   "Akiko C2P port checked in register-relative form: 0 uses"
+   "Akiko C2P port checked in register-relative form: 0 uses",
+   "Rage Software signs the game on screen; Denton Designs' logo is in the files but not in the introduction"
   ],
   "status": "documented",
   "progress": 90,
@@ -908,7 +926,12 @@
   "progress_basis": "The README table reports opaque 0 of 161 files (before: 159) after seven probes and a controlled pass.",
   "first": "First register-relative Akiko C2P check on any of twenty discs, per the README.",
   "media": [],
-  "links": []
+  "links": [
+   {
+    "label": "the game, running on PC",
+    "url": "https://github.com/vs-sr-dev/pc-powerdrive"
+   }
+  ]
  },
  {
   "repo": "cd32-prey-doc",
@@ -983,7 +1006,12 @@
    "docs/img/cowtree-map.png",
    "docs/img/cowtree-objects.png"
   ],
-  "links": []
+  "links": [
+   {
+    "label": "the game, running on PC",
+    "url": "https://github.com/vs-sr-dev/pc-thesperislegacy"
+   }
+  ]
  },
  {
   "repo": "cd32-universe-doc",
@@ -994,9 +1022,10 @@
   "subject_year": 1994,
   "maker": "Core Design",
   "kit": null,
-  "tagline": "CD32 Universe: a 16-opcode script VM and 342 nested RNC streams",
-  "summary": "Fourteenth CD32 disc, a point-and-click adventure. The code is a bytecode interpreter, RNC ProPack streams nest three deep, and 602,344 bytes of prose are in four languages.",
+  "tagline": "CD32 Universe: room logic in 54 native overlays and 342 nested RNC streams",
+  "summary": "Fourteenth CD32 disc, a point-and-click adventure. RNC ProPack streams nest three deep, and 602,344 bytes of prose are in four languages. The room logic is native 68000 code, one overlay per room; an earlier version took the control codes of the information terminals' text for a script VM, and was corrected in December 2026, when the game ran on PC from its own code.",
   "highlights": [
+   "54 room overlays, about 17,000 instructions, calling the engine through a 123-entry vector table",
    "342 RNC streams across depths 0 to 2, every CRC-16 matches",
    "602,344 bytes of text in 4 languages",
    "98.65 % of used sectors are Red Book audio"
@@ -1004,8 +1033,37 @@
   "status": "documented",
   "progress": 80,
   "measure": "100 % = the whole disc accounted for",
-  "progress_basis": "The README's chapter index lists an open-questions chapter (count not read), each item with its measurement; no overall coverage percentage is stated, so the value is conservative. Format layers and text are fully decoded.",
-  "first": "First script VM and first point-and-click in the series.",
+  "progress_basis": "The README's chapter index lists an open-questions chapter (count not read); no overall coverage percentage is stated, so the value is conservative. Format layers and text are fully decoded; the script chapter was rewritten in December 2026, and the per-line palettes and all 23 audio tracks are accounted for.",
+  "first": "First point-and-click in the series.",
+  "media": [],
+  "links": [
+   {
+    "label": "the game, running on PC",
+    "url": "https://github.com/vs-sr-dev/pc-universe"
+   }
+  ]
+ },
+ {
+  "repo": "cd32kit",
+  "title": "cd32kit",
+  "category": "kit",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1993,
+  "maker": "Commodore",
+  "kit": null,
+  "tagline": "A small Amiga CD32 in C++ that plays CD32 games on PC from their own disc: original 68000 code, interpreted",
+  "summary": "A game-agnostic toolkit for playing Amiga CD32 games on PC from the player's own disc. The original 68000 code runs as it is, interpreted: unlike its sibling kits this is not a static recompiler, and nothing of a game is translated or built into a program. What it replaces is the machine under the game (processor, chipset, pad, save memory, CD) and its system software: there is no Kickstart ROM, and AmigaOS is answered for.",
+  "highlights": [
+   "7 ports built on it; Universe has been played from beginning to end",
+   "The chipset with AGA's colours and wide fetches: copper, Blitter, sprites, two playfields, Paula's four channels, the save EEPROM on its two wires",
+   "AmigaOS answered call by call for the games that keep it: tasks, memory, files, screens, libraries from the disc, cd.device and audio.device"
+  ],
+  "status": "living",
+  "progress": 70,
+  "measure": "100 % = every subsystem stood in for, proven by a finished port",
+  "progress_basis": "In: the 68000 (from mdkit), the chipset, sound, CD audio and files, the CD-ROM driver four games share, saves, the pad, a mouse, and the AmigaOS functions these games call. Missing per README: most of AmigaOS, SuperHires, Akiko's chunky-to-planar, the 68020's own instructions, a second pad, the time the CD takes. Best port: Universe, played to its end; the other six only in their first stretches.",
+  "first": null,
   "media": [],
   "links": []
  },
@@ -1553,12 +1611,12 @@
   "highlights": [
    "17 titles playable by hand and 2 more working, of 33 entries in the status table (docs/03-status.md)",
    "Playable include Doom II, Tomb Raider, Tony Hawk's Pro Skater 4, Spy Hunter and Another World",
-   "Four Windows releases in two days (0.1.0 to 0.3.0): game picker, gamepads, remappable controls, game data found beside the game, a lean package aimed at old hosts"
+   "Windows releases from 0.1.0 to 0.3.1: game picker, gamepads, remappable controls, game data found beside the game, a picture even without 3D acceleration"
   ],
   "status": "playable",
   "progress": 55,
   "measure": "100 % = the known library playable, with sound",
-  "progress_basis": "docs/03-status.md (end of session 2, not updated since): 17 of 33 entries playable and 2 working, most others reach their menu. Since then: every TwGlue slot mapped to its ROM target, the screen modelled at double density, classic 68k applications started experimentally, and Windows releases up to 0.3.0 with a menu, gamepads and remappable controls; these change how the library is played, not how much of it plays. Next steps list the 68k Form Manager, Bluetooth/TwMp stubs, MIDI fidelity and frame pacing.",
+  "progress_basis": "docs/03-status.md (end of session 2, not updated since): 17 of 33 entries playable and 2 working, most others reach their menu. Since then: every TwGlue slot mapped to its ROM target, the screen modelled at double density, classic 68k applications started experimentally, and Windows releases up to 0.3.1 with a menu, gamepads, remappable controls and a software-rendering fallback; these change how the library is played, not how much of it plays. Next steps list the 68k Form Manager, Bluetooth/TwMp stubs, MIDI fidelity and frame pacing.",
   "first": "To our knowledge it is the first emulator for this device.",
   "media": [],
   "links": [
@@ -1796,6 +1854,35 @@
   "links": []
  },
  {
+  "repo": "hgmemu",
+  "title": "hgmemu",
+  "category": "emulator",
+  "subject_platform": "Hartung Game Master",
+  "target_platform": "PC (Windows)",
+  "subject_year": 1990,
+  "maker": "Hartung",
+  "kit": null,
+  "tagline": "Hartung Game Master emulator: all 18 known cartridges start and play, with sound",
+  "summary": "An emulator for the Hartung Game Master, the German handheld that took on the Game Boy in 1990: drop a cartridge on the window and play. The NEC µPD78C11 and the two Epson SED1520 LCD controllers are written from scratch from the chips' data sheets and the console's own code, and how the machine works is written down in the repository.",
+  "highlights": [
+   "All 18 known cartridges start and play, with sound",
+   "A 61 × 64 dot screen on two controllers, one voice, and 2 KB of RAM that shares its addresses with the screen",
+   "The 12 MHz clock confirmed twice from the games: a round 50 ms tick, and music that lands on A = 440 Hz"
+  ],
+  "status": "playable",
+  "progress": 90,
+  "measure": "100 % = the known library playable, with sound",
+  "progress_basis": "All 18 known cartridges start and play with sound, each tried again in December 2026, and a Windows release is out. None has been played through to its end; the slow LCD's look is not modelled and there is no Linux build yet.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "release",
+    "url": "https://github.com/vs-sr-dev/hgmemu/releases/latest"
+   }
+  ]
+ },
+ {
   "repo": "hs-lba",
   "title": "Little Big Adventure",
   "category": "source-port",
@@ -1886,12 +1973,13 @@
   "highlights": [
    "All 120 scenes' data fit a 6 MB cartridge without bank switching",
    "The first room loads through the original engine: 23 actors and 31 zones, scripts running",
-   "The current engine now runs on a real Jaguar: the cell at about 4.5 fps, measured over a COM8 debug channel"
+   "On a real Jaguar, with Twinsen alone in the first cell, 5.94 fps in December 2026, measured over a COM8 debug channel",
+   "Dialogues and every 3D actor are now Object Processor layers of their own, and bricks are copied eight pixels at a time"
   ],
   "status": "in-game",
   "progress": 45,
   "measure": "100 % = playable start to finish",
-  "progress_basis": "Boot, menu, new game and walking in the first room work, and since November 2026 on a real Jaguar too (hot code moved to DRAM, +15 %). The player still cannot leave the cell, actors flicker and there is no sound.",
+  "progress_basis": "Boot, menu, new game and walking in the first room work, on a real Jaguar too. In December 2026 the inventory crash was fixed, dialogues and menus stopped damaging the room, and drawing got faster. The first cell is still the whole test bench: the player cannot leave it yet, and there is no sound.",
   "first": null,
   "media": [],
   "links": []
@@ -2234,16 +2322,16 @@
   "maker": "Koei",
   "kit": null,
   "tagline": "Koei PasoGo emulator: NEC V30 and Vadem VG230 written from the chip's manual; all 3 dumped cartridges play",
-  "summary": "An emulator for the Koei PasoGo, a handheld Go machine built on a Vadem VG230 'PC on a chip'. Each cartridge carries its own BIOS, a small DOS and a FAT12 disk. The NEC V30 and the VG230 (8259, 8254, keypad scanner, LCD, RTC, power manager, buzzer) are written from scratch in C from Vadem's register manual.",
+  "summary": "An emulator for the Koei PasoGo, a handheld Go machine built on a Vadem VG230 'PC on a chip'. Each cartridge carries its own BIOS, a small DOS and a FAT12 disk. The NEC V30 and the VG230 (8259, 8254, keypad scanner, LCD, RTC, power manager, buzzer) are written from scratch in C from Vadem's register manual. Since December 2026 it runs on Linux too, wakes the complete computer player that Denshi Goban carries and never uses, and comes with Brick Snake, a homebrew cartridge written for the console.",
   "highlights": [
-   "All 3 dumped cartridges reach their menus and play",
-   "SRAM and the console clock with its CMOS RAM kept across runs",
-   "Buzzer pitch (A#7, 3729 Hz) matched by ear to a recording of a real console"
+   "All 3 dumped cartridges, of the 11 released, reach their menus and play",
+   "F3 turns on Denshi Goban's hidden opponent, most likely the one of Taikyoku-kun I, a cartridge with no good dump known",
+   "Buzzer pitch measured on a recording of a real console: 3781 Hz"
   ],
   "status": "playable",
   "progress": 90,
   "measure": "100 % = the known library playable, with sound",
-  "progress_basis": "The three cartridges dumped so far reach their menus and play (problems, game records, board with SRAM saves); the buzzer is matched by ear rather than measured. First-session work, with Windows releases.",
+  "progress_basis": "The three cartridges dumped so far, of eleven released, reach their menus and play (problems, game records, board with SRAM saves); the buzzer is measured on a recording. Windows and Linux builds, marked work in progress. Still to do: each cartridge played through by hand, and speed checked against the real console.",
   "first": null,
   "media": [],
   "links": [
@@ -2492,6 +2580,34 @@
   "first": null,
   "media": [],
   "links": []
+ },
+ {
+  "repo": "pc-banshee",
+  "title": "Banshee",
+  "category": "interpreted-port",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1994,
+  "maker": "Core Design",
+  "kit": "cd32kit",
+  "tagline": "Core Design's CD32 vertical shooter on PC: its own 68000 code on cd32kit, into the first level",
+  "summary": "The Amiga CD32 version of Banshee on PC, the original program interpreted on cd32kit. The languages, the introduction, the menus, the high scores and the beginning of the first level run, with music and effects. The write-up's chapters on how the program runs, by Gnacik, are what made this port quick.",
+  "highlights": [
+   "The game keeps AmigaOS alive under it: some thirty system functions, the interrupt servers and cd.device are the kit's",
+   "Brought the kit its first pieces of AmigaOS, AGA's wide fetches and sprites, and the Blitter's time"
+  ],
+  "status": "in-game",
+  "progress": 50,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "Menus, high scores and the beginning of the first level play with music and effects; nobody has played further yet. One player only: the second pad is not there.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "the disc, documented",
+    "url": "https://github.com/vs-sr-dev/cd32-banshee-doc"
+   }
+  ]
  },
  {
   "repo": "pc-baronbaldric-doc",
@@ -2931,6 +3047,29 @@
   "links": []
  },
  {
+  "repo": "pc-darkseed",
+  "title": "Dark Seed",
+  "category": "interpreted-port",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1994,
+  "maker": "Cyberdreams",
+  "kit": "cd32kit",
+  "tagline": "Cyberdreams' CD32 horror adventure on PC: its own 68000 code on cd32kit, with its dormant mouse awake",
+  "summary": "The Amiga CD32 version of Dark Seed on PC, the original program interpreted on cd32kit. The introduction, the title and the first rooms play with music, voices and effects, and saving and loading work. The mouse of the computer versions was still in the program, never reached on the console: the port sends it there, and changes nothing else.",
+  "highlights": [
+   "The computer versions' mouse code, unreachable on a CD32, works as an option",
+   "Music goes through audio.device, called at the device's own entry points and queued on Paula's four channels"
+  ],
+  "status": "in-game",
+  "progress": 55,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "The introduction and the first rooms play with music, voices, saves and the mouse; nobody has played it through yet.",
+  "first": null,
+  "media": [],
+  "links": []
+ },
+ {
   "repo": "pc-deadlypremonitiondc-doc",
   "title": "Deadly Premonition: The Director's Cut",
   "category": "doc-title",
@@ -3121,6 +3260,35 @@
   "first": null,
   "media": [],
   "links": []
+ },
+ {
+  "repo": "pc-dragonstone",
+  "title": "Dragonstone",
+  "category": "interpreted-port",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1995,
+  "maker": "Core Design",
+  "kit": "cd32kit",
+  "tagline": "Core Design's CD32 action adventure on PC: its own 68000 code on cd32kit, all eleven areas loading",
+  "summary": "The Amiga CD32 version of Dragonstone on PC, the original program interpreted on cd32kit. The language choice, the title, a new game and passwords work, with the sound effects and the CD's music; all eleven areas load and draw. The areas have no music on the console either.",
+  "highlights": [
+   "All eleven areas load and draw",
+   "Two things are replaced: the AmigaDOS load of the first program, and the CD-ROM driver, of which three files carry a copy each",
+   "Ctrl+V types a password from the clipboard"
+  ],
+  "status": "in-game",
+  "progress": 50,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "All eleven areas load and draw, but only the first has been played for longer than a moment.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "the disc, documented",
+    "url": "https://github.com/vs-sr-dev/cd32-dragonstone-doc"
+   }
+  ]
  },
  {
   "repo": "pc-dungeonhack-doc",
@@ -3757,7 +3925,7 @@
   "category": "doc-title",
   "subject_platform": "PC (MS-DOS)",
   "target_platform": null,
-  "subject_year": 1996,
+  "subject_year": 1993,
   "maker": "Duccoli, Piazzolla, Ferrara, Barbieri",
   "kit": null,
   "tagline": "Measured 26-file DOS game about Tangentopoli: the PX image format derived, 99.98 % identified",
@@ -3966,6 +4134,34 @@
   "first": "Second Infocom object, and first where a comparative question could be asked of the bytes rather than the names",
   "media": [],
   "links": []
+ },
+ {
+  "repo": "pc-liberation",
+  "title": "Liberation: Captive II",
+  "category": "interpreted-port",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1994,
+  "maker": "Byte Engineers / Mindscape",
+  "kit": "cd32kit",
+  "tagline": "The CD32 first-person RPG on PC: its own 68000 code, six programs and three libraries, on cd32kit",
+  "summary": "The Amiga CD32 version of Liberation: Captive II on PC, the original program interpreted on cd32kit. The introduction runs in step with its music; the menu, the first city in and out of its buildings, the droids' inventories, weapons, effects and saves work. The game never leaves AmigaOS, so the kit answers for it: tasks, memory, screens, and programs and libraries loaded from the disc.",
+  "highlights": [
+   "The generators that write each city, building and plot run as the separate programs they are on the disc",
+   "The introduction's player looks behind the system's functions, at Exec's memory list and the system's copper list: all are where it expects them"
+  ],
+  "status": "in-game",
+  "progress": 55,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "The first city and its buildings play, with inventories, weapons, sound and saves; nobody has played a mission through yet. The mouse and keyboard the game could use are not there.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "the disc, documented",
+    "url": "https://github.com/vs-sr-dev/cd32-liberation-doc"
+   }
+  ]
  },
  {
   "repo": "pc-linksthechallengeofgolf-doc",
@@ -4499,6 +4695,34 @@
   "first": null,
   "media": [],
   "links": []
+ },
+ {
+  "repo": "pc-powerdrive",
+  "title": "Power Drive",
+  "category": "interpreted-port",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1994,
+  "maker": "Rage Software / U.S. Gold",
+  "kit": "cd32kit",
+  "tagline": "U.S. Gold's CD32 rally game on PC: its own 68000 code on cd32kit, up to the first race",
+  "summary": "The Amiga CD32 version of Power Drive on PC, the original program interpreted on cd32kit. The introduction, the five languages, the menus, buying a car and the first race run, with music and effects. Seeing it run also settled who made it: Rage Software signs the game on screen.",
+  "highlights": [
+   "The program takes the machine with the system off, so only its first load and its CD-ROM driver are replaced",
+   "The CD-ROM driver is the one of Universe, Dragonstone and Myth, and lives in the kit"
+  ],
+  "status": "in-game",
+  "progress": 50,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "Introduction, menus, buying a car and the first race run; nobody has played further yet, and the game has not been seen to write its saves.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "the disc, documented",
+    "url": "https://github.com/vs-sr-dev/cd32-powerdrive-doc"
+   }
+  ]
  },
  {
   "repo": "pc-princeofqin-doc",
@@ -5173,6 +5397,34 @@
   "links": []
  },
  {
+  "repo": "pc-thesperislegacy",
+  "title": "The Speris Legacy",
+  "category": "interpreted-port",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1996,
+  "maker": "Binary Emotions / Team 17",
+  "kit": "cd32kit",
+  "tagline": "Team 17's CD32 action RPG on PC: its own 68000 code on cd32kit, untested beyond the first screens",
+  "summary": "The Amiga CD32 version of The Speris Legacy on PC, the original program interpreted on cd32kit. The title, the options, walking, talking, the inventory, saving and loading work, with music. The rest has only been looked at by automatic tests; whether the game can be finished is not known.",
+  "highlights": [
+   "In automatic tests with edited saves, the eight regions load and run and the ending plays",
+   "Logos, title and ending are programs of their own; after two wrong copy-protection numbers the game resets the console, here too"
+  ],
+  "status": "in-game",
+  "progress": 50,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "The game's systems work, but nobody has played it beyond the first screens; the eight regions and the ending have only been reached by automatic tests.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "the disc, documented",
+    "url": "https://github.com/vs-sr-dev/cd32-thesperislegacy-doc"
+   }
+  ]
+ },
+ {
   "repo": "pc-thewardrobe-doc",
   "title": "The Wardrobe",
   "category": "doc-title",
@@ -5267,6 +5519,35 @@
   "first": null,
   "media": [],
   "links": []
+ },
+ {
+  "repo": "pc-universe",
+  "title": "Universe",
+  "category": "interpreted-port",
+  "subject_platform": "Amiga CD32",
+  "target_platform": "PC",
+  "subject_year": 1994,
+  "maker": "Core Design",
+  "kit": "cd32kit",
+  "tagline": "Core Design's CD32 point-and-click on PC from its own 68000 code, played from beginning to end",
+  "summary": "The Amiga CD32 version of Universe on PC: the original program, interpreted on cd32kit, a small CD32 that was born here. The introduction, dialogue, verb menus, music, saving and loading work, and the game has been played from beginning to end. Two options sit outside the game: the mouse its engine could still answer to, and saves kept as separate files.",
+  "highlights": [
+   "Played from beginning to end with the mouse on",
+   "The mouse routine is still on the disc but never called: the port reads the mouse in its place, and with it off the game runs exactly as on the console",
+   "Saves are a CD32's 1 KB memory, byte for byte; a save that is replaced is always kept"
+  ],
+  "status": "playable",
+  "progress": 90,
+  "measure": "100 % = playable start to finish",
+  "progress_basis": "Played once from beginning to end with the mouse on, and a test pictures each of the 58 entries of the scene table. English and Italian have been tried, French and German not; there is no built release.",
+  "first": null,
+  "media": [],
+  "links": [
+   {
+    "label": "the disc, documented",
+    "url": "https://github.com/vs-sr-dev/cd32-universe-doc"
+   }
+  ]
  },
  {
   "repo": "pc-victorious",

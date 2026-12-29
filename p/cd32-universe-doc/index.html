@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Universe (CD32): reverse-engineering write-up | Silicon Relics</title>
-<meta name="description" content="CD32 Universe: a 16-opcode script VM and 342 nested RNC streams. Fourteenth CD32 disc, a point-and-click adventure.">
+<meta name="description" content="CD32 Universe: room logic in 54 native overlays and 342 nested RNC streams. Fourteenth CD32 disc, a point-and-click adventure.">
 <meta name="author" content="Samuele Voltan">
 <link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Silicon Relics">
 <meta property="og:title" content="Universe (CD32): reverse-engineering write-up">
-<meta property="og:description" content="CD32 Universe: a 16-opcode script VM and 342 nested RNC streams. Fourteenth CD32 disc, a point-and-click adventure.">
+<meta property="og:description" content="CD32 Universe: room logic in 54 native overlays and 342 nested RNC streams. Fourteenth CD32 disc, a point-and-click adventure.">
 <meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/">
 <meta name="twitter:card" content="summary">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/#work","headline":"Universe (CD32)","description":"Fourteenth CD32 disc, a point-and-click adventure. The code is a bytecode interpreter, RNC ProPack streams nest three deep, and 602,344 bytes of prose are in four languages.","url":"https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/","sameAs":"https://github.com/vs-sr-dev/cd32-universe-doc","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-08-28","dateModified":"2026-08-28","datePublished":"2026-08-28","about":{"@type":"Thing","name":"Amiga CD32"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"Universe (CD32)","item":"https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://vs-sr-dev.github.io/silicon-relics/about/","description":"Translator and copywriter, musician and composer (Light Theory), and AI-powered retro developer.","knowsLanguage":["it","en","fr","ja","bg"],"sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan","https://open.spotify.com/artist/6FvEwWalRaEaSXdTrlv9sk"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/#work","headline":"Universe (CD32)","description":"Fourteenth CD32 disc, a point-and-click adventure. RNC ProPack streams nest three deep, and 602,344 bytes of prose are in four languages. The room logic is native 68000 code, one overlay per room; an earlier version took the control codes of the information terminals' text for a script VM, and was corrected in December 2026, when the game ran on PC from its own code.","url":"https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/","sameAs":"https://github.com/vs-sr-dev/cd32-universe-doc","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-08-28","dateModified":"2026-12-27","datePublished":"2026-08-28","about":{"@type":"Thing","name":"Amiga CD32"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"Universe (CD32)","item":"https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://vs-sr-dev.github.io/silicon-relics/about/","description":"Translator and copywriter, musician and composer (Light Theory), and AI-powered retro developer.","knowsLanguage":["it","en","fr","ja","bg"],"sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan","https://open.spotify.com/artist/6FvEwWalRaEaSXdTrlv9sk"]}]}</script>
 </head>
 <body>
 <a class="skip" href="#entry">Skip to the entry</a>
@@ -34,24 +34,25 @@
   <p class="byline">by <a href="../../about/" rel="author">Samuele Voltan</a></p>
 </header>
 <div class="entry-body">
-<p class="lede">CD32 Universe: a 16-opcode script VM and 342 nested RNC streams</p>
-<p>Fourteenth CD32 disc, a point-and-click adventure. The code is a bytecode interpreter, RNC ProPack streams nest three deep, and 602,344 bytes of prose are in four languages.</p>
-<p class="first">First script VM and first point-and-click in the series.</p>
+<p class="lede">CD32 Universe: room logic in 54 native overlays and 342 nested RNC streams</p>
+<p>Fourteenth CD32 disc, a point-and-click adventure. RNC ProPack streams nest three deep, and 602,344 bytes of prose are in four languages. The room logic is native 68000 code, one overlay per room; an earlier version took the control codes of the information terminals&#39; text for a script VM, and was corrected in December 2026, when the game ran on PC from its own code.</p>
+<p class="first">First point-and-click in the series.</p>
 <h2>Highlights</h2>
-<ul><li>342 RNC streams across depths 0 to 2, every CRC-16 matches</li><li>602,344 bytes of text in 4 languages</li><li>98.65 % of used sectors are Red Book audio</li></ul>
+<ul><li>54 room overlays, about 17,000 instructions, calling the engine through a 123-entry vector table</li><li>342 RNC streams across depths 0 to 2, every CRC-16 matches</li><li>602,344 bytes of text in 4 languages</li><li>98.65 % of used sectors are Red Book audio</li></ul>
 <h2>How far it has come</h2>
-<div class="meter"><div class="top"><b>80%</b><span>Catalogued · 100 % = the whole disc accounted for</span></div><div class="bar-t"><i style="width:80%"></i></div><p>The README&#39;s chapter index lists an open-questions chapter (count not read), each item with its measurement; no overall coverage percentage is stated, so the value is conservative. Format layers and text are fully decoded.</p></div>
+<div class="meter"><div class="top"><b>80%</b><span>Catalogued · 100 % = the whole disc accounted for</span></div><div class="bar-t"><i style="width:80%"></i></div><p>The README&#39;s chapter index lists an open-questions chapter (count not read); no overall coverage percentage is stated, so the value is conservative. Format layers and text are fully decoded; the script chapter was rewritten in December 2026, and the per-line palettes and all 23 audio tracks are accounted for.</p></div>
 <p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
 <h2>Source</h2>
 <p class="src"><a class="go" href="https://github.com/vs-sr-dev/cd32-universe-doc" target="_blank" rel="noopener">Open vs-sr-dev/cd32-universe-doc on GitHub ↗</a></p>
-<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/cd32-universe-doc" target="_blank" rel="noopener">github.com/vs-sr-dev/cd32-universe-doc</a></dd></div><div><dt>Created</dt><dd>2026-08-28</dd></div><div><dt>Last push</dt><dd>2026-08-28</dd></div></dl>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/cd32-universe-doc" target="_blank" rel="noopener">github.com/vs-sr-dev/cd32-universe-doc</a></dd></div><div><dt>Created</dt><dd>2026-08-28</dd></div><div><dt>Last push</dt><dd>2026-12-27</dd></div></dl>
+<ul class="links"><li><a href="https://github.com/vs-sr-dev/pc-universe" target="_blank" rel="noopener">the game, running on PC ↗</a></li></ul>
 <h2>Connected entries</h2>
-<ul class="rel"><li><a href="../cd32-gamelist-doc/">Amiga CD32 / CDTV Disc Index</a> <small>Index · the index</small></li><li><a href="../cd32-platformnotes-doc/">Amiga CD32 / CDTV Platform Notes</a> <small>Checklist · the platform checklist</small></li></ul>
+<ul class="rel"><li><a href="../pc-universe/">Universe</a> <small>Interpreted port · named in this entry</small></li><li><a href="../cd32-gamelist-doc/">Amiga CD32 / CDTV Disc Index</a> <small>Index · the index</small></li><li><a href="../cd32-platformnotes-doc/">Amiga CD32 / CDTV Platform Notes</a> <small>Checklist · the platform checklist</small></li></ul>
 <p class="back"><a href="../../#room-cd32">← The Amiga CD32 / CDTV room</a> · <a href="../../">The whole catalogue</a></p>
 </div>
 </main>
 <footer class="foot">
-  <p><a href="../../about/" rel="author">Samuele Voltan</a> · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-21</p>
+  <p><a href="../../about/" rel="author">Samuele Voltan</a> · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-29</p>
   <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
 </footer>
 </div>

@@ -21,11 +21,11 @@
 
     /* ---------- vocabulary ---------- */
     const SECTIONS = [
-      ["recomp", "Recompilation"], ["ports", "Ports"], ["homebrew", "Homebrew"],
+      ["recomp", "Console games on PC"], ["ports", "Ports"], ["homebrew", "Homebrew"],
       ["tools", "Emulators & tools"], ["research", "Research"], ["docs", "Documentation"], ["workshop", "Workshop"]];
     const SEC_ORDER = SECTIONS.map(s => s[0]);
     const KIND = {
-      kit: "Toolkit", "recomp-port": "Recompiled port", "source-port": "Source port", reimplementation: "Reimplementation",
+      kit: "Toolkit", "recomp-port": "Recompiled port", "interpreted-port": "Interpreted port", "source-port": "Source port", reimplementation: "Reimplementation",
       homebrew: "Homebrew", emulator: "Emulator", tool: "Tool", research: "Platform research", "re-notes": "Reverse engineering",
       "doc-title": "Write-up", "doc-index": "Index", "doc-platformnotes": "Checklist",
     };
@@ -44,7 +44,7 @@
         .sort((a, b) => (PL[a].y || 0) - (PL[b].y || 0) || PL[a].n.localeCompare(PL[b].n))
         .concat(tail.filter(k => ids.includes(k)));
     })();
-    const portsOf = kit => R.filter(r => r.c === "recomp-port" && r.k === kit).sort((a, b) => a.cr.localeCompare(b.cr));
+    const portsOf = kit => R.filter(r => /^(recomp|interpreted)-port$/.test(r.c) && r.k === kit).sort((a, b) => a.cr.localeCompare(b.cr));
     const bornHere = new Set(R.filter(r => r.c === "kit").map(k => (portsOf(k.r)[0] || {}).r).filter(Boolean));
     const kitsOf = new Set(R.filter(r => r.c === "kit").map(r => r.r));
     const byId = new Map(R.map(r => [r.r, r]).concat(W.map(w => [w.id, w])));
@@ -64,8 +64,8 @@
     function intro() {
       const years = realMachines.map(m => PL[m].y).filter(Boolean);
       return `A catalogue of <b>${R.length}</b> public repositories and <b>${W.length}</b> pieces still in the workshop, ` +
-        `across <b>${realMachines.length}</b> machines from ${Math.min(...years)} to ${Math.max(...years)}: games recompiled ` +
-        `to run natively on PC, ports to consoles they never ran on, emulators, homebrew, and the documentation of what is on the discs. ` +
+        `across <b>${realMachines.length}</b> machines from ${Math.min(...years)} to ${Math.max(...years)}: console games ` +
+        `brought to PC, ports to consoles they never ran on, emulators, homebrew, and the documentation of what is on the discs. ` +
         `The bar under each object says how far it has come.`;
     }
     function figures() {
@@ -75,7 +75,7 @@
       const emus = R.filter(r => r.c === "emulator").length;
       const docs = R.filter(r => r.sec === "docs").length;
       return [
-        [R.length, "public repositories"], [realMachines.length, "machines"], [kits, "recompilation toolkits"],
+        [R.length, "public repositories"], [realMachines.length, "machines"], [kits, "console toolkits"],
         [playing + " / " + ports.length, "ports that play"], [emus, "emulators"], [docs, "write-ups"],
       ].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join("");
     }

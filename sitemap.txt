@@ -42,6 +42,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/cd32-prey-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/cd32-superfrog-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/cd32-thesperislegacy-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/cd32-universe-doc/
+https://vs-sr-dev.github.io/silicon-relics/p/cd32kit/
 https://vs-sr-dev.github.io/silicon-relics/p/cdi-avisittosesamestreetletters-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/cdi-burncycle-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/cdi-gamelist-doc/
@@ -73,6 +74,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/fmtownskit/
 https://vs-sr-dev.github.io/silicon-relics/p/gamewave-doom/
 https://vs-sr-dev.github.io/silicon-relics/p/gbkit/
 https://vs-sr-dev.github.io/silicon-relics/p/gc-talesofsymphonia-doc/
+https://vs-sr-dev.github.io/silicon-relics/p/hgmemu/
 https://vs-sr-dev.github.io/silicon-relics/p/hs-lba/
 https://vs-sr-dev.github.io/silicon-relics/p/hyperscan-homebrew/
 https://vs-sr-dev.github.io/silicon-relics/p/jag-indianajonesfoa/
@@ -101,6 +103,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/pc-ageofwonders2-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-albertodyssey/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-allodsonline-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-arcrisefantasia/
+https://vs-sr-dev.github.io/silicon-relics/p/pc-banshee/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-baronbaldric-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-battlebugs-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-bianconatale-doc/
@@ -119,6 +122,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/pc-conduit2/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-corridor7-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-crashnburn/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-cruiseforacorpse-doc/
+https://vs-sr-dev.github.io/silicon-relics/p/pc-darkseed/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-deadlypremonitiondc-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-deepfear/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-demolitionman/
@@ -127,6 +131,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/pc-doctorhauzer/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-dodonpachi/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-dragonballlegend/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-dragonquestswords/
+https://vs-sr-dev.github.io/silicon-relics/p/pc-dragonstone/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-dungeonhack-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-dynastywarriors2/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-escapefrommonstermanor/
@@ -162,6 +167,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/pc-karmaflow-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-kingsofthebeach-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-landsoflore-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-leathergoddessesofphobos-doc/
+https://vs-sr-dev.github.io/silicon-relics/p/pc-liberation/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-linksthechallengeofgolf-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-losthorizon-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-lucignolo-doc/
@@ -184,6 +190,7 @@ https://vs-sr-dev.github.io/silicon-relics/p/pc-outrun-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-plunderedhearts-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-polanie-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-popcorn-doc/
+https://vs-sr-dev.github.io/silicon-relics/p/pc-powerdrive/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-princeofqin-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-ragnarokodysseyace/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-residentevil-doc/
@@ -212,10 +219,12 @@ https://vs-sr-dev.github.io/silicon-relics/p/pc-themepark-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-themurderofsonicthehedgehog-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-theneedforspeed/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-thequeenofduellist/
+https://vs-sr-dev.github.io/silicon-relics/p/pc-thesperislegacy/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-thewardrobe-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-tubularworlds-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-twinsensquest-doc/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-underground-doc/
+https://vs-sr-dev.github.io/silicon-relics/p/pc-universe/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-victorious/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-virtualhydlide/
 https://vs-sr-dev.github.io/silicon-relics/p/pc-wackywheels-doc/

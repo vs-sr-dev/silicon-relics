@@ -5,7 +5,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "3do-adndslayer-doc",
-  "pushedAt": "2026-09-04T23:07:35Z",
+  "pushedAt": "2026-12-25T18:29:14Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -82,7 +82,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "3do-platformnotes-doc",
-  "pushedAt": "2026-09-06T18:24:46Z",
+  "pushedAt": "2026-12-25T18:29:12Z",
   "stargazerCount": 1,
   "language": null,
   "license": null
@@ -273,7 +273,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-dragonstone-doc",
-  "pushedAt": "2026-08-27T16:47:43Z",
+  "pushedAt": "2026-12-27T22:12:15Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -284,7 +284,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-fireandice-doc",
-  "pushedAt": "2026-08-28T13:12:52Z",
+  "pushedAt": "2026-12-29T18:21:32Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -295,7 +295,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-gamelist-doc",
-  "pushedAt": "2026-09-17T19:47:13Z",
+  "pushedAt": "2026-12-29T18:21:52Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -306,7 +306,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-gloom-doc",
-  "pushedAt": "2026-08-28T08:15:45Z",
+  "pushedAt": "2026-12-29T18:21:35Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -317,7 +317,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-guardian-doc",
-  "pushedAt": "2026-08-28T10:57:17Z",
+  "pushedAt": "2026-12-29T18:21:37Z",
   "stargazerCount": 1,
   "language": "Python",
   "license": null
@@ -339,7 +339,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-heroquest2-doc",
-  "pushedAt": "2026-08-28T09:40:29Z",
+  "pushedAt": "2026-12-29T18:21:26Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -351,7 +351,7 @@
   "isFork": false,
   "name": "cd32-jamespond2-doc",
   "pushedAt": "2026-08-29T09:22:18Z",
-  "stargazerCount": 0,
+  "stargazerCount": 1,
   "language": "Python",
   "license": null
  },
@@ -361,7 +361,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-legends-doc",
-  "pushedAt": "2026-08-27T21:44:55Z",
+  "pushedAt": "2026-12-29T18:21:29Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -372,7 +372,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-liberation-doc",
-  "pushedAt": "2026-08-27T23:22:43Z",
+  "pushedAt": "2026-12-29T18:21:24Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -394,7 +394,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-microcosm-doc",
-  "pushedAt": "2026-08-28T06:26:49Z",
+  "pushedAt": "2026-12-29T18:21:40Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -405,7 +405,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-myth-doc",
-  "pushedAt": "2026-08-28T23:18:31Z",
+  "pushedAt": "2026-12-29T18:21:42Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -416,7 +416,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-platformnotes-doc",
-  "pushedAt": "2026-09-17T19:47:17Z",
+  "pushedAt": "2026-12-29T18:21:50Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -427,7 +427,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-powerdrive-doc",
-  "pushedAt": "2026-09-17T19:46:45Z",
+  "pushedAt": "2026-12-29T18:21:47Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -460,21 +460,35 @@
   "isArchived": false,
   "isFork": false,
   "name": "cd32-thesperislegacy-doc",
-  "pushedAt": "2026-08-27T20:48:28Z",
+  "pushedAt": "2026-12-29T18:21:45Z",
   "stargazerCount": 1,
   "language": "Python",
   "license": null
  },
  {
   "createdAt": "2026-08-28T14:28:01Z",
-  "description": "Structural documentation of the Amiga CD32 release of Universe (Core Design, 1994): a 16-opcode bytecode interpreter, RNC ProPack nested three levels deep, 602 KB of four-language script, Akiko's CD-ROM and I2C EEPROM ports driven by hand, and an ECS display on AGA silicon.",
+  "description": "Structural documentation of the Amiga CD32 release of Universe (Core Design, 1994): native 68000 room logic, a terminal markup language, RNC ProPack nested three levels deep, 602 KB of four-language script, Akiko's CD-ROM and I2C EEPROM ports driven by hand, and an ECS display on AGA silicon.",
   "isArchived": false,
   "isFork": false,
   "name": "cd32-universe-doc",
-  "pushedAt": "2026-08-28T14:42:51Z",
+  "pushedAt": "2026-12-27T21:06:29Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
+ },
+ {
+  "createdAt": "2026-12-29T17:59:54Z",
+  "description": "A small Amiga CD32 in C++ for playing CD32 games on PC from your own disc: the original 68000 code, interpreted, with the chipset and AmigaOS replaced. Not a static recompiler. No game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "cd32kit",
+  "pushedAt": "2026-12-29T19:05:26Z",
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-31T12:18:09Z",
@@ -742,7 +756,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "ecliptic",
-  "pushedAt": "2026-12-21T18:38:06Z",
+  "pushedAt": "2026-12-24T20:19:43Z",
   "stargazerCount": 5,
   "language": "C++",
   "license": {
@@ -863,6 +877,20 @@
   }
  },
  {
+  "createdAt": "2026-12-29T18:24:18Z",
+  "description": "Emulator for the Hartung Game Master (1990), the German handheld that took on the Game Boy: drop a cartridge and play. All 18 known cartridges start and play, with sound; the NEC uPD78C11 and the SED1520 LCD written from scratch from their data sheets. Bring your own dumps.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "hgmemu",
+  "pushedAt": "2026-12-29T18:27:42Z",
+  "stargazerCount": 0,
+  "language": "C",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
   "createdAt": "2026-09-20T12:35:31Z",
   "description": "Little Big Adventure (1994) ported to the Mattel HyperScan: S+core 7 at 108 MHz, 16 MB, a servo-driven CD, and 96 bytes of save on an RFID trading card. Bring your own assets.",
   "isArchived": false,
@@ -907,7 +935,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "jag-lba",
-  "pushedAt": "2026-12-10T16:21:40Z",
+  "pushedAt": "2026-12-22T23:24:40Z",
   "stargazerCount": 2,
   "language": "C",
   "license": {
@@ -1066,7 +1094,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "ndskit",
-  "pushedAt": "2026-12-06T14:33:05Z",
+  "pushedAt": "2026-12-26T15:54:30Z",
   "stargazerCount": 5,
   "language": "C++",
   "license": {
@@ -1105,8 +1133,8 @@
   "isArchived": false,
   "isFork": false,
   "name": "pasogo-emu",
-  "pushedAt": "2026-11-06T22:23:19Z",
-  "stargazerCount": 0,
+  "pushedAt": "2026-12-25T14:48:08Z",
+  "stargazerCount": 1,
   "language": "C",
   "license": {
    "key": "mit",
@@ -1231,8 +1259,22 @@
   "isFork": false,
   "name": "pc-arcrisefantasia",
   "pushedAt": "2026-11-12T08:56:59Z",
-  "stargazerCount": 4,
+  "stargazerCount": 5,
   "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
+  "createdAt": "2026-12-29T18:00:27Z",
+  "description": "Banshee (Core Design, 1994), the Amiga CD32 version, on PC: the original program, interpreted on cd32kit. BYOA: tools only, no game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "pc-banshee",
+  "pushedAt": "2026-12-29T18:00:37Z",
+  "stargazerCount": 0,
+  "language": "C++",
   "license": {
    "key": "mit",
    "name": "MIT License"
@@ -1355,7 +1397,7 @@
   "isFork": false,
   "name": "pc-castlevaniajudgment",
   "pushedAt": "2026-11-12T08:57:10Z",
-  "stargazerCount": 6,
+  "stargazerCount": 7,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -1444,6 +1486,20 @@
   "stargazerCount": 0,
   "language": "Python",
   "license": null
+ },
+ {
+  "createdAt": "2026-12-29T18:01:11Z",
+  "description": "Dark Seed (Cyberdreams, 1994), the Amiga CD32 version, on PC: the original program, interpreted on cd32kit, with its dormant mouse awake. BYOA: tools only, no game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "pc-darkseed",
+  "pushedAt": "2026-12-29T18:01:22Z",
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-09-02T06:47:41Z",
@@ -1546,6 +1602,20 @@
   "pushedAt": "2026-11-12T08:56:53Z",
   "stargazerCount": 8,
   "language": "Python",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
+  "createdAt": "2026-12-29T18:00:13Z",
+  "description": "Dragonstone (Core Design, 1994/1995), the Amiga CD32 version, on PC: the original program, interpreted on cd32kit. BYOA: tools only, no game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "pc-dragonstone",
+  "pushedAt": "2026-12-29T18:00:23Z",
+  "stargazerCount": 0,
+  "language": "C++",
   "license": {
    "key": "mit",
    "name": "MIT License"
@@ -1663,7 +1733,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-finalfantasy12revenantwings",
-  "pushedAt": "2026-12-06T14:33:23Z",
+  "pushedAt": "2026-12-26T15:55:18Z",
   "stargazerCount": 2,
   "language": "Python",
   "license": {
@@ -1724,7 +1794,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-gamelist-doc",
-  "pushedAt": "2026-10-30T23:24:21Z",
+  "pushedAt": "2026-12-25T18:42:08Z",
   "stargazerCount": 1,
   "language": "Python",
   "license": null
@@ -1867,7 +1937,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-ilgrandegiocoditangentopoli-doc",
-  "pushedAt": "2026-09-10T10:57:09Z",
+  "pushedAt": "2026-12-25T18:29:18Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -1964,6 +2034,20 @@
   "license": null
  },
  {
+  "createdAt": "2026-12-29T18:00:56Z",
+  "description": "Liberation: Captive II (Byte Engineers / Mindscape, 1994), the Amiga CD32 version, on PC: the original program, interpreted on cd32kit. BYOA: tools only, no game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "pc-liberation",
+  "pushedAt": "2026-12-29T18:01:07Z",
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
   "createdAt": "2026-09-04T17:53:07Z",
   "description": "Measurement notes on the MS-DOS release of Links: The Challenge of Golf (Access Software, 1990) as an installed 32-file directory. Opens .PAT (153/153 terrain meshes), .BLK (80/80), .RS sound and the title-screen palette a sibling repository filed as padding. Hashes only, no product bytes.",
   "isArchived": false,
@@ -2002,7 +2086,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-lufiacots",
-  "pushedAt": "2026-12-06T14:33:26Z",
+  "pushedAt": "2026-12-26T15:55:15Z",
   "stargazerCount": 1,
   "language": "Python",
   "license": {
@@ -2127,8 +2211,8 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-moon",
-  "pushedAt": "2026-12-06T14:33:29Z",
-  "stargazerCount": 1,
+  "pushedAt": "2026-12-26T15:55:07Z",
+  "stargazerCount": 2,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -2174,7 +2258,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-nostalgia",
-  "pushedAt": "2026-12-06T14:33:32Z",
+  "pushedAt": "2026-12-26T15:55:11Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": {
@@ -2225,6 +2309,20 @@
   "stargazerCount": 0,
   "language": "Python",
   "license": null
+ },
+ {
+  "createdAt": "2026-12-29T18:00:41Z",
+  "description": "Power Drive (U.S. Gold, 1994/1995), the Amiga CD32 version, on PC: the original program, interpreted on cd32kit. BYOA: tools only, no game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "pc-powerdrive",
+  "pushedAt": "2026-12-29T18:00:52Z",
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
  },
  {
   "createdAt": "2026-08-27T06:11:15Z",
@@ -2417,7 +2515,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "pc-simulman5-doc",
-  "pushedAt": "2026-09-02T22:51:57Z",
+  "pushedAt": "2026-12-25T18:29:16Z",
   "stargazerCount": 0,
   "language": "Python",
   "license": null
@@ -2487,7 +2585,7 @@
   "isFork": false,
   "name": "pc-thelaststory",
   "pushedAt": "2026-11-12T09:03:14Z",
-  "stargazerCount": 30,
+  "stargazerCount": 32,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -2556,6 +2654,20 @@
   }
  },
  {
+  "createdAt": "2026-12-29T19:06:20Z",
+  "description": "The Speris Legacy (Binary Emotions / Team 17, 1995/1996), the Amiga CD32 version, on PC: the original program, interpreted on cd32kit. Starts, music and systems work; untested beyond the first screens. BYOA: tools only, no game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "pc-thesperislegacy",
+  "pushedAt": "2026-12-29T19:06:25Z",
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
   "createdAt": "2026-09-17T11:49:10Z",
   "description": "The Wardrobe (CINIC Games, Unity 6, Steam): 1,207 clear XML in six languages keyed by Italian, 17,368 sprites at format 22, 482 FMOD Studio banks, 31 silent films - measured from the bytes, nothing published.",
   "isArchived": false,
@@ -2600,6 +2712,20 @@
   "license": null
  },
  {
+  "createdAt": "2026-12-27T21:07:13Z",
+  "description": "Universe (Core Design, 1994), the Amiga CD32 version, on PC: the original program, interpreted on cd32kit, with optional mouse and save files. Played from beginning to end. BYOA: tools only, no game data.",
+  "isArchived": false,
+  "isFork": false,
+  "name": "pc-universe",
+  "pushedAt": "2026-12-29T18:01:27Z",
+  "stargazerCount": 0,
+  "language": "C++",
+  "license": {
+   "key": "mit",
+   "name": "MIT License"
+  }
+ },
+ {
   "createdAt": "2026-09-23T20:29:54Z",
   "description": "Toward a native PC port of Victorious: Taking the Lead (Wii, 2012): disc and code analysis, a static recompiler, and wiikit, a game-agnostic Wii toolkit. BYOA.",
   "isArchived": false,
@@ -2620,7 +2746,7 @@
   "isFork": false,
   "name": "pc-virtualhydlide",
   "pushedAt": "2026-10-12T07:22:13Z",
-  "stargazerCount": 5,
+  "stargazerCount": 6,
   "language": "Python",
   "license": {
    "key": "mit",
@@ -2848,7 +2974,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "silicon-relics",
-  "pushedAt": "2026-12-21T07:36:48Z",
+  "pushedAt": "2026-12-21T20:59:30Z",
   "stargazerCount": 1,
   "language": "HTML",
   "license": null
@@ -2984,7 +3110,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "vis-platformnotes-doc",
-  "pushedAt": "2026-11-30T11:01:32Z",
+  "pushedAt": "2026-12-25T18:29:10Z",
   "stargazerCount": 0,
   "language": null,
   "license": null
@@ -3053,7 +3179,7 @@
   "isArchived": false,
   "isFork": false,
   "name": "vs-sr-dev",
-  "pushedAt": "2026-11-28T18:17:28Z",
+  "pushedAt": "2026-12-29T19:11:28Z",
   "stargazerCount": 1,
   "language": null,
   "license": null
@@ -3118,7 +3244,7 @@
   "isFork": false,
   "name": "wiikit",
   "pushedAt": "2026-11-12T08:56:43Z",
-  "stargazerCount": 5,
+  "stargazerCount": 6,
   "language": "C++",
   "license": {
    "key": "mit",

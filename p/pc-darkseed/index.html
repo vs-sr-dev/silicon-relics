@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dark Seed (Amiga CD32) on PC, from its original code | Silicon Relics</title>
+<meta name="description" content="Cyberdreams&#39; CD32 horror adventure on PC: its own 68000 code on cd32kit, with its dormant mouse awake. The Amiga CD32 version of Dark Seed on PC, the original…">
+<meta name="author" content="Samuele Voltan">
+<link rel="canonical" href="https://vs-sr-dev.github.io/silicon-relics/p/pc-darkseed/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Silicon Relics">
+<meta property="og:title" content="Dark Seed (Amiga CD32) on PC, from its original code">
+<meta property="og:description" content="Cyberdreams&#39; CD32 horror adventure on PC: its own 68000 code on cd32kit, with its dormant mouse awake. The Amiga CD32 version of Dark Seed on PC, the original…">
+<meta property="og:url" content="https://vs-sr-dev.github.io/silicon-relics/p/pc-darkseed/">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141b24'/%3E%3Crect x='6' y='18' width='4' height='8' fill='%23e8ebee'/%3E%3Crect x='12' y='12' width='4' height='14' fill='%232340b5'/%3E%3Crect x='18' y='6' width='4' height='20' fill='%23e8ebee'/%3E%3Crect x='24' y='15' width='3' height='11' fill='%23a9b2bd'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://vs-sr-dev.github.io/silicon-relics/p/pc-darkseed/#work","name":"Dark Seed","description":"The Amiga CD32 version of Dark Seed on PC, the original program interpreted on cd32kit. The introduction, the title and the first rooms play with music, voices and effects, and saving and loading work. The mouse of the computer versions was still in the program, never reached on the console: the port sends it there, and changes nothing else.","url":"https://vs-sr-dev.github.io/silicon-relics/p/pc-darkseed/","codeRepository":"https://github.com/vs-sr-dev/pc-darkseed","programmingLanguage":"C++","license":"https://choosealicense.com/licenses/mit/","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"dateCreated":"2026-12-29","dateModified":"2026-12-29","about":{"@type":"Thing","name":"Amiga CD32"},"isPartOf":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Silicon Relics","item":"https://vs-sr-dev.github.io/silicon-relics/"},{"@type":"ListItem","position":2,"name":"Dark Seed","item":"https://vs-sr-dev.github.io/silicon-relics/p/pc-darkseed/"}]},{"@type":"WebSite","@id":"https://vs-sr-dev.github.io/silicon-relics/#website","url":"https://vs-sr-dev.github.io/silicon-relics/","name":"Silicon Relics","inLanguage":"en","description":"A catalogue of static recompilations, ports, emulators, homebrew and format documentation for forgotten machines. Every object is a public repository.","author":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"},"publisher":{"@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper"}},{"@type":"Person","@id":"https://vs-sr-dev.github.io/silicon-relics/#keeper","name":"Samuele Voltan","url":"https://vs-sr-dev.github.io/silicon-relics/about/","description":"Translator and copywriter, musician and composer (Light Theory), and AI-powered retro developer.","knowsLanguage":["it","en","fr","ja","bg"],"sameAs":["https://github.com/vs-sr-dev","https://ko-fi.com/samuelevoltan","https://open.spotify.com/artist/6FvEwWalRaEaSXdTrlv9sk"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#entry">Skip to the entry</a>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../../">Silicon Relics</a></li>
+  <li><a href="../../#room-cd32">Amiga CD32 / CDTV</a></li>
+  <li aria-current="page">Dark Seed</li>
+</ol></nav>
+<main id="entry" class="entry">
+<header class="entry-top">
+  <span class="kind">Interpreted port · on <a href="../cd32kit/">cd32kit</a></span>
+  <h1>Dark Seed</h1>
+  <p class="sub">Amiga CD32 → PC · 1994 · Cyberdreams</p>
+  <p class="byline">by <a href="../../about/" rel="author">Samuele Voltan</a></p>
+</header>
+<div class="entry-body">
+<p class="lede">Cyberdreams&#39; CD32 horror adventure on PC: its own 68000 code on cd32kit, with its dormant mouse awake</p>
+<p>The Amiga CD32 version of Dark Seed on PC, the original program interpreted on cd32kit. The introduction, the title and the first rooms play with music, voices and effects, and saving and loading work. The mouse of the computer versions was still in the program, never reached on the console: the port sends it there, and changes nothing else.</p>
+<h2>Highlights</h2>
+<ul><li>The computer versions&#39; mouse code, unreachable on a CD32, works as an option</li><li>Music goes through audio.device, called at the device&#39;s own entry points and queued on Paula&#39;s four channels</li></ul>
+<h2>How far it has come</h2>
+<div class="meter"><div class="top"><b>55%</b><span>In-game · 100 % = playable start to finish</span></div><div class="bar-t"><i style="width:55%"></i></div><p>The introduction and the first rooms play with music, voices, saves and the mouse; nobody has played it through yet.</p></div>
+<p class="how"><a href="../../#about">How the bars are measured</a>: every bar answers how close the object is to the finish line its own repository declares.</p>
+<h2>Source</h2>
+<p class="src"><a class="go" href="https://github.com/vs-sr-dev/pc-darkseed" target="_blank" rel="noopener">Open vs-sr-dev/pc-darkseed on GitHub ↗</a></p>
+<dl class="facts"><div><dt>Repository</dt><dd><a href="https://github.com/vs-sr-dev/pc-darkseed" target="_blank" rel="noopener">github.com/vs-sr-dev/pc-darkseed</a></dd></div><div><dt>Created</dt><dd>2026-12-29</dd></div><div><dt>Last push</dt><dd>2026-12-29</dd></div><div><dt>Main language</dt><dd>C++</dd></div><div><dt>Licence</dt><dd>MIT License</dd></div></dl>
+<h2>Connected entries</h2>
+<ul class="rel"><li><a href="../cd32kit/">cd32kit</a> <small>Toolkit · the toolkit it is built on</small></li></ul>
+<h2>Also in the Amiga CD32 / CDTV room</h2>
+<ul class="rel"><li><a href="../pc-banshee/">Banshee</a> <small>Interpreted port</small></li><li><a href="../pc-dragonstone/">Dragonstone</a> <small>Interpreted port</small></li><li><a href="../pc-liberation/">Liberation: Captive II</a> <small>Interpreted port</small></li><li><a href="../pc-powerdrive/">Power Drive</a> <small>Interpreted port</small></li><li><a href="../pc-thesperislegacy/">The Speris Legacy</a> <small>Interpreted port</small></li><li><a href="../pc-universe/">Universe</a> <small>Interpreted port</small></li></ul>
+<p class="back"><a href="../../#room-cd32">← The Amiga CD32 / CDTV room</a> · <a href="../../">The whole catalogue</a></p>
+</div>
+</main>
+<footer class="foot">
+  <p><a href="../../about/" rel="author">Samuele Voltan</a> · <a href="https://github.com/vs-sr-dev" target="_blank" rel="noopener">@vs-sr-dev</a> · <a href="../../">the whole catalogue</a> · last swept 2026-12-29</p>
+  <p class="kofi">If this work is useful to you, you can support it on <a href="https://ko-fi.com/samuelevoltan" target="_blank" rel="noopener">Ko-fi</a>.</p>
+</footer>
+</div>
+</body>
+</html>
